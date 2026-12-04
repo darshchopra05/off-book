@@ -1,51 +1,51 @@
 {
- "updated": "Dec 2, 2026, 4:15 PM CT",
+ "updated": "Dec 3, 2026, 9:30 PM CT",
  "news": [
   {
-   "title": "AI debt markets shudder as Nvidia's top 'banker' returns",
-   "date": "Nov 24, 2026",
-   "src": "CNBC",
-   "url": "https://cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
-   "why": "Credit investors worry Jensen Huang's return means more circular financing: NVIDIA funding the customers that buy its chips.",
+   "title": "AI's financial engineering could turn a tech bust into a credit crisis",
+   "date": "Dec 3, 2026",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/03/ai-debt-financing-meta-coreweave-credit-crisis-exposure/",
+   "why": "Data centers are paid for with long leases and private debt (Pimco put about $18B into one Meta site), so a slowdown would hit lenders, not just stockholders.",
+   "tk": [
+    "META",
+    "ORCL",
+    "CRWV"
+   ]
+  },
+  {
+   "title": "Nvidia scandal puts AI financing network in the spotlight",
+   "date": "Dec 3, 2026",
+   "src": "The Washington Post",
+   "url": "https://www.washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight/",
+   "why": "S&P warns new AI borrowing could push some big names toward downgrades; it already cut Oracle in July and moved Meta's outlook to negative.",
    "tk": [
     "NVDA",
-    "CRWV",
     "ORCL",
+    "META",
+    "CRWV",
     "NBIS"
    ]
   },
   {
-   "title": "CoreWeave bonds hit record lows, wiping out the Nvidia-driven rally",
-   "date": "Nov 24, 2026",
-   "src": "Startup Fortune",
-   "url": "https://startupfortune.com/coreweave-bonds-hit-record-lows-wiping-out-the-nvidia-driven-rally/",
-   "why": "Bond buyers gave back Monday's jump in a day, a sign CoreWeave's credit still rests on NVIDIA's support rather than its own cash flow.",
+   "title": "A $3.1 billion AI chip loan stalls despite Nvidia backstop",
+   "date": "Dec 3, 2026",
+   "src": "Bloomberg",
+   "url": "https://bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+   "why": "Even debt NVIDIA stands behind is hard to sell to lenders right now, a sign its guarantees are being priced as real risk.",
+   "tk": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Banks sell AI data center loans at discounts as a $2.4B Singapore deal slips",
+   "date": "Dec 3, 2026",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/banks-sell-ai-data-center-loans-at-discounts-as-24b-singapore-deal-slips",
+   "why": "Banks taking a loss to exit data center loans means borrowing gets costlier for builders that rely on it, such as CoreWeave.",
    "tk": [
     "CRWV",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Nvidia's $30 billion OpenAI stake comes with up to $105 billion of lease guarantees",
-   "date": "Nov 24, 2026",
-   "src": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/nvidia-30-billion-openai-investment-guarantees",
-   "why": "The guarantee is far bigger than the stake: if OpenAI can't pay rent on its Ohio campus, NVIDIA could owe it.",
-   "tk": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "The data center financing gap: five-year servers, 30-year buildings",
-   "date": "Nov 24, 2026",
-   "src": "Forbes",
-   "url": "https://www.forbes.com/sites/heatherwishartsmith/2026/11/24/the-data-center-financing-gap-five-year-servers-30-year-buildings/",
-   "why": "Chips wear out in about five years but the leases and loans run for decades, so lenders are betting on customers that may not last that long.",
-   "tk": [
     "ORCL",
-    "CRWV",
-    "NBIS",
-    "MSFT",
     "META"
    ]
   }
@@ -54,14 +54,14 @@
   "NVDA": {
    "news": [
     {
+     "t": "A $3.1B loan to buy NVIDIA GPUs, backed by NVIDIA, has stalled while being sold to lenders.",
+     "d": "Dec 3, 2026",
+     "url": "https://bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop"
+    },
+    {
      "t": "NVIDIA backs up to $105B of lease guarantees for an OpenAI data-center campus in Ohio, on top of a $30B equity stake.",
      "d": "Nov 24, 2026",
      "url": "https://cryptobriefing.com/nvidia-30-billion-openai-investment-guarantees"
-    },
-    {
-     "t": "Credit investors worry Huang will expand customer financing: Nvidia had about $118B of guarantees backing AI projects as of Oct 25, and spreads on its own bonds widened.",
-     "d": "Nov 24, 2026",
-     "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html"
     }
    ]
   },
@@ -77,14 +77,14 @@
   "ORCL": {
    "news": [
     {
+     "t": "Oracle's bond spreads have widened 178 basis points in three months, versus 15 for Alphabet, Amazon, Meta and Microsoft.",
+     "d": "Dec 2, 2026",
+     "url": "https://www.newsminimalist.com/articles/ai-debt-selloff-splits-winners-and-losers-in-financing-boom-2890c080"
+    },
+    {
      "t": "Oracle rose about 11\u201312% on Nov 23 after NVIDIA brought back Jensen Huang as CEO, then fell about 4% on Nov 24.",
      "d": "Nov 24, 2026",
      "url": "https://finance.yahoo.com/markets/stocks/articles/iren-sinks-15-coreweave-tumbles-170243344.html"
-    },
-    {
-     "t": "Raised $10B of debt at rates up to 8.65% as part of a $20B debt-and-equity plan, and said it has all the financing needed for its OpenAI contract; expects capex to peak in fiscal 2027-2028.",
-     "d": "Nov 24, 2026",
-     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-raises-10-billion-debt-121244271.html"
     }
    ]
   },
@@ -137,19 +137,25 @@
   "CRWV": {
    "news": [
     {
+     "t": "Yields on CoreWeave's unsecured bonds reached about 17.5%, Reuters reported, a sign lenders see real default risk.",
+     "d": "Dec 3, 2026",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63831023/steve-eisman-nvidia-ai-financing"
+    },
+    {
      "t": "CoreWeave shares fell about 14% on Nov 24 and its 2031 and 2032 bonds hit record lows, erasing Monday's rally on Jensen Huang's return to NVIDIA.",
      "d": "Nov 24, 2026",
      "url": "https://startupfortune.com/coreweave-bonds-hit-record-lows-wiping-out-the-nvidia-driven-rally/"
-    },
-    {
-     "t": "Fell 11.85% to $42.61; its 2031 bond yield rose above 17% and five-year default insurance passed 1,200bp as AI credit worries returned.",
-     "d": "Nov 24, 2026",
-     "url": "https://superpowerdaily.com/posts/coreweave-falls-13-as-ai-debt-worries-deepen-after-huang-s-return"
     }
    ]
   },
   "META": {
-   "news": []
+   "news": [
+    {
+     "t": "S&P revised Meta's credit outlook to negative from stable in November as AI borrowing rises.",
+     "d": "Dec 3, 2026",
+     "url": "https://www.washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight/"
+    }
+   ]
   },
   "TSLA": {
    "news": []
@@ -215,354 +221,354 @@
  },
  "px": {
   "AAPL": {
-   "px": 351.04,
-   "mc": 5101.4,
-   "pe": 39.1,
-   "chg": -0.04,
-   "d": "Dec 2, 2026"
+   "px": 346.85,
+   "mc": 5040.5,
+   "pe": 38.6,
+   "chg": -1.06,
+   "d": "Dec 3, 2026"
   },
   "NVDA": {
-   "px": 151.83,
-   "mc": 3734.8,
-   "pe": 16.8,
-   "chg": -2.93,
-   "d": "Dec 2, 2026"
+   "px": 150.57,
+   "mc": 3635.8,
+   "pe": 16.2,
+   "chg": 0.45,
+   "d": "Dec 3, 2026"
   },
   "MSFT": {
-   "px": 476.73,
-   "mc": 3540.3,
-   "pe": 24.8,
-   "chg": 0.27,
-   "d": "Dec 2, 2026"
+   "px": 467.11,
+   "mc": 3468.8,
+   "pe": 24.4,
+   "chg": -1.08,
+   "d": "Dec 3, 2026"
   },
   "GOOGL": {
-   "px": 291.76,
-   "mc": 3566.2,
-   "pe": 15.7,
-   "chg": -2.74,
-   "d": "Dec 2, 2026"
+   "px": 291.71,
+   "mc": 3586.3,
+   "pe": 15.2,
+   "chg": 0.67,
+   "d": "Dec 3, 2026"
   },
   "AMZN": {
-   "px": 262.56,
-   "mc": 2839.1,
-   "pe": 21.2,
-   "chg": 0.03,
-   "d": "Dec 2, 2026"
+   "px": 258.78,
+   "mc": 2798.2,
+   "pe": 20.9,
+   "chg": -0.72,
+   "d": "Dec 3, 2026"
   },
   "META": {
-   "px": 646.52,
-   "mc": 1652.7,
-   "pe": 22.1,
-   "chg": -0.22,
-   "d": "Dec 2, 2026"
+   "px": 627.51,
+   "mc": 1604.1,
+   "pe": 20.7,
+   "chg": -2.01,
+   "d": "Dec 3, 2026"
   },
   "AVGO": {
-   "px": 340.29,
-   "mc": 1624.4,
-   "pe": 43.6,
-   "chg": -0.46,
-   "d": "Dec 2, 2026"
+   "px": 344.08,
+   "mc": 1642.5,
+   "pe": 41.7,
+   "chg": 2.88,
+   "d": "Dec 3, 2026"
   },
   "TSLA": {
-   "px": 424.49,
-   "mc": 1677.9,
-   "pe": 466.9,
-   "chg": 0.01,
-   "d": "Dec 2, 2026"
+   "px": 424.76,
+   "mc": 1679.0,
+   "pe": 466.8,
+   "chg": 0.72,
+   "d": "Dec 3, 2026"
   },
   "ORCL": {
-   "px": 107.15,
-   "mc": 333.2,
-   "pe": 17.1,
-   "chg": -1.9,
-   "d": "Dec 2, 2026"
+   "px": 107.69,
+   "mc": 335.7,
+   "pe": 16.8,
+   "chg": 1.74,
+   "d": "Dec 3, 2026"
   },
   "LLY": {
-   "px": 1411.88,
-   "mc": 1328.2,
-   "pe": 45.2,
-   "chg": 2.54,
-   "d": "Dec 2, 2026"
+   "px": 1390.95,
+   "mc": 1239.0,
+   "pe": 45.8,
+   "chg": -1.65,
+   "d": "Dec 3, 2026"
   },
   "WMT": {
-   "px": 126.6,
-   "mc": 1002.5,
-   "pe": 48.7,
-   "chg": -0.59,
-   "d": "Dec 2, 2026"
+   "px": 126.04,
+   "mc": 998.0,
+   "pe": 45.7,
+   "chg": -0.62,
+   "d": "Dec 3, 2026"
   },
   "NFLX": {
-   "px": 60.22,
-   "mc": 247.3,
-   "pe": 17.6,
-   "chg": -1.31,
-   "d": "Dec 2, 2026"
+   "px": 59.78,
+   "mc": 245.5,
+   "pe": 17.3,
+   "chg": -0.37,
+   "d": "Dec 3, 2026"
   },
   "XOM": {
-   "px": 163.07,
-   "mc": 665.2,
-   "pe": 16.7,
-   "chg": 0.6,
-   "d": "Dec 2, 2026"
+   "px": 161.37,
+   "mc": 658.3,
+   "pe": 16.6,
+   "chg": -1.1,
+   "d": "Dec 3, 2026"
   },
   "COST": {
-   "px": 1090.58,
-   "mc": 483.3,
-   "pe": 51.9,
-   "chg": 1.26,
-   "d": "Dec 2, 2026"
+   "px": 1095.26,
+   "mc": 485.3,
+   "pe": 52.9,
+   "chg": 0.51,
+   "d": "Dec 3, 2026"
   },
   "AMD": {
-   "px": 457.84,
-   "mc": 750.9,
-   "pe": 100.8,
-   "chg": -1.26,
-   "d": "Dec 2, 2026"
+   "px": 490.43,
+   "mc": 811.7,
+   "pe": 104.8,
+   "chg": 8.91,
+   "d": "Dec 3, 2026"
   },
   "INTC": {
-   "px": 60.49,
-   "mc": 321.5,
+   "px": 63.06,
+   "mc": 335.2,
    "pe": null,
-   "chg": -3.28,
-   "d": "Dec 2, 2026"
+   "chg": 5.89,
+   "d": "Dec 3, 2026"
   },
   "CRWV": {
-   "px": 52.09,
-   "mc": 29.0,
+   "px": 54.62,
+   "mc": 30.4,
    "pe": null,
-   "chg": 2.08,
-   "d": "Dec 2, 2026"
+   "chg": 7.25,
+   "d": "Dec 3, 2026"
   },
   "NBIS": {
-   "px": 102.3,
-   "mc": 30.0,
-   "pe": 168.9,
-   "chg": -1.29,
-   "d": "Dec 2, 2026"
+   "px": 114.85,
+   "mc": 33.6,
+   "pe": null,
+   "chg": 15.01,
+   "d": "Dec 3, 2026"
   },
   "DELL": {
-   "px": 357.33,
-   "mc": 227.2,
-   "pe": 14.9,
-   "chg": 1.23,
-   "d": "Dec 2, 2026"
+   "px": 376.18,
+   "mc": 239.2,
+   "pe": 21.9,
+   "chg": 7.61,
+   "d": "Dec 3, 2026"
   },
   "IBM": {
-   "px": 252.69,
-   "mc": 238.8,
-   "pe": 21.0,
-   "chg": 2.49,
-   "d": "Dec 2, 2026"
+   "px": 274.67,
+   "mc": 259.6,
+   "pe": 23.4,
+   "chg": 9.08,
+   "d": "Dec 3, 2026"
   },
   "SMCI": {
-   "px": 25.59,
-   "mc": 16.9,
-   "pe": 5.4,
-   "chg": -0.13,
-   "d": "Dec 2, 2026"
+   "px": 25.93,
+   "mc": 17.1,
+   "pe": 5.5,
+   "chg": 2.02,
+   "d": "Dec 3, 2026"
   },
   "PLTR": {
-   "px": 183.87,
-   "mc": 443.0,
-   "pe": 126.5,
-   "chg": 1.84,
-   "d": "Dec 2, 2026"
+   "px": 181.77,
+   "mc": 438.0,
+   "pe": 122.0,
+   "chg": 0.13,
+   "d": "Dec 3, 2026"
   },
   "MU": {
-   "px": 720.0,
-   "mc": 922.3,
-   "pe": 9.8,
-   "chg": -1.58,
-   "d": "Dec 2, 2026"
+   "px": 761.1,
+   "mc": 863.8,
+   "pe": 10.2,
+   "chg": 7.38,
+   "d": "Dec 3, 2026"
   },
   "TSM": {
-   "px": 370.73,
-   "mc": 1922.8,
-   "pe": 24.3,
-   "chg": -2.01,
-   "d": "Dec 2, 2026"
+   "px": 376.05,
+   "mc": 1950.4,
+   "pe": 24.0,
+   "chg": 2.56,
+   "d": "Dec 3, 2026"
   },
   "ARM": {
-   "px": 173.82,
-   "mc": 186.0,
-   "pe": 205.7,
-   "chg": -3.15,
-   "d": "Dec 2, 2026"
+   "px": 179.63,
+   "mc": 192.2,
+   "pe": 206.5,
+   "chg": 5.39,
+   "d": "Dec 3, 2026"
   },
   "ANET": {
-   "px": 198.89,
-   "mc": 251.3,
-   "pe": 52.5,
-   "chg": 1.62,
-   "d": "Dec 2, 2026"
+   "px": 201.15,
+   "mc": 254.1,
+   "pe": 53.9,
+   "chg": 2.11,
+   "d": "Dec 3, 2026"
   },
   "VRT": {
-   "px": 203.05,
-   "mc": 78.2,
-   "pe": 37.9,
-   "chg": 0.2,
-   "d": "Dec 2, 2026"
+   "px": 205.54,
+   "mc": 79.1,
+   "pe": 38.4,
+   "chg": 3.19,
+   "d": "Dec 3, 2026"
   },
   "CEG": {
-   "px": 261.15,
-   "mc": 91.8,
-   "pe": 20.3,
-   "chg": 3.05,
-   "d": "Dec 2, 2026"
+   "px": 263.5,
+   "mc": 92.6,
+   "pe": 21.2,
+   "chg": 1.35,
+   "d": "Dec 3, 2026"
   },
   "VST": {
-   "px": 134.19,
-   "mc": 45.5,
-   "pe": 17.7,
-   "chg": 2.43,
-   "d": "Dec 2, 2026"
+   "px": 133.72,
+   "mc": 45.4,
+   "pe": 18.1,
+   "chg": 0.56,
+   "d": "Dec 3, 2026"
   },
   "MRVL": {
-   "px": 153.92,
-   "mc": 135.1,
-   "pe": 96.8,
-   "chg": 0.16,
-   "d": "Dec 2, 2026"
+   "px": 161.45,
+   "mc": 145.3,
+   "pe": 53.1,
+   "chg": 7.63,
+   "d": "Dec 3, 2026"
   },
   "QCOM": {
-   "px": 166.48,
-   "mc": 178.1,
-   "pe": 13.4,
-   "chg": -2.46,
-   "d": "Dec 2, 2026"
+   "px": 169.03,
+   "mc": 180.9,
+   "pe": 13.3,
+   "chg": 2.26,
+   "d": "Dec 3, 2026"
   },
   "ASML": {
-   "px": 1310.97,
-   "mc": 505.3,
-   "pe": 32.8,
-   "chg": -1.62,
-   "d": "Dec 2, 2026"
+   "px": 1368.22,
+   "mc": 527.3,
+   "pe": 33.7,
+   "chg": 5.15,
+   "d": "Dec 3, 2026"
   },
   "CRM": {
-   "px": 192.08,
-   "mc": 158.1,
-   "pe": 17.7,
-   "chg": -1.24,
-   "d": "Dec 2, 2026"
+   "px": 182.88,
+   "mc": 150.5,
+   "pe": 16.7,
+   "chg": 6.57,
+   "d": "Dec 3, 2026"
   },
   "IREN": {
-   "px": 16.25,
+   "px": 16.3,
    "mc": 6.9,
    "pe": null,
-   "chg": 3.01,
-   "d": "Dec 2, 2026"
+   "chg": 2.26,
+   "d": "Dec 3, 2026"
   },
   "WULF": {
-   "px": 13.04,
+   "px": 12.9,
    "mc": 6.5,
    "pe": null,
-   "chg": 2.31,
-   "d": "Dec 2, 2026"
+   "chg": 0.74,
+   "d": "Dec 3, 2026"
   },
   "NOW": {
-   "px": 89.98,
-   "mc": 93.4,
-   "pe": 65.3,
-   "chg": -0.66,
-   "d": "Dec 2, 2026"
+   "px": 87.75,
+   "mc": 91.1,
+   "pe": 63.1,
+   "chg": -0.3,
+   "d": "Dec 3, 2026"
   },
   "ADBE": {
-   "px": 222.8,
-   "mc": 86.7,
-   "pe": 12.4,
-   "chg": -0.15,
-   "d": "Dec 2, 2026"
+   "px": 217.81,
+   "mc": 84.8,
+   "pe": 12.2,
+   "chg": -1.18,
+   "d": "Dec 3, 2026"
   },
   "SNOW": {
-   "px": 298.63,
-   "mc": 105.4,
+   "px": 283.61,
+   "mc": 100.1,
    "pe": null,
-   "chg": -0.36,
-   "d": "Dec 2, 2026"
+   "chg": -10.71,
+   "d": "Dec 3, 2026"
   },
   "GEV": {
-   "px": 818.34,
-   "mc": 216.6,
-   "pe": 21.1,
-   "chg": 1.95,
-   "d": "Dec 2, 2026"
+   "px": 841.39,
+   "mc": 222.7,
+   "pe": 22.1,
+   "chg": 3.88,
+   "d": "Dec 3, 2026"
   },
   "ETN": {
-   "px": 352.18,
-   "mc": 136.8,
-   "pe": 35.1,
-   "chg": 0.23,
-   "d": "Dec 2, 2026"
+   "px": 356.01,
+   "mc": 138.3,
+   "pe": 35.6,
+   "chg": 1.72,
+   "d": "Dec 3, 2026"
   },
   "CIFR": {
-   "px": 7.04,
-   "mc": 3.2,
+   "px": 7.39,
+   "mc": 3.4,
    "pe": null,
-   "chg": 2.47,
-   "d": "Dec 2, 2026"
+   "chg": 6.94,
+   "d": "Dec 3, 2026"
   },
   "APLD": {
-   "px": 15.67,
-   "mc": 4.7,
+   "px": 16.17,
+   "mc": 4.9,
    "pe": null,
-   "chg": 2.49,
-   "d": "Dec 2, 2026"
+   "chg": 6.03,
+   "d": "Dec 3, 2026"
   },
   "CORZ": {
-   "px": 12.91,
-   "mc": 4.2,
+   "px": 12.64,
+   "mc": 4.1,
    "pe": null,
-   "chg": 2.26,
-   "d": "Dec 2, 2026"
+   "chg": 0.32,
+   "d": "Dec 3, 2026"
   },
   "LRCX": {
-   "px": 199.14,
-   "mc": 248.8,
-   "pe": 30.8,
-   "chg": -3.71,
-   "d": "Dec 2, 2026"
+   "px": 210.94,
+   "mc": 263.5,
+   "pe": 31.4,
+   "chg": 7.62,
+   "d": "Dec 3, 2026"
   },
   "AMAT": {
-   "px": 331.24,
-   "mc": 262.9,
-   "pe": 27.4,
-   "chg": -4.14,
-   "d": "Dec 2, 2026"
+   "px": 344.08,
+   "mc": 273.1,
+   "pe": 27.3,
+   "chg": 5.07,
+   "d": "Dec 3, 2026"
   },
   "KLAC": {
-   "px": 147.0,
-   "mc": 191.5,
-   "pe": 38.1,
-   "chg": -3.71,
-   "d": "Dec 2, 2026"
+   "px": 154.29,
+   "mc": 201.0,
+   "pe": 33.6,
+   "chg": 5.58,
+   "d": "Dec 3, 2026"
   },
   "CSCO": {
-   "px": 101.46,
-   "mc": 400.0,
-   "pe": 27.1,
-   "chg": -0.22,
-   "d": "Dec 2, 2026"
+   "px": 109.06,
+   "mc": 430.0,
+   "pe": 29.0,
+   "chg": 7.92,
+   "d": "Dec 3, 2026"
   },
   "HPE": {
-   "px": 46.15,
-   "mc": 60.7,
-   "pe": 15.2,
-   "chg": -1.12,
-   "d": "Dec 2, 2026"
+   "px": 48.01,
+   "mc": 63.2,
+   "pe": 15.6,
+   "chg": 6.22,
+   "d": "Dec 3, 2026"
   },
   "NTAP": {
-   "px": 167.6,
-   "mc": 32.9,
-   "pe": 22.9,
-   "chg": -6.75,
-   "d": "Dec 2, 2026"
+   "px": 175.19,
+   "mc": 34.2,
+   "pe": 22.3,
+   "chg": 5.19,
+   "d": "Dec 3, 2026"
   },
   "DDOG": {
-   "px": 188.02,
-   "mc": 67.9,
-   "pe": 259.1,
-   "chg": 1.7,
-   "d": "Dec 2, 2026"
+   "px": 190.53,
+   "mc": 68.8,
+   "pe": 264.6,
+   "chg": 0.27,
+   "d": "Dec 3, 2026"
   }
  },
  "extra": {
@@ -3384,7 +3390,7 @@
    "updated": "Nov 24, 2026"
   }
  },
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "queue": [
   "PSTG",
   "NET",
