@@ -82,7 +82,7 @@
      "url": "https://www.newsminimalist.com/articles/ai-debt-selloff-splits-winners-and-losers-in-financing-boom-2890c080"
     },
     {
-     "t": "Oracle rose about 11\u201312% on Nov 23 after NVIDIA brought back Jensen Huang as CEO, then fell about 4% on Nov 24.",
+     "t": "Oracle rose about 11–12% on Nov 23 after NVIDIA brought back Jensen Huang as CEO, then fell about 4% on Nov 24.",
      "d": "Nov 24, 2026",
      "url": "https://finance.yahoo.com/markets/stocks/articles/iren-sinks-15-coreweave-tumbles-170243344.html"
     }
@@ -576,7 +576,7 @@
    "t": "SMCI",
    "name": "Super Micro Computer",
    "sector": "AI servers",
-   "q": "Q1 FY27 \u00b7 quarter to Sep 2026",
+   "q": "Q1 FY27 · quarter to Sep 2026",
    "rev": 53.9,
    "ebitda": 4.8,
    "debt": 8.6,
@@ -614,7 +614,7 @@
     [
      "high",
      "Profits without cash",
-     "Net income was $1.59B in Q1 FY27, yet operations used $434M of cash; fiscal 2026 free cash flow was about \u2212$7B as inventory and receivables ballooned.",
+     "Net income was $1.59B in Q1 FY27, yet operations used $434M of cash; fiscal 2026 free cash flow was about −$7B as inventory and receivables ballooned.",
      "Q1 FY27"
     ],
     [
@@ -680,7 +680,7 @@
    "t": "PLTR",
    "name": "Palantir Technologies",
    "sector": "AI software",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 7.29,
    "ebitda": 3.6,
    "debt": 0.25,
@@ -764,7 +764,7 @@
    "t": "MU",
    "name": "Micron Technology",
    "sector": "Memory chips",
-   "q": "FY2026 \u00b7 year to Sep 3, 2026",
+   "q": "FY2026 · year to Sep 3, 2026",
    "rev": 133.2,
    "ebitda": 109,
    "debt": 5.2,
@@ -789,7 +789,7 @@
     "loop",
     "labRev"
    ],
-   "story": "AI memory demand turned Micron into a cash machine: fiscal 2026 revenue of $133B, an 87% gross margin last quarter, and $68B of net cash. The risk is the memory cycle: prices that rose this fast can fall fast, while capex is climbing to build plants that open in 2027\u20132030.",
+   "story": "AI memory demand turned Micron into a cash machine: fiscal 2026 revenue of $133B, an 87% gross margin last quarter, and $68B of net cash. The risk is the memory cycle: prices that rose this fast can fall fast, while capex is climbing to build plants that open in 2027–2030.",
    "issues": [
     [
      "low",
@@ -806,7 +806,7 @@
     [
      "med",
      "Capex climbing into a cyclical business",
-     "About $25B of capex planned for the first half of fiscal 2027 alone, more in the second half, for plants opening 2027\u20132030.",
+     "About $25B of capex planned for the first half of fiscal 2027 alone, more in the second half, for plants opening 2027–2030.",
      "Sep 2026"
     ]
    ],
@@ -864,7 +864,7 @@
    "t": "TSM",
    "name": "Taiwan Semiconductor (TSMC)",
    "sector": "Chip manufacturing",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 155.2,
    "ebitda": 113.3,
    "debt": 25.7,
@@ -947,7 +947,7 @@
    "t": "ARM",
    "name": "Arm Holdings",
    "sector": "Chip designs (licensing)",
-   "q": "Q2 FY27 \u00b7 quarter to Sep 2026",
+   "q": "Q2 FY27 · quarter to Sep 2026",
    "rev": 5.46,
    "ebitda": 1.13,
    "debt": 0.5,
@@ -1034,7 +1034,7 @@
    "t": "ANET",
    "name": "Arista Networks",
    "sector": "AI data-center networking",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 11.89,
    "ebitda": 5.3,
    "debt": 0,
@@ -1110,7 +1110,7 @@
    "t": "VRT",
    "name": "Vertiv Holdings",
    "sector": "Data-center power and cooling",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 13.12,
    "ebitda": 3.19,
    "debt": 3.36,
@@ -1191,7 +1191,7 @@
    "t": "CEG",
    "name": "Constellation Energy",
    "sector": "Nuclear and gas power",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 31.27,
    "ebitda": 7.95,
    "debt": 24.7,
@@ -1277,7 +1277,7 @@
    "t": "VST",
    "name": "Vistra",
    "sector": "Power generation (gas, nuclear, Texas retail)",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 20.59,
    "ebitda": 7.4,
    "debt": 20.5,
@@ -1366,7 +1366,7 @@
    "t": "MRVL",
    "name": "Marvell Technology",
    "sector": "Custom AI chips and data-center networking",
-   "q": "Q2 FY2027 \u00b7 quarter to Aug 2026",
+   "q": "Q2 FY2027 · quarter to Aug 2026",
    "rev": 9.45,
    "ebitda": 2.85,
    "debt": 5.29,
@@ -1456,7 +1456,7 @@
    "t": "QCOM",
    "name": "Qualcomm",
    "sector": "Phone, car and data-center chips; patent licensing",
-   "q": "Q4 FY2026 \u00b7 quarter to Sep 2026",
+   "q": "Q4 FY2026 · quarter to Sep 2026",
    "rev": 43.12,
    "ebitda": 10.62,
    "debt": 15.11,
@@ -1557,7 +1557,7 @@
    "t": "ASML",
    "name": "ASML Holding",
    "sector": "Chipmaking machines (lithography)",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 44.98,
    "ebitda": 18.44,
    "debt": 2.24,
@@ -1585,19 +1585,19 @@
     [
      "low",
      "Record sales, supply short",
-     "Q3 sales hit a record \u20ac11.7B with a 57.5% gross margin; ASML says its 2027-28 supply will not fully meet customer demand.",
+     "Q3 sales hit a record €11.7B with a 57.5% gross margin; ASML says its 2027-28 supply will not fully meet customer demand.",
      "Oct 2026"
     ],
     [
      "low",
      "Net cash",
-     "About $14.5B of cash versus $2.2B of debt; euro bonds of \u20ac750M or less mature between 2027 and 2032.",
+     "About $14.5B of cash versus $2.2B of debt; euro bonds of €750M or less mature between 2027 and 2032.",
      "Sep 2026"
     ],
     [
      "med",
      "Tied to chipmaker spending",
-     "2026 sales guided to \u20ac44-45B; a slowdown in AI-driven factory building would hit orders, and its China outlook is dimming.",
+     "2026 sales guided to €44-45B; a slowdown in AI-driven factory building would hit orders, and its China outlook is dimming.",
      "Oct 2026"
     ]
    ],
@@ -1643,7 +1643,7 @@
    "t": "CRM",
    "name": "Salesforce",
    "sector": "Business software (CRM, AI agents)",
-   "q": "Q2 FY2027 \u00b7 quarter to Jul 2026",
+   "q": "Q2 FY2027 · quarter to Jul 2026",
    "rev": 43.94,
    "ebitda": 12.9,
    "debt": 42.38,
@@ -1729,7 +1729,7 @@
    "t": "NOW",
    "name": "ServiceNow",
    "sector": "Business software (IT workflow, AI agents)",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 15.43,
    "ebitda": 3.24,
    "debt": 7.52,
@@ -1797,7 +1797,7 @@
      "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
     ],
     [
-     "ServiceNow $4B bond, $38B demand (B\u00f6rse Express)",
+     "ServiceNow $4B bond, $38B demand (Börse Express)",
      "https://www.boerse-express.com/news/articles/servicenow-aktie-38-milliarden-dollar-nachfrage-fuer-anleihe-905348"
     ],
     [
@@ -1815,7 +1815,7 @@
    "t": "ADBE",
    "name": "Adobe",
    "sector": "Creative and marketing software",
-   "q": "Q3 FY2026 \u00b7 quarter to Aug 2026",
+   "q": "Q3 FY2026 · quarter to Aug 2026",
    "rev": 25.97,
    "ebitda": 9.92,
    "debt": 6.36,
@@ -1897,7 +1897,7 @@
    "t": "SNOW",
    "name": "Snowflake",
    "sector": "Cloud data and AI software",
-   "q": "Q2 FY2027 \u00b7 quarter to Jul 2026",
+   "q": "Q2 FY2027 · quarter to Jul 2026",
    "rev": 5.43,
    "ebitda": -1.04,
    "debt": 2.76,
@@ -1979,7 +1979,7 @@
    "t": "IREN",
    "name": "IREN",
    "sector": "AI cloud / data centers (former bitcoin miner)",
-   "q": "Q1 FY2027 \u00b7 quarter to Sep 2026",
+   "q": "Q1 FY2027 · quarter to Sep 2026",
    "rev": 0.7,
    "ebitda": -0.03,
    "debt": 10.21,
@@ -2097,7 +2097,7 @@
    "t": "WULF",
    "name": "TeraWulf",
    "sector": "AI data-center leasing (former bitcoin miner)",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 0.19,
    "ebitda": -0.33,
    "debt": 5.23,
@@ -2218,7 +2218,7 @@
    "t": "GEV",
    "name": "GE Vernova",
    "sector": "Gas turbines, grid equipment and wind",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 44.04,
    "ebitda": 5.05,
    "debt": 2.83,
@@ -2240,7 +2240,7 @@
     "interest",
     "loop"
    ],
-   "story": "GE Vernova sells the gas turbines and grid gear that power new data centers; it holds $16.8B of cash against about $2.8B of borrowings and a record $197B backlog. The main credit change ahead is its roughly \u20ac8B Trench purchase, to be paid half in cash and half with new debt.",
+   "story": "GE Vernova sells the gas turbines and grid gear that power new data centers; it holds $16.8B of cash against about $2.8B of borrowings and a record $197B backlog. The main credit change ahead is its roughly €8B Trench purchase, to be paid half in cash and half with new debt.",
    "issues": [
     [
      "low",
@@ -2256,8 +2256,8 @@
     ],
     [
      "med",
-     "\u20ac8B Trench purchase",
-     "Agreed to buy Trench Group for about \u20ac8B ($9.0B), funded about equally with cash and debt, closing late 2027.",
+     "€8B Trench purchase",
+     "Agreed to buy Trench Group for about €8B ($9.0B), funded about equally with cash and debt, closing late 2027.",
      "Oct 2026"
     ],
     [
@@ -2319,7 +2319,7 @@
    "t": "ETN",
    "name": "Eaton",
    "sector": "Electrical equipment for data centers and grids",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 31.98,
    "ebitda": 7.06,
    "debt": 20.11,
@@ -2414,7 +2414,7 @@
    "t": "CIFR",
    "name": "Cipher Digital",
    "sector": "AI data-center leasing (former bitcoin miner)",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 0.15,
    "ebitda": 0.02,
    "debt": 5.62,
@@ -2535,7 +2535,7 @@
    "t": "APLD",
    "name": "Applied Digital",
    "sector": "AI data-center leasing (former crypto hosting)",
-   "q": "FQ1 2027 \u00b7 quarter to Aug 2026",
+   "q": "FQ1 2027 · quarter to Aug 2026",
    "rev": 0.87,
    "ebitda": -0.12,
    "debt": 6.38,
@@ -2660,7 +2660,7 @@
    "t": "CORZ",
    "name": "Core Scientific",
    "sector": "AI data-center leasing (former bitcoin miner)",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 0.59,
    "ebitda": 0.2,
    "debt": 4.3,
@@ -2785,7 +2785,7 @@
    "t": "LRCX",
    "name": "Lam Research",
    "sector": "Chipmaking machines (etch and deposition)",
-   "q": "FQ1 2027 \u00b7 quarter to Sep 2026",
+   "q": "FQ1 2027 · quarter to Sep 2026",
    "rev": 26.13,
    "ebitda": 10.12,
    "debt": 3.74,
@@ -2877,7 +2877,7 @@
    "t": "AMAT",
    "name": "Applied Materials",
    "sector": "Chipmaking machines (broad equipment)",
-   "q": "FQ4 2026 \u00b7 quarter to Oct 2026",
+   "q": "FQ4 2026 · quarter to Oct 2026",
    "rev": 34.45,
    "ebitda": 11.92,
    "debt": 6.53,
@@ -2969,7 +2969,7 @@
    "t": "KLAC",
    "name": "KLA Corporation",
    "sector": "Chip inspection and measurement tools",
-   "q": "FQ1 2027 \u00b7 quarter to Sep 2026",
+   "q": "FQ1 2027 · quarter to Sep 2026",
    "rev": 14.51,
    "ebitda": 6.58,
    "debt": 5.99,
@@ -3055,7 +3055,7 @@
    "t": "CSCO",
    "name": "Cisco Systems",
    "sector": "Networking and security (AI data-center switches)",
-   "q": "Q1 FY2027 \u00b7 quarter to Oct 2026",
+   "q": "Q1 FY2027 · quarter to Oct 2026",
    "rev": 66.96,
    "ebitda": 20.7,
    "debt": 29.8,
@@ -3141,7 +3141,7 @@
    "t": "HPE",
    "name": "Hewlett Packard Enterprise",
    "sector": "AI servers, storage and networking",
-   "q": "Q4 FY2026 \u00b7 quarter to Oct 2026",
+   "q": "Q4 FY2026 · quarter to Oct 2026",
    "rev": 46.7,
    "ebitda": 8.1,
    "debt": 18.6,
@@ -3231,7 +3231,7 @@
    "t": "NTAP",
    "name": "NetApp",
    "sector": "Data storage (all-flash and cloud storage for AI)",
-   "q": "Q1 FY2027 \u00b7 quarter to Jul 2026",
+   "q": "Q1 FY2027 · quarter to Jul 2026",
    "rev": 7.39,
    "ebitda": 2.1,
    "debt": 2.53,
@@ -3314,7 +3314,7 @@
    "t": "DDOG",
    "name": "Datadog",
    "sector": "Cloud monitoring and observability software",
-   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "q": "Q3 2026 · quarter to Sep 2026",
    "rev": 4.28,
    "ebitda": 0.17,
    "debt": 1.31,
@@ -3414,5 +3414,8 @@
   "UBER",
   "HOOD",
   "SOFI"
+ ],
+ "requests": [
+  "ANT"
  ]
 }
