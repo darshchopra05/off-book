@@ -349,7 +349,7 @@ const ASOF="Nov 12, 2026";
 const NOTCH=["AAA","AA+","AA","AA-","A+","A","A-","BBB+","BBB","BBB-","BB+","BB","BB-","B+","B","B-","CCC"];
 const PD1Y=[0.00,0.01,0.02,0.03,0.04,0.05,0.07,0.10,0.15,0.25,0.40,0.60,1.0,2.0,3.5,6.0,25];
 const C=(o)=>o;
-const COS=[
+const COS_ALL=[
 C({t:"NVDA",q:"Q2 FY27 · quarter to Jul 2026",biz:5,name:"NVIDIA",sector:"Semiconductors",rev:303,ebitda:200,debt:33.4,cash:56.6,interest:1.0,ocf:140,capex:10,offBS:133,backlog:null,loop:25,labRev:15,vendorFin:63,floatShare:.05,rating:"AA- / Aa2",notch:3,cds:78,
  est:["ebitda","interest","ocf","capex","offBS","loop","labRev","vendorFin"],
  story:"The most profitable company in the buildout, and increasingly its financier. On Nov 12, 2026, co-founder Jensen Huang resigned as CEO; CFO Colette Kress is interim CEO. NVIDIA now invests in, guarantees for and buys capacity from the same customers that buy its chips.",
@@ -479,13 +479,17 @@ C({t:"NBIS",q:"Q3 2026 · reported Nov 12, 2026",biz:12,name:"Nebius",sector:"AI
  ["med","Two customers carry the backlog","Microsoft ($17.4–19.4B) and Meta (up to ~$27B).","Sep 2025 and 2026"],
  ["med","NVIDIA is investor and supplier","NVIDIA put $2B into Nebius in March and sells it the GPUs.","Mar 2026"]]}),
 ];
-const NODES={WULF:"TeraWulf",CIFR:"Cipher Mining",INTX:"Intersect Power",WIZ:"Wiz",IREN:"IREN",NSCL:"Nscale",LMBD:"Lambda",SCALE:"Scale AI",SMSG:"Samsung",SFTB:"SoftBank",OAI:"OpenAI",ANTH:"Anthropic",SPV:"Blue Owl JV",DEV:"Data-center developers",XAI:"xAI",SPX:"SpaceX",GOV:"US government"};
+const DROP=new Set(["COST","LLY","WMT","XOM","NFLX"]); /* not AI businesses */
+const CORE_X=["ANT","SPCX","TSM","MU","CEG"]; /* core companies whose data comes from live.json */
+let COS=COS_ALL.filter(c=>!DROP.has(c.t));
+function syncCore(){const pick=t=>COS_ALL.find(c=>c.t===t)||(LIVE.extra||{})[t];const L=Array.isArray(LIVE.core)?LIVE.core.map(pick).filter(Boolean):[];COS=L.length>=5?L:COS_ALL.filter(c=>!DROP.has(c.t)).concat(CORE_X.map(t=>(LIVE.extra||{})[t]).filter(Boolean))}
+const NODES={WULF:"TeraWulf",CIFR:"Cipher Mining",INTX:"Intersect Power",WIZ:"Wiz",IREN:"IREN",NSCL:"Nscale",LMBD:"Lambda",SCALE:"Scale AI",SMSG:"Samsung",SFTB:"SoftBank",OAI:"OpenAI",SPV:"Blue Owl JV",DEV:"Data-center developers",XAI:"xAI",GOV:"US government"};
 const DEALS=[
  {dt:"Q1 2026",a:"NVDA",b:"OAI",kind:"equity",val:30,out:"NVIDIA bought a $30B stake in OpenAI",back:"OpenAI committed ~5 GW of NVIDIA systems"},
  {dt:"Aug 2026",a:"NVDA",b:"OAI",kind:"back",val:105,out:"NVIDIA guarantees $105B for SB Energy's Ohio campus",back:"The campus serves OpenAI demand"},
  {dt:"Oct 2025",a:"AMD",b:"OAI",kind:"equity",val:null,vl:"6 GW",out:"AMD granted a warrant for up to 160M shares at $0.01",back:"OpenAI deploys up to 6 GW of AMD GPUs"},
  {dt:"Feb 2026",a:"AMD",b:"META",kind:"equity",val:100,out:"AMD granted Meta a warrant for up to 160M shares",back:"Meta buys ~6 GW of AMD compute over five years"},
- {dt:"2026",a:"AMD",b:"ANTH",kind:"equity",val:5,out:"AMD may invest up to $5B in Anthropic",back:"Anthropic plans a multi-gigawatt AMD deployment"},
+ {dt:"2026",a:"AMD",b:"ANT",kind:"equity",val:5,out:"AMD may invest up to $5B in Anthropic",back:"Anthropic plans a multi-gigawatt AMD deployment"},
  {dt:"Sep 2025",a:"OAI",b:"ORCL",kind:"buy",val:300,out:"OpenAI committed ~$300B of Oracle cloud over five years",back:"Oracle borrows to build it, then buys NVIDIA GPUs"},
  {dt:"2025–2026",a:"ORCL",b:"NVDA",kind:"buy",val:null,vl:"GPUs",out:"Oracle buys NVIDIA GPUs to fill OpenAI capacity",back:"NVIDIA is also an OpenAI shareholder"},
  {dt:"2025",a:"ORCL",b:"DEV",kind:"back",val:56,out:"Oracle leases campuses financed by bank loans ($38B TX/WI, $18B NM)",back:"Developers' lenders depend on Oracle's rent"},
@@ -498,9 +502,9 @@ const DEALS=[
  {dt:"Mar 2026",a:"NVDA",b:"NBIS",kind:"equity",val:2,out:"NVIDIA invested $2B in Nebius (Mar 2026)",back:"Nebius buys NVIDIA GPUs"},
  {dt:"Nov 2025; Feb 2026",a:"OAI",b:"AMZN",kind:"buy",val:138,out:"OpenAI committed $138B to AWS ($38B in Nov 2025, plus $100B over 8 years in Feb 2026)",back:"Includes ~2 GW of Amazon's own Trainium chips"},
  {dt:"Feb 2026",a:"AMZN",b:"OAI",kind:"equity",val:50,out:"Amazon is investing $50B in OpenAI: $15B up front, $35B once conditions are met",back:"The money is tied to OpenAI's bigger AWS commitment; if the partnership ends, the $35B goes too"},
- {dt:"2023–2024",a:"AMZN",b:"ANTH",kind:"equity",val:null,vl:"notes",out:"Amazon holds Anthropic convertible notes",back:"Anthropic trains on AWS"},
- {dt:"2023–2025",a:"GOOGL",b:"ANTH",kind:"equity",val:null,vl:"tens of $B",out:"Alphabet is a large Anthropic investor",back:"Anthropic buys Google Cloud TPU capacity"},
- {dt:"Q4 2025",a:"ANTH",b:"AVGO",kind:"buy",val:21,out:"Anthropic placed ~$21B of TPU rack orders (reported 2025)",back:"Broadcom builds the TPUs it co-designs with Google"},
+ {dt:"2023–2024",a:"AMZN",b:"ANT",kind:"equity",val:null,vl:"notes",out:"Amazon holds Anthropic convertible notes",back:"Anthropic trains on AWS"},
+ {dt:"2023–2025",a:"GOOGL",b:"ANT",kind:"equity",val:null,vl:"tens of $B",out:"Alphabet is a large Anthropic investor",back:"Anthropic buys Google Cloud TPU capacity"},
+ {dt:"Q4 2025",a:"ANT",b:"AVGO",kind:"buy",val:21,out:"Anthropic placed ~$21B of TPU rack orders (reported 2025)",back:"Broadcom builds the TPUs it co-designs with Google"},
  {dt:"Oct 2025",a:"OAI",b:"AVGO",kind:"buy",val:null,vl:"10 GW",out:"OpenAI and Broadcom co-develop 10 GW of custom accelerators",back:"Value undisclosed"},
  {dt:"Ongoing",a:"GOOGL",b:"AVGO",kind:"buy",val:null,vl:"TPUs",out:"Google's TPUs are co-designed and supplied by Broadcom",back:"Broadcom's largest custom-chip customer"},
  {dt:"2022 figure; Gemini deal 2025",a:"GOOGL",b:"AAPL",kind:"buy",val:20,out:"Google pays Apple ~$20B a year to be Safari's default search",back:"Apple licenses Gemini for Siri"},
@@ -509,28 +513,28 @@ const DEALS=[
  {dt:"Aug 2025",a:"GOV",b:"INTC",kind:"equity",val:8.9,out:"The US government took ~10% of Intel",back:"Converted CHIPS Act grants into equity"},
  {dt:"2025",a:"DELL",b:"XAI",kind:"buy",val:null,vl:"servers",out:"Dell sells AI servers to xAI",back:"xAI funds purchases with debt and equity"},
  {dt:"2024–2025",a:"DELL",b:"CRWV",kind:"buy",val:null,vl:"servers",out:"Dell sells AI servers to CoreWeave",back:"CoreWeave funds them with asset-backed debt"},
- {dt:"Nov 2026 (reported)",a:"NVDA",b:"ANTH",kind:"equity",val:10,out:"NVIDIA is to buy $10B of Anthropic shares in a private sale alongside its IPO",back:"Anthropic is a large buyer of NVIDIA-based compute"},
- {dt:"Nov 2026 (reported)",a:"GOOGL",b:"ANTH",kind:"equity",val:10,out:"Google is to buy $10B of Anthropic shares in the IPO private sale",back:"Anthropic buys Google Cloud TPU capacity"},
- {dt:"Nov 2026 (reported)",a:"AMD",b:"ANTH",kind:"equity",val:null,vl:"part of $26B",out:"AMD joins the $26B private share sale alongside Anthropic's IPO",back:"Anthropic plans a multi-gigawatt AMD deployment"},
- {dt:"Nov 2026 (reported)",a:"AVGO",b:"ANTH",kind:"equity",val:null,vl:"part of $26B",out:"Broadcom joins the $26B private share sale alongside Anthropic's IPO",back:"Anthropic buys TPU racks Broadcom builds"},
- {dt:"Nov 2026 (reported)",a:"MSFT",b:"ANTH",kind:"equity",val:null,vl:"part of $26B",out:"Microsoft joins the $26B private share sale alongside Anthropic's IPO",back:"Anthropic models are sold through Microsoft's cloud"},
- {dt:"Q3 2026",a:"TSLA",b:"SPX",kind:"back",val:null,vl:"tens of $B",out:"Tesla and SpaceX plan the Terafab chip fab",back:"Cost split unresolved; merger being explored"},
- {dt:"2015; value Jun 2026",a:"GOOGL",b:"SPX",kind:"equity",val:94.1,out:"Alphabet owns about 6% of SpaceX, worth $94.1B on Jun 30, 2026 (it paid $900M in 2015)",back:"Most of it is locked up after SpaceX's June 2026 IPO, and swings in its value move Alphabet's reported profit"},
- {dt:"Jun 2026",a:"GOOGL",b:"SPX",kind:"buy",val:29.4,out:"Google pays SpaceX $920M a month for about 110,000 NVIDIA GPUs, Oct 2026 to Jun 2029",back:"Google calls it bridge capacity for Gemini Enterprise; either side can exit on 90 days' notice after Dec 31, 2026"},
- {dt:"Oct 2025; Apr 2026",a:"ANTH",b:"GOOGL",kind:"buy",val:null,vl:"1 GW + 3.5 GW",out:"Anthropic rents up to 1 million Google TPUs (Oct 2025), then about 3.5 GW more from 2027 (Apr 2026)",back:"Broadcom says the added capacity depends on Anthropic's continued commercial success"},
+ {dt:"Nov 2026 (reported)",a:"NVDA",b:"ANT",kind:"equity",val:10,out:"NVIDIA is to buy $10B of Anthropic shares in a private sale alongside its IPO",back:"Anthropic is a large buyer of NVIDIA-based compute"},
+ {dt:"Nov 2026 (reported)",a:"GOOGL",b:"ANT",kind:"equity",val:10,out:"Google is to buy $10B of Anthropic shares in the IPO private sale",back:"Anthropic buys Google Cloud TPU capacity"},
+ {dt:"Nov 2026 (reported)",a:"AMD",b:"ANT",kind:"equity",val:null,vl:"part of $26B",out:"AMD joins the $26B private share sale alongside Anthropic's IPO",back:"Anthropic plans a multi-gigawatt AMD deployment"},
+ {dt:"Nov 2026 (reported)",a:"AVGO",b:"ANT",kind:"equity",val:null,vl:"part of $26B",out:"Broadcom joins the $26B private share sale alongside Anthropic's IPO",back:"Anthropic buys TPU racks Broadcom builds"},
+ {dt:"Nov 2026 (reported)",a:"MSFT",b:"ANT",kind:"equity",val:null,vl:"part of $26B",out:"Microsoft joins the $26B private share sale alongside Anthropic's IPO",back:"Anthropic models are sold through Microsoft's cloud"},
+ {dt:"Q3 2026",a:"TSLA",b:"SPCX",kind:"back",val:null,vl:"tens of $B",out:"Tesla and SpaceX plan the Terafab chip fab",back:"Cost split unresolved; merger being explored"},
+ {dt:"2015; value Jun 2026",a:"GOOGL",b:"SPCX",kind:"equity",val:94.1,out:"Alphabet owns about 6% of SpaceX, worth $94.1B on Jun 30, 2026 (it paid $900M in 2015)",back:"Most of it is locked up after SpaceX's June 2026 IPO, and swings in its value move Alphabet's reported profit"},
+ {dt:"Jun 2026",a:"GOOGL",b:"SPCX",kind:"buy",val:29.4,out:"Google pays SpaceX $920M a month for about 110,000 NVIDIA GPUs, Oct 2026 to Jun 2029",back:"Google calls it bridge capacity for Gemini Enterprise; either side can exit on 90 days' notice after Dec 31, 2026"},
+ {dt:"Oct 2025; Apr 2026",a:"ANT",b:"GOOGL",kind:"buy",val:null,vl:"1 GW + 3.5 GW",out:"Anthropic rents up to 1 million Google TPUs (Oct 2025), then about 3.5 GW more from 2027 (Apr 2026)",back:"Broadcom says the added capacity depends on Anthropic's continued commercial success"},
  {dt:"Aug 2025",a:"META",b:"GOOGL",kind:"buy",val:10,out:"Meta signed a six-year Google Cloud deal worth over $10B",back:"Meta rents Google capacity for AI instead of building all of it"},
  {dt:"Feb 2026 (reported)",a:"META",b:"GOOGL",kind:"buy",val:null,vl:"multi-$B",out:"Meta agreed to rent Google TPUs in a multi-year deal (reported by The Information)",back:"Talks on Meta buying TPUs for its own data centers were reported separately"},
  {dt:"Aug 2025",a:"GOOGL",b:"WULF",kind:"back",val:3.2,out:"Google backstops $3.2B of Fluidstack's lease payments at TeraWulf",back:"In return Google got warrants for about 14% of TeraWulf; the backstop helped TeraWulf sell $3.2B of junk bonds"},
  {dt:"Sep 2025",a:"GOOGL",b:"CIFR",kind:"back",val:1.4,out:"Google backstops $1.4B of Fluidstack's lease payments at Cipher Mining",back:"In return Google got warrants for about 5.4% of Cipher"},
  {dt:"Mar 2026",a:"GOOGL",b:"INTX",kind:"equity",val:4.75,out:"Alphabet bought power developer Intersect for $4.75B cash plus debt",back:"Brings several gigawatts of power and data-center projects in-house"},
  {dt:"Mar 2026",a:"GOOGL",b:"WIZ",kind:"equity",val:32,out:"Google closed its $32B purchase of cloud-security company Wiz",back:"The largest deal in Google's history, paid in cash"},
- {dt:"Apr 2026",a:"ANTH",b:"AVGO",kind:"buy",val:null,vl:"3.5 GW",out:"Broadcom will supply about 3.5 GW of Google-designed TPU capacity to Anthropic from 2027",back:"Broadcom says it depends on Anthropic's continued commercial success"},
- {dt:"Nov 2025",a:"ANTH",b:"MSFT",kind:"buy",val:30,out:"Anthropic committed to buy $30B of Azure compute, with an option on up to 1 GW more",back:"In the same deal Microsoft agreed to invest up to $5B and NVIDIA up to $10B in Anthropic"},
+ {dt:"Apr 2026",a:"ANT",b:"AVGO",kind:"buy",val:null,vl:"3.5 GW",out:"Broadcom will supply about 3.5 GW of Google-designed TPU capacity to Anthropic from 2027",back:"Broadcom says it depends on Anthropic's continued commercial success"},
+ {dt:"Nov 2025",a:"ANT",b:"MSFT",kind:"buy",val:30,out:"Anthropic committed to buy $30B of Azure compute, with an option on up to 1 GW more",back:"In the same deal Microsoft agreed to invest up to $5B and NVIDIA up to $10B in Anthropic"},
  {dt:"Nov 2025",a:"MSFT",b:"IREN",kind:"buy",val:9.7,out:"Microsoft signed a five-year, $9.7B GPU cloud contract with IREN, 20% paid up front",back:"IREN buys $5.8B of Dell servers with NVIDIA chips to deliver it"},
  {dt:"Oct 2025–2026",a:"MSFT",b:"NSCL",kind:"buy",val:43.8,out:"Microsoft's contracts with Nscale total up to $43.8B through 2033 (per Nscale's filing)",back:"Microsoft has since walked away from some Nscale sites that hit power delays"},
  {dt:"Nov 2025",a:"MSFT",b:"LMBD",kind:"buy",val:null,vl:"multi-$B",out:"Microsoft signed a multibillion-dollar NVIDIA capacity deal with Lambda",back:"Lambda raises outside money to build it"},
  {dt:"Nov 2025",a:"IREN",b:"DELL",kind:"buy",val:5.8,out:"IREN is buying $5.8B of NVIDIA GB300 servers from Dell",back:"Paid for partly with Microsoft's prepayment"},
- {dt:"Nov 2025",a:"NVDA",b:"ANTH",kind:"equity",val:10,out:"NVIDIA committed to invest up to $10B in Anthropic",back:"Anthropic's first 1 GW runs on NVIDIA Grace Blackwell and Vera Rubin systems"},
+ {dt:"Nov 2025",a:"NVDA",b:"ANT",kind:"equity",val:10,out:"NVIDIA committed to invest up to $10B in Anthropic",back:"Anthropic's first 1 GW runs on NVIDIA Grace Blackwell and Vera Rubin systems"},
  {dt:"Feb 2026",a:"META",b:"NVDA",kind:"buy",val:null,vl:"tens of $B",out:"Meta agreed to buy millions of NVIDIA chips over several years, including Vera Rubin",back:"Reported as NVIDIA's largest known customer commitment"},
  {dt:"Sep 2025",a:"META",b:"CRWV",kind:"buy",val:14.2,out:"Meta signed up to $14.2B of CoreWeave capacity through Dec 2031",back:"CoreWeave borrows to build it; the deal lowered its reliance on Microsoft"},
  {dt:"Jun 2025",a:"META",b:"SCALE",kind:"equity",val:14.3,out:"Meta paid $14.3B for 49% of Scale AI",back:"Scale's CEO joined Meta to run its new superintelligence lab"},
@@ -771,7 +775,7 @@ const E=(c,f)=>c.est&&c.est.includes(f)?'<span class="est" title="Estimate">EST<
 const tag=(n,l)=>n==null?`<span class="tag na">${esc(l||"Not rated")}</span>`:`<span class="tag ${band(n)}">${esc(l||NOTCH[n])}</span>`;
 const lines=c=>(c.ai||c.researched)?(c.cm||[]):(CM[c.t]||[]);
 const mkt=c=>(LIVE.px||{})[c.t]||((c.ai||c.researched)?(c.mkt||null):(MKT[c.t]||null));
-const deals=c=>(c.ai||c.researched)?(c.deals||[]):DEALS;
+const deals=c=>(c.ai||c.researched)&&!CORE_X.includes(c.t)?(c.deals||[]):DEALS;
 const cpOf=k=>{const b=CP[k]||CP.OTH,o=S.cp[k]||{};return {...b,...o,k}};
 const cpKey=l=>l.cp||(l.lab?"NEO":"OTH");
 
@@ -1090,13 +1094,13 @@ function moneyCircle(c){const all0=circleData(),E=all0.E,loops=all0.loops.filter
  <div class="sub">How this loop works</div><ol class="why">${steps}</ol><p class="note">Why it matters for credit: if one company in the loop can't pay, ${esc(c.name)} can lose a customer and an investment at the same time.</p></div></div>`}
 
 function home(){
- const rows=COS.map(c=>{const m=mkt(c),b=metrics(c),owed=(CM[c.t]||[]).filter(l=>l.dir==="in"&&l.kind==="contract").reduce((a,l)=>a+l.total,0),h=hidden(c);
+ const rows=COS.map(c=>{const m=mkt(c),b=metrics(c),owed=lines(c).filter(l=>l.dir==="in"&&l.kind==="contract").reduce((a,l)=>a+l.total,0),h=hidden(c);
   return `<tr data-open="${c.t}" tabindex="0"><td class="tk">${c.t}</td><td class="nm">${esc(c.name)}</td><td>${fp(m?.px)}</td><td class="${cls(m?.chg)}">${m?.chg!=null?fpc(m.chg):"—"}</td><td>${tag(c.notch,c.notch==null?"Not rated":NOTCH[c.notch])}</td><td>${tag(b.model)}</td><td>${fb(c.debt)}</td><td>${fb(h.total)}</td><td>${owed?fb(owed):"—"}</td></tr>`}).join("");
  const cards=COS.map(c=>{const m=mkt(c),b=metrics(c),h=hidden(c);return `<div class="mcard" data-open="${c.t}" tabindex="0" role="button"><span><span class="tk">${c.t}</span> <span class="nm">${esc(c.name)}</span></span><span class="num">${fp(m?.px)} <span class="${cls(m?.chg)}">${m?.chg!=null?fpc(m.chg):""}</span></span>
   <span class="r">${tag(b.model,"Off Book "+NOTCH[b.model])} <span class="muted">Agency ${c.notch==null?"NR":NOTCH[c.notch]}</span> · <span>Hidden ${fb(h.total)}</span></span></div>`}).join("");
  const ex=all().filter(c=>!COS.some(x=>x.t===c.t)).sort((a,b)=>(b.researched?1:0)-(a.researched?1:0));
  const totH=COS.reduce((a,c)=>a+hidden(c).total,0),totD=COS.reduce((a,c)=>a+c.debt,0),nLoops=circleData().total,junk=COS.filter(c=>c.notch!=null&&c.notch<=9&&metrics(c).model>9).map(c=>c.name);
- const n=COS.length+extras().length;
+ const n=all().length;
  return `<section class="hero"><span class="kick">Off Book</span><h1>The AI boom runs on IOUs. See who owes what.</h1>
  <p>The AI giants owe more than their balance sheets show: leases on data centers, guarantees, and deals where suppliers fund their own customers. Off Book reads the 10-K footnotes, adds it all up, and shows what happens to the stock if a customer like OpenAI can't pay.</p>
  <div class="stats"><div class="stat"><span class="v">${fb(totH)}</span><span class="l">in obligations off the balance sheets of ${COS.length} AI-exposed companies, next to ${fb(totD)} of reported debt</span></div>
@@ -1105,7 +1109,7 @@ function home(){
  ${PURPOSE}
  ${watchHome()}
  <div class="panel"><div class="ptitle"><h2>Top 4 AI stories today</h2><span class="r">Updated ${esc(LIVE.updated||"")}</span></div><div class="news3">${(LIVE.news||[]).slice(0,4).map(newsCard).join("")}</div></div>
- <div class="panel"><div class="ptitle"><h2>20 AI-exposed large companies</h2><span class="r">Click a company · $ in billions</span></div>
+ <div class="panel"><div class="ptitle"><h2>Top ${COS.length} AI stocks</h2><span class="r">${LIVE.coreAsof?`Ranked by trading volume on ${esc(LIVE.coreAsof)} × correlation with AI stocks (AIQ, 90 days) · `:""}Click a company · $ in billions</span></div>
  <div class="mon-wrap"><div class="tbl"><table class="mon"><thead><tr><th>Ticker</th><th style="text-align:left">Company</th><th>Share price</th><th>Today</th><th>Agency rating</th><th>Off Book rating</th><th>Debt</th><th>Hidden</th><th>Owed to it</th></tr></thead><tbody>${rows}</tbody></table></div></div>
  <div class="mcards">${cards}</div>
  <div class="pbody"><div class="glossary"><div><b>Debt</b>Loans and bonds on the balance sheet.</div><div><b>Hidden</b>70% of leases, plus joint-venture debt and guarantees: obligations not counted as debt.</div><div><b>Owed to it</b>Contracts customers have signed but not yet paid.</div><div><b>Off Book rating</b>Our credit grade, AAA (safest) to CCC. BBB- and above is investment grade; BB+ and below is junk.</div></div>
@@ -1116,7 +1120,7 @@ function home(){
 function matches(q){q=q.trim().toLowerCase();if(!q)return[];return all().filter(c=>c.t.toLowerCase().startsWith(q)||c.name.toLowerCase().includes(q)).slice(0,6)}
 function suggestHTML(q){const ms=matches(q),qq=q.trim();if(!qq)return"";const exact=all().some(c=>c.t.toLowerCase()===qq.toLowerCase()||c.name.toLowerCase()===qq.toLowerCase());
  return `<div class="sugg">${ms.map(c=>`<button type="button" data-open="${esc(c.t)}"><span><b>${esc(c.t)}</b> ${esc(c.name)}</span>${tag(metrics(c).model)}</button>`).join("")}${exact?"":`<button type="button" data-q="${esc(qq)}"><span>Look up <b>${esc(qq.toUpperCase())}</b></span><span class="muted">not researched yet</span></button>`}</div>`}
-const ALIAS={google:"GOOGL",goog:"GOOGL",facebook:"META",fb:"META",supermicro:"SMCI","super micro":"SMCI",taiwan:"TSM",tsmc:"TSM",exxon:"XOM",lilly:"LLY",constellation:"CEG",arista:"ANET",vertiv:"VRT",micron:"MU",coreweave:"CRWV",nebius:"NBIS"};
+const ALIAS={anthropic:"ANT",claude:"ANT",spacex:"SPCX","space x":"SPCX",starlink:"SPCX",google:"GOOGL",goog:"GOOGL",facebook:"META",fb:"META",supermicro:"SMCI","super micro":"SMCI",taiwan:"TSM",tsmc:"TSM",exxon:"XOM",lilly:"LLY",constellation:"CEG",arista:"ANET",vertiv:"VRT",micron:"MU",coreweave:"CRWV",nebius:"NBIS"};
 function go(q){q=ALIAS[q.trim().toLowerCase()]||q;const ms=matches(q),qq=q.trim();if(!qq)return;const ex=all().find(c=>c.t.toLowerCase()===qq.toLowerCase()||c.name.toLowerCase()===qq.toLowerCase())||(ms.length===1?ms[0]:null);
  if(ex){location.hash="co-"+ex.t.toLowerCase();return}location.hash="q-"+encodeURIComponent(qq.toLowerCase())}
 const PER_DAY=5;
@@ -1127,7 +1131,7 @@ function pending(q){const pv=Object.entries(NODES).find(([k,n])=>n.toLowerCase()
  const T=q.toUpperCase(),Q=(LIVE.queue||[]).map(x=>String(x).toUpperCase()),i=Q.indexOf(T),days=i<0?null:Math.ceil((i+1)/PER_DAY),n=extras().length;
  return `<div class="panel"><div class="ptitle"><h2>${esc(T)} isn't researched yet</h2></div><div class="pbody">
  <p class="prose">${i>=0?`It's <b>number ${i+1}</b> on the research list. Off Book adds ${PER_DAY} companies a day from their latest filings and closing prices, so ${esc(T)} should arrive in <b>about ${days} day${days===1?"":"s"}</b>.`:`It isn't on the research list yet. Off Book adds ${PER_DAY} companies a day from their latest filings, in the order on the list below.`}</p>
- <p class="prose">Right now Off Book covers ${COS.length+n} companies from current filings: the 20 AI-exposed large companies plus ${n} more.</p>
+ <p class="prose">Right now Off Book covers ${COS.length+n} companies from current filings: the ${COS.length} AI-exposed large companies plus ${n} more.</p>
  <div style="display:flex;flex-wrap:wrap;gap:10px">${window.claude?`<button class="btn" type="button" data-ask="${esc(q)}">See an estimated report now</button>`:""}<a class="btn ghost" href="#home">Back to researched stocks</a></div>
  <p class="note">The estimated report is written instantly by an AI model from what it already knows. That knowledge stops at an earlier date and it can't look up today's price, so its figures are often a year or more old. Researched reports use the latest filings instead.</p>
  ${Q.length?`<div class="sub">Next on the research list</div><p class="note">${Q.slice(0,15).map((x,j)=>`${j+1}. ${esc(x)}`).join(" · ")}${Q.length>15?` · and ${Q.length-15} more`:""}</p>`:""}</div></div>`}
@@ -1139,7 +1143,7 @@ async function ask(q){
  const ctl=new AbortController();S.asking=true;document.getElementById("lcancel").onclick=()=>{ctl.abort();S.asking=false;location.hash="home"};
  let sample=null;try{sample=await window.claude?.use?.("sample")}catch(e){}
  const msg=document.getElementById("lmsg");if(!msg||location.hash!=="#run"||ctl.signal.aborted)return;
- if(!sample){S.asking=false;msg.textContent="Instant analysis isn't available in this view. The 20 covered companies and any researched stocks are available now.";return}
+ if(!sample){S.asking=false;msg.textContent="Instant analysis isn't available in this view. The main covered companies and any researched stocks are available now.";return}
  const prompt=`You are a senior credit analyst who reads 10-Ks and 10-Qs closely. The user searched "${q}". Identify the US-listed public company. Give last-twelve-months figures in US$ billions from the most recent filing you know of, and say exactly which quarter that is in "q" (e.g. "Q2 2026"). Estimate when unsure and list estimated fields in "est". Reply with only one JSON object:
 {"t":"TICKER","name":"","sector":"","q":"","rev":0,"ebitda":0,"debt":0,"cash":0,"interest":0,"ocf":0,"capex":0,"offBS":0,"backlog":null,"loop":0,"labRev":0,"vendorFin":0,"floatShare":0.15,"biz":7,"rating":"S&P / Moody's or Not rated","notch":null,"cds":null,"est":[],"story":"2 plain-English sentences on the credit picture","issues":[["high|med|low","title","detail with numbers","date or quarter"]],"deals":[{"dt":"month year","a":"TICKER or name","b":"TICKER or name","kind":"equity|buy|back","val":null,"vl":"","out":"","back":""}],"cm":[{"id":"short","dir":"in|out","kind":"contract|lease|jv|guarantee|purchase|warrant","label":"","total":0,"yrs":5,"dt":"month year","cp":"OAI|ANTH|HYP|NEO|OTH","m":0.3,"drop":0.8,"shares":0}],"mkt":{"px":0,"mc":0,"pe":null,"d":"date of that price"}}
 Definitions: offBS = leases, guarantees, purchase obligations and JV debt outside funded debt. loop = % of backlog tied to counterparties this company or its suppliers fund. labRev = % of revenue from AI labs. vendorFin = $ of equity, warrants or backstops given to customers. biz = business-risk notch 0-16 (1 very stable, 12 speculative). notch = agency rating index into [AAA,AA+,AA,AA-,A+,A,A-,BBB+,BBB,BBB-,BB+,BB,BB-,B+,B,B-,CCC] or null. cds = 5-year CDS in bp or null. cm = material commitments: dir "in" = signed contracts customers owe it (cp = who owes: OAI OpenAI, ANTH Anthropic, HYP big tech, NEO neoclouds/startups, OTH other; m = profit margin; drop = share of lost revenue that still hits profit), "out" = what it owes (shares for warrants in billions). mkt = the last share price, market cap ($B) and trailing P/E you know, with its date. Issues = what doesn't show on the balance sheet. If not a real public company reply {"error":"reason"}.`;
@@ -1153,7 +1157,7 @@ Definitions: offBS = leases, guarantees, purchase obligations and JV debt outsid
    mkt:r.mkt&&n(r.mkt,"px")>0&&n(r.mkt,"mc")>0?{px:n(r.mkt,"px"),mc:n(r.mkt,"mc"),pe:r.mkt.pe==null?null:n(r.mkt,"pe",null),d:str(r.mkt.d)}:null,ai:true,ranAt:new Date().toISOString().slice(0,10)};
   if(COS.some(x=>x.t===c.t)||(LIVE.extra||{})[c.t]){location.hash="co-"+c.t.toLowerCase();return}
   S.ai[c.t]=c;saveAI();location.hash="co-"+c.t.toLowerCase();
- }catch(e){if(e.code==="cancelled")return;msg.textContent=e.code==="not_granted"||e.code==="sampling_disabled"?"Instant analysis wasn't allowed for this page. The 20 covered companies are available now.":e.code==="rate_limited"?"Too many requests right now. Try again in a minute.":"The analysis didn't finish. Try again."}
+ }catch(e){if(e.code==="cancelled")return;msg.textContent=e.code==="not_granted"||e.code==="sampling_disabled"?"Instant analysis wasn't allowed for this page. The main covered companies are available now.":e.code==="rate_limited"?"Too many requests right now. Try again in a minute.":"The analysis didn't finish. Try again."}
 }
 
 /* ===== deals ===== */
@@ -1192,7 +1196,7 @@ function report(c){
  const head=`<div class="eqh"><span class="tk">${esc(c.t)}</span><h1>${esc(c.name)}</h1>${watchBtn(c)}</div>
  <div class="eqh" style="margin-top:6px">${m?`<span class="px">${fp(m.px)}</span><span class="${cls(m.chg)} num">${m.chg!=null?fpc(m.chg)+" today":""}</span><span class="muted">Market value ${fb(m.mc)} · price as of ${esc(m.d)}</span>`:'<span class="muted">No share price available</span>'}
  <span class="chips">${tag(c.notch,"Agency "+c.rating)} ${tag(b.model,"Off Book rating "+NOTCH[b.model])} ${cn!=null?tag(cn,"Bond market "+NOTCH[cn]):""}<span class="muted" style="font-size:13px">${esc(c.sector)}</span></span></div>
- ${c.ai?`<div class="banner"><span><b>Estimated report.</b> Instant analysis uses an AI model's built-in knowledge, which ends at an earlier date and can't browse live data. These figures reflect <b>${esc(c.q||"an earlier quarter")}</b> and the price is from <b>${esc(c.mkt?.d||"an earlier date")}</b>, so they may be out of date.</span><span>Stocks on the researched list (the 20 covered companies plus any added to the daily refresh) use the latest filings and closing prices instead.</span><span><button class="btn ghost" type="button" data-refresh="${esc(c.t)}">Run it again</button></span></div>`:""}
+ ${c.ai?`<div class="banner"><span><b>Estimated report.</b> Instant analysis uses an AI model's built-in knowledge, which ends at an earlier date and can't browse live data. These figures reflect <b>${esc(c.q||"an earlier quarter")}</b> and the price is from <b>${esc(c.mkt?.d||"an earlier date")}</b>, so they may be out of date.</span><span>Stocks on the researched list (the main covered companies plus any added to the daily refresh) use the latest filings and closing prices instead.</span><span><button class="btn ghost" type="button" data-refresh="${esc(c.t)}">Run it again</button></span></div>`:""}
  ${c.researched?`<div class="banner" style="border-color:var(--line);background:var(--panel)"><span>Researched on request from the latest filings · ${esc(c.q||"")} · updated ${esc(c.updated||LIVE.updated||"")}</span></div>`:""}`;
  // overview + news + under the hood
  const news=live(c.t);
@@ -1460,7 +1464,7 @@ app.addEventListener("change",e=>{const c=cur();if(!c)return;const st=sc(c);if(e
 app.addEventListener("toggle",e=>{if(e.target.classList&&e.target.classList.contains("adv"))S.advOpen=e.target.open},true);
 app.addEventListener("keydown",e=>{const d=e.target.closest&&e.target.closest("[data-deal],tr[data-open],.mcard[data-open]");if(d&&(e.key==="Enter"||e.key===" ")){e.preventDefault();d.click()}});
 /* load today's live data */
-function applyLive(j){if(!j||typeof j!=="object")return;LIVE={...LIVE0,...j,co:{...LIVE0.co,...(j.co||{})}};Object.values(LIVE.extra||{}).forEach(c=>{c.researched=true;delete c.ai});}
+function applyLive(j){if(!j||typeof j!=="object")return;LIVE={...LIVE0,...j,co:{...LIVE0.co,...(j.co||{})}};Object.values(LIVE.extra||{}).forEach(c=>{c.researched=true;delete c.ai});syncCore();}
 render();
 fetch("live.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){applyLive(j);const y=window.scrollY;render(true);window.scrollTo(0,y)}}).catch(()=>{});
 
