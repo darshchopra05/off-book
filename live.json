@@ -1,49 +1,55 @@
 {
- "updated": "Dec 19, 2026, 8:53 AM CT",
+ "updated": "Dec 19, 2026, 7:05 PM CT",
  "news": [
   {
-   "title": "Anthropic is fast-tracked into the Nasdaq 100 while CoreWeave is set to be removed; JPMorgan sees about $18.7B of index-fund buying for Anthropic",
-   "date": "Dec 19, 2026",
-   "src": "Briefs",
-   "url": "https://www.briefs.co/news/anthropic-fast-tracked-into-the-nasdaq-100-micron-s-dip-and/",
-   "why": "Index inclusion brings steady new buyers to Anthropic's shares, while CoreWeave, a heavily indebted AI cloud, loses that automatic demand just as lenders grow choosier.",
+   "title": "Wall Street grows wary of AI debt: Morgan Stanley sees over half of ~$3.8T in 2026\u201328 hyperscaler spending financed by credit as spreads widen",
+   "date": "Dec 17, 2026",
+   "src": "CNBC (via WhistleBuzz)",
+   "url": "https://whistlebuzz.com/us/2026/12/17/wall-street-is-growing-wary-of-ai-debt-this-is-what-will-continue-to-be-financed/",
+   "why": "Lenders now want hyperscaler-backed leases and proven power before lending, so speculative builders face higher rates while single-A data-centre ABS spreads rose to 257 bps from 195 bps in Q1.",
    "tk": [
-    "ANT",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "ORCL",
     "CRWV"
    ]
   },
   {
-   "title": "CoreWeave and Nebius slip after hours as Micron warns funding limits and export curbs could trim AI memory demand in 2027-2028",
+   "title": "TeraWulf prices $5.25B five-year bonds at 10.25% for a Kentucky campus, with Anthropic covering about 1.69 points of the coupon (~$89M a year)",
    "date": "Dec 18, 2026",
-   "src": "CoinCentral",
-   "url": "https://coincentral.com/coreweave-and-nebius-stocks-fall-after-micron-warns-of-data-center-funding-limits/",
-   "why": "When the biggest memory supplier says data-centre builders may run short of money, it flags credit strain for borrowers like CoreWeave and Nebius, which are down 48% and 63% since mid-year.",
-   "tk": [
-    "MU",
-    "CRWV",
-    "NBIS"
-   ]
-  },
-  {
-   "title": "TeraWulf prices $5.25B of senior secured notes for a Kentucky data centre leased to Anthropic, with Anthropic covering part of the interest",
-   "date": "Dec 18, 2026",
-   "src": "The CODEW (daily tech briefing)",
-   "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-18-2026.html",
-   "why": "A small miner-turned-landlord is taking on billions of secured debt backed by one AI tenant's lease, so the bond's safety rests on Anthropic paying rent.",
+   "src": "Ghanamma / News Ghana (citing CNBC, BIS)",
+   "url": "https://www.ghanamma.com/2026/12/18/ai-debt-now-demands-more-than-a-big-name-tenant-2/",
+   "why": "Bonds sold below face to yield about 10.9%, and the tenant subsidising interest shows that even a big-name AI tenant no longer gets builders cheap money on its own.",
    "tk": [
     "WULF",
     "ANT"
    ]
   },
   {
-   "title": "Wall Street is growing wary of AI debt, and banks are getting pickier about which data-centre deals they will still finance",
-   "date": "Dec 17, 2026",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "why": "If banks lend more selectively, AI data-centre builders without strong tenants or cash flow will find new debt harder and costlier to get.",
+   "title": "Anthropic in talks to borrow about $17B to buy Nvidia chips, the first deal under Nvidia's $500B financing plan, with Nvidia guaranteeing up to 25% of residual value",
+   "date": "Dec 16, 2026",
+   "src": "FourWeekMBA (citing Bloomberg, FT)",
+   "url": "https://fourweekmba.com/ai-daily-roundup-16-dec-2026-anthropic-openai/",
+   "why": "Chip-backed loans put Nvidia on the hook if GPU resale values fall, tying the chipmaker's balance sheet more tightly to its biggest customers' borrowing.",
    "tk": [
-    "CRWV",
-    "NBIS"
+    "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "DOJ and FTC say 'reverse acquihire' deals (licensing tech plus hiring key staff) will ordinarily need Hart-Scott-Rodino merger filings",
+   "date": "Dec 18, 2026",
+   "src": "RuntimeWire (citing DOJ/FTC joint statement)",
+   "url": "https://runtimewire.com/article/doj-and-ftc-say-reverse-acquihires-can-trigger-hsr-filing-rules",
+   "why": "Big Tech's favourite way to buy AI startups without a formal merger now faces advance antitrust review, which can slow or block these multibillion-dollar deals.",
+   "tk": [
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA"
    ]
   }
  ],
@@ -76,6 +82,9 @@
      "url": "https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/"
     }
    ]
+  },
+  "NBIS": {
+   "news": []
   },
   "ORCL": {
    "news": [
@@ -111,6 +120,21 @@
     }
    ]
   },
+  "MSFT": {
+   "news": []
+  },
+  "GOOGL": {
+   "news": [
+    {
+     "t": "Agreed to pay $1B to settle FTC children's-privacy claims over its Gemini AI, and will let schools opt out of AI Mode in search.",
+     "d": "Dec 16, 2026",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/exclusive-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement"
+    }
+   ]
+  },
+  "AMD": {
+   "news": []
+  },
   "AVGO": {
    "news": [
     {
@@ -123,11 +147,6 @@
   "CRWV": {
    "news": [
     {
-     "t": "Slated for removal from the Nasdaq 100 as Anthropic joins; on Dec 18 it closed up 9.44% at $51.61 before falling over 3% after hours, and is down 48% since mid-year.",
-     "d": "Dec 19, 2026",
-     "url": "https://www.briefs.co/news/anthropic-fast-tracked-into-the-nasdaq-100-micron-s-dip-and/"
-    },
-    {
      "t": "Five-year credit-default swaps reached about 1,294 bp (about $1.29M a year to insure $10M of debt), versus 376 bp for Oracle and 136 bp for Nvidia, despite its new $4.3B loan.",
      "d": "Dec 16, 2026",
      "url": "https://www.newsbytesapp.com/news/business/coreweaves-cds-spike-signals-higher-credit-risk-than-oracle-nvidia/tldr"
@@ -139,6 +158,12 @@
     }
    ]
   },
+  "META": {
+   "news": []
+  },
+  "TSLA": {
+   "news": []
+  },
   "AMZN": {
    "news": [
     {
@@ -148,13 +173,23 @@
     }
    ]
   },
+  "INTC": {
+   "news": []
+  },
+  "LLY": {
+   "news": []
+  },
+  "WMT": {
+   "news": []
+  },
+  "DELL": {
+   "news": []
+  },
+  "COST": {
+   "news": []
+  },
   "MU": {
    "news": [
-    {
-     "t": "Expanded its memory supply partnership with Apple to $8.5B, with production expected to begin in 2028.",
-     "d": "Dec 19, 2026",
-     "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq"
-    },
     {
      "t": "Record Q1 FY27: revenue $63.6B (up 366% a year), net income $47.2B, $13.7B of new customer deposits, cash and investments of $119B against $4.7B of debt; guides Q2 revenue to $68B and added $36B to its buyback.",
      "d": "Dec 17, 2026",
@@ -169,11 +204,6 @@
   },
   "ANT": {
    "news": [
-    {
-     "t": "Fast-tracked into the Nasdaq 100, with JPMorgan estimating about $18.7B of index-fund demand; shares are up 19% this week and about 75% above the $83 IPO price.",
-     "d": "Dec 19, 2026",
-     "url": "https://www.briefs.co/news/anthropic-fast-tracked-into-the-nasdaq-100-micron-s-dip-and/"
-    },
     {
      "t": "In talks to borrow about $17B from Blackstone, Apollo and Goldman Sachs to buy Nvidia chips under Nvidia's $500B financing platform, likely final in the new year; it already lined up $63B in October for Broadcom chips and has about $895.4B of disclosed future commitments.",
      "d": "Dec 16, 2026",
@@ -259,21 +289,21 @@
   "GOOGL": {
    "px": 282.49,
    "mc": 3472.9,
-   "pe": 14.8,
+   "pe": 14.6,
    "chg": 2.65,
    "d": "Dec 19, 2026"
   },
   "AMZN": {
    "px": 264.38,
    "mc": 2858.8,
-   "pe": 21.4,
+   "pe": 21.0,
    "chg": 2.27,
    "d": "Dec 19, 2026"
   },
   "META": {
    "px": 712.46,
    "mc": 1821.2,
-   "pe": 24.3,
+   "pe": 24.0,
    "chg": 1.9,
    "d": "Dec 19, 2026"
   },
@@ -287,7 +317,7 @@
   "TSLA": {
    "px": 393.33,
    "mc": 1554.7,
-   "pe": 437.0,
+   "pe": 414.0,
    "chg": 5.24,
    "d": "Dec 19, 2026"
   },
@@ -308,7 +338,7 @@
   "WMT": {
    "px": 121.78,
    "mc": 964.3,
-   "pe": 44.1,
+   "pe": 46.5,
    "chg": 0.64,
    "d": "Dec 19, 2026"
   },
@@ -329,14 +359,14 @@
   "COST": {
    "px": 1041.02,
    "mc": 462.0,
-   "pe": 47.5,
+   "pe": 46.5,
    "chg": 1.24,
    "d": "Dec 19, 2026"
   },
   "AMD": {
    "px": 512.84,
    "mc": 848.8,
-   "pe": 109.6,
+   "pe": 108.4,
    "chg": 4.21,
    "d": "Dec 19, 2026"
   },
@@ -364,28 +394,28 @@
   "DELL": {
    "px": 354.25,
    "mc": 220.9,
-   "pe": 14.9,
+   "pe": 14.7,
    "chg": 6.86,
    "d": "Dec 19, 2026"
   },
   "IBM": {
    "px": 276.58,
    "mc": 261.4,
-   "pe": 23.6,
+   "pe": 23.1,
    "chg": 2.23,
    "d": "Dec 19, 2026"
   },
   "SMCI": {
    "px": 26.06,
    "mc": 17.2,
-   "pe": 5.5,
+   "pe": 5.4,
    "chg": 6.12,
    "d": "Dec 19, 2026"
   },
   "PLTR": {
    "px": 204.26,
    "mc": 492.2,
-   "pe": 137.1,
+   "pe": 143.8,
    "chg": 5.62,
    "d": "Dec 19, 2026"
   },
@@ -406,7 +436,7 @@
   "ARM": {
    "px": 195.25,
    "mc": 208.9,
-   "pe": 224.4,
+   "pe": 221.9,
    "chg": 4.7,
    "d": "Dec 19, 2026"
   },
@@ -427,7 +457,7 @@
   "CEG": {
    "px": 273.67,
    "mc": 96.2,
-   "pe": 22.0,
+   "pe": 21.5,
    "chg": 3.27,
    "d": "Dec 19, 2026"
   },
@@ -448,21 +478,21 @@
   "QCOM": {
    "px": 168.85,
    "mc": 180.7,
-   "pe": 13.3,
+   "pe": 13.2,
    "chg": 2.71,
    "d": "Dec 19, 2026"
   },
   "ASML": {
    "px": 1434.43,
    "mc": 552.9,
-   "pe": 35.4,
+   "pe": 34.4,
    "chg": 5.09,
    "d": "Dec 19, 2026"
   },
   "CRM": {
    "px": 157.66,
    "mc": 125.5,
-   "pe": 14.1,
+   "pe": 14.2,
    "chg": -1.05,
    "d": "Dec 19, 2026"
   },
@@ -504,7 +534,7 @@
   "GEV": {
    "px": 817.66,
    "mc": 216.4,
-   "pe": 21.5,
+   "pe": 21.1,
    "chg": 4.29,
    "d": "Dec 19, 2026"
   },
@@ -546,21 +576,21 @@
   "AMAT": {
    "px": 328.26,
    "mc": 258.4,
-   "pe": 26.0,
+   "pe": 25.9,
    "chg": 4.21,
    "d": "Dec 19, 2026"
   },
   "KLAC": {
    "px": 152.82,
    "mc": 199.1,
-   "pe": 38.4,
+   "pe": 37.9,
    "chg": 4.03,
    "d": "Dec 19, 2026"
   },
   "CSCO": {
    "px": 130.97,
    "mc": 516.3,
-   "pe": 34.8,
+   "pe": 33.3,
    "chg": 4.53,
    "d": "Dec 19, 2026"
   },
@@ -581,7 +611,7 @@
   "DDOG": {
    "px": 203.12,
    "mc": 73.3,
-   "pe": 282.1,
+   "pe": 278.2,
    "chg": 1.05,
    "d": "Dec 19, 2026"
   },
@@ -595,14 +625,14 @@
   "SPCX": {
    "px": 154.0,
    "mc": 2091.5,
-   "pe": 641.7,
+   "pe": 669.6,
    "chg": 2.1,
    "d": "Dec 19, 2026"
   },
   "SNDK": {
    "px": 92.32,
    "mc": 105.1,
-   "pe": 5.9,
+   "pe": 6.2,
    "chg": 2.68,
    "d": "Dec 19, 2026"
   },
@@ -637,7 +667,7 @@
   "P": {
    "px": 133.66,
    "mc": 44.7,
-   "pe": 155.4,
+   "pe": 146.9,
    "chg": 8.11,
    "d": "Dec 19, 2026"
   },
@@ -679,7 +709,7 @@
   "STX": {
    "px": 613.57,
    "mc": 140.9,
-   "pe": 32.2,
+   "pe": 33.1,
    "chg": -0.07,
    "d": "Dec 19, 2026"
   },
@@ -689,20 +719,6 @@
    "pe": null,
    "chg": 17.87,
    "d": "Dec 19, 2026"
-  },
-  "TLN": {
-   "px": 409.15,
-   "mc": 17.8,
-   "pe": null,
-   "chg": 5.02,
-   "d": "Dec 19, 2026"
-  },
-  "BE": {
-   "px": 212.87,
-   "mc": 62.9,
-   "pe": 129.0,
-   "chg": 3.84,
-   "d": "Dec 19, 2026"
   }
  },
  "extra": {
@@ -710,7 +726,7 @@
    "t": "SMCI",
    "name": "Super Micro Computer",
    "sector": "AI servers",
-   "q": "Q1 FY27 · quarter to Sep 2026",
+   "q": "Q1 FY27 \u00b7 quarter to Sep 2026",
    "rev": 53.9,
    "ebitda": 4.8,
    "debt": 8.6,
@@ -748,7 +764,7 @@
     [
      "high",
      "Profits without cash",
-     "Net income was $1.59B in Q1 FY27, yet operations used $434M of cash; fiscal 2026 free cash flow was about −$7B as inventory and receivables ballooned.",
+     "Net income was $1.59B in Q1 FY27, yet operations used $434M of cash; fiscal 2026 free cash flow was about \u2212$7B as inventory and receivables ballooned.",
      "Q1 FY27"
     ],
     [
@@ -814,7 +830,7 @@
    "t": "PLTR",
    "name": "Palantir Technologies",
    "sector": "AI software",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 7.29,
    "ebitda": 3.6,
    "debt": 0.25,
@@ -898,7 +914,7 @@
    "t": "MU",
    "name": "Micron Technology",
    "sector": "Memory chips",
-   "q": "Q1 FY27 · quarter to Dec 3, 2026",
+   "q": "Q1 FY27 \u00b7 quarter to Dec 3, 2026",
    "rev": 183.2,
    "ebitda": 156.0,
    "debt": 4.7,
@@ -925,7 +941,7 @@
     "loop",
     "labRev"
    ],
-   "story": "AI memory demand has made Micron one of the most cash-rich chipmakers: quarterly revenue of $63.6B (up 366% a year), an 86.7% gross margin and about $119B of cash and investments against $4.7B of debt. The risk is the memory cycle: customers are prepaying to lock in supply now, and capex keeps climbing for plants that open in 2027–2030.",
+   "story": "AI memory demand has made Micron one of the most cash-rich chipmakers: quarterly revenue of $63.6B (up 366% a year), an 86.7% gross margin and about $119B of cash and investments against $4.7B of debt. The risk is the memory cycle: customers are prepaying to lock in supply now, and capex keeps climbing for plants that open in 2027\u20132030.",
    "issues": [
     [
      "low",
@@ -948,7 +964,7 @@
     [
      "med",
      "Capex and buybacks both rising",
-     "Quarterly capex of $13.2B, and $36B added to the buyback on Dec 17 ($19.1B of shares bought Dec 9–17), so cash will fall if memory prices turn.",
+     "Quarterly capex of $13.2B, and $36B added to the buyback on Dec 17 ($19.1B of shares bought Dec 9\u201317), so cash will fall if memory prices turn.",
      "Dec 2026"
     ]
    ],
@@ -1002,7 +1018,7 @@
     "g": 137,
     "eps1": 176.5,
     "src": "StockAnalysis forward P/E (analyst consensus), Nov 13, 2026",
-    "why": "Memory makers trade at low multiples at the top of the cycle (Micron and SK Hynix have ranged about 5-12x forward earnings); 7x allows for profits falling once the memory shortage eases. Q2 FY27 guidance is non-GAAP EPS of $43.50 ± $1.00."
+    "why": "Memory makers trade at low multiples at the top of the cycle (Micron and SK Hynix have ranged about 5-12x forward earnings); 7x allows for profits falling once the memory shortage eases. Q2 FY27 guidance is non-GAAP EPS of $43.50 \u00b1 $1.00."
    }
   },
   "TSM": {
@@ -1014,7 +1030,7 @@
    "t": "TSM",
    "name": "Taiwan Semiconductor (TSMC)",
    "sector": "Chip manufacturing",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 155.2,
    "ebitda": 113.3,
    "debt": 25.7,
@@ -1097,7 +1113,7 @@
    "t": "ARM",
    "name": "Arm Holdings",
    "sector": "Chip designs (licensing)",
-   "q": "Q2 FY27 · quarter to Sep 2026",
+   "q": "Q2 FY27 \u00b7 quarter to Sep 2026",
    "rev": 5.46,
    "ebitda": 1.13,
    "debt": 0.5,
@@ -1184,7 +1200,7 @@
    "t": "ANET",
    "name": "Arista Networks",
    "sector": "AI data-center networking",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 11.89,
    "ebitda": 5.3,
    "debt": 0,
@@ -1260,7 +1276,7 @@
    "t": "VRT",
    "name": "Vertiv Holdings",
    "sector": "Data-center power and cooling",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 13.12,
    "ebitda": 3.19,
    "debt": 3.36,
@@ -1341,7 +1357,7 @@
    "t": "CEG",
    "name": "Constellation Energy",
    "sector": "Nuclear and gas power",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 31.27,
    "ebitda": 7.95,
    "debt": 24.7,
@@ -1427,7 +1443,7 @@
    "t": "VST",
    "name": "Vistra",
    "sector": "Power generation (gas, nuclear, Texas retail)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 20.59,
    "ebitda": 7.4,
    "debt": 20.5,
@@ -1516,7 +1532,7 @@
    "t": "MRVL",
    "name": "Marvell Technology",
    "sector": "Custom AI chips and data-center networking",
-   "q": "Q3 FY2027 · quarter to Oct 2026",
+   "q": "Q3 FY2027 \u00b7 quarter to Oct 2026",
    "rev": 10.54,
    "ebitda": 3.14,
    "debt": 4.96,
@@ -1607,7 +1623,7 @@
    "t": "QCOM",
    "name": "Qualcomm",
    "sector": "Phone, car and data-center chips; patent licensing",
-   "q": "Q4 FY2026 · quarter to Sep 2026",
+   "q": "Q4 FY2026 \u00b7 quarter to Sep 2026",
    "rev": 43.12,
    "ebitda": 10.62,
    "debt": 15.11,
@@ -1708,7 +1724,7 @@
    "t": "ASML",
    "name": "ASML Holding",
    "sector": "Chipmaking machines (lithography)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 44.98,
    "ebitda": 18.44,
    "debt": 2.24,
@@ -1736,19 +1752,19 @@
     [
      "low",
      "Record sales, supply short",
-     "Q3 sales hit a record €11.7B with a 57.5% gross margin; ASML says its 2027-28 supply will not fully meet customer demand.",
+     "Q3 sales hit a record \u20ac11.7B with a 57.5% gross margin; ASML says its 2027-28 supply will not fully meet customer demand.",
      "Oct 2026"
     ],
     [
      "low",
      "Net cash",
-     "About $14.5B of cash versus $2.2B of debt; euro bonds of €750M or less mature between 2027 and 2032.",
+     "About $14.5B of cash versus $2.2B of debt; euro bonds of \u20ac750M or less mature between 2027 and 2032.",
      "Sep 2026"
     ],
     [
      "med",
      "Tied to chipmaker spending",
-     "2026 sales guided to €44-45B; a slowdown in AI-driven factory building would hit orders, and its China outlook is dimming.",
+     "2026 sales guided to \u20ac44-45B; a slowdown in AI-driven factory building would hit orders, and its China outlook is dimming.",
      "Oct 2026"
     ]
    ],
@@ -1794,7 +1810,7 @@
    "t": "CRM",
    "name": "Salesforce",
    "sector": "Business software (CRM, AI agents)",
-   "q": "Q3 FY2027 · quarter to Oct 2026",
+   "q": "Q3 FY2027 \u00b7 quarter to Oct 2026",
    "rev": 45.31,
    "ebitda": 13.4,
    "debt": 39.3,
@@ -1883,7 +1899,7 @@
    "t": "NOW",
    "name": "ServiceNow",
    "sector": "Business software (IT workflow, AI agents)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 15.43,
    "ebitda": 3.24,
    "debt": 7.52,
@@ -1951,7 +1967,7 @@
      "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
     ],
     [
-     "ServiceNow $4B bond, $38B demand (Börse Express)",
+     "ServiceNow $4B bond, $38B demand (B\u00f6rse Express)",
      "https://www.boerse-express.com/news/articles/servicenow-aktie-38-milliarden-dollar-nachfrage-fuer-anleihe-905348"
     ],
     [
@@ -1969,7 +1985,7 @@
    "t": "ADBE",
    "name": "Adobe",
    "sector": "Creative and marketing software",
-   "q": "Q4 FY2026 · quarter to Nov 27, 2026",
+   "q": "Q4 FY2026 \u00b7 quarter to Nov 27, 2026",
    "rev": 26.64,
    "ebitda": 10.34,
    "debt": 6.09,
@@ -2053,7 +2069,7 @@
    "t": "SNOW",
    "name": "Snowflake",
    "sector": "Cloud data and AI software",
-   "q": "Q3 FY2027 · quarter to Oct 2026",
+   "q": "Q3 FY2027 \u00b7 quarter to Oct 2026",
    "rev": 5.95,
    "ebitda": -0.93,
    "debt": 6.27,
@@ -2136,7 +2152,7 @@
    "t": "IREN",
    "name": "IREN",
    "sector": "AI cloud / data centers (former bitcoin miner)",
-   "q": "Q1 FY2027 · quarter to Sep 2026",
+   "q": "Q1 FY2027 \u00b7 quarter to Sep 2026",
    "rev": 0.7,
    "ebitda": -0.03,
    "debt": 10.21,
@@ -2254,7 +2270,7 @@
    "t": "WULF",
    "name": "TeraWulf",
    "sector": "AI data-center leasing (former bitcoin miner)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 0.19,
    "ebitda": -0.33,
    "debt": 5.23,
@@ -2385,7 +2401,7 @@
    "t": "GEV",
    "name": "GE Vernova",
    "sector": "Gas turbines, grid equipment and wind",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 44.04,
    "ebitda": 5.05,
    "debt": 2.83,
@@ -2407,7 +2423,7 @@
     "interest",
     "loop"
    ],
-   "story": "GE Vernova sells the gas turbines and grid gear that power new data centers; it holds $16.8B of cash against about $2.8B of borrowings and a record $197B backlog. The main credit change ahead is its roughly €8B Trench purchase, to be paid half in cash and half with new debt.",
+   "story": "GE Vernova sells the gas turbines and grid gear that power new data centers; it holds $16.8B of cash against about $2.8B of borrowings and a record $197B backlog. The main credit change ahead is its roughly \u20ac8B Trench purchase, to be paid half in cash and half with new debt.",
    "issues": [
     [
      "low",
@@ -2423,8 +2439,8 @@
     ],
     [
      "med",
-     "€8B Trench purchase",
-     "Agreed to buy Trench Group for about €8B ($9.0B), funded about equally with cash and debt, closing late 2027.",
+     "\u20ac8B Trench purchase",
+     "Agreed to buy Trench Group for about \u20ac8B ($9.0B), funded about equally with cash and debt, closing late 2027.",
      "Oct 2026"
     ],
     [
@@ -2486,7 +2502,7 @@
    "t": "ETN",
    "name": "Eaton",
    "sector": "Electrical equipment for data centers and grids",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 31.98,
    "ebitda": 7.06,
    "debt": 20.11,
@@ -2581,7 +2597,7 @@
    "t": "CIFR",
    "name": "Cipher Digital",
    "sector": "AI data-center leasing (former bitcoin miner)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 0.15,
    "ebitda": 0.02,
    "debt": 5.62,
@@ -2702,7 +2718,7 @@
    "t": "APLD",
    "name": "Applied Digital",
    "sector": "AI data-center leasing (former crypto hosting)",
-   "q": "FQ1 2027 · quarter to Aug 2026",
+   "q": "FQ1 2027 \u00b7 quarter to Aug 2026",
    "rev": 0.87,
    "ebitda": -0.12,
    "debt": 6.38,
@@ -2837,7 +2853,7 @@
    "t": "CORZ",
    "name": "Core Scientific",
    "sector": "AI data-center leasing (former bitcoin miner)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 0.59,
    "ebitda": 0.2,
    "debt": 4.3,
@@ -2962,7 +2978,7 @@
    "t": "LRCX",
    "name": "Lam Research",
    "sector": "Chipmaking machines (etch and deposition)",
-   "q": "FQ1 2027 · quarter to Sep 2026",
+   "q": "FQ1 2027 \u00b7 quarter to Sep 2026",
    "rev": 26.13,
    "ebitda": 10.12,
    "debt": 3.74,
@@ -3054,7 +3070,7 @@
    "t": "AMAT",
    "name": "Applied Materials",
    "sector": "Chipmaking machines (broad equipment)",
-   "q": "FQ4 2026 · quarter to Oct 2026",
+   "q": "FQ4 2026 \u00b7 quarter to Oct 2026",
    "rev": 34.45,
    "ebitda": 11.92,
    "debt": 6.53,
@@ -3146,7 +3162,7 @@
    "t": "KLAC",
    "name": "KLA Corporation",
    "sector": "Chip inspection and measurement tools",
-   "q": "FQ1 2027 · quarter to Sep 2026",
+   "q": "FQ1 2027 \u00b7 quarter to Sep 2026",
    "rev": 14.51,
    "ebitda": 6.58,
    "debt": 5.99,
@@ -3232,7 +3248,7 @@
    "t": "CSCO",
    "name": "Cisco Systems",
    "sector": "Networking and security (AI data-center switches)",
-   "q": "Q1 FY2027 · quarter to Oct 2026",
+   "q": "Q1 FY2027 \u00b7 quarter to Oct 2026",
    "rev": 66.96,
    "ebitda": 20.7,
    "debt": 29.8,
@@ -3318,7 +3334,7 @@
    "t": "HPE",
    "name": "Hewlett Packard Enterprise",
    "sector": "AI servers, storage and networking",
-   "q": "Q4 FY2026 · quarter to Oct 2026",
+   "q": "Q4 FY2026 \u00b7 quarter to Oct 2026",
    "rev": 46.7,
    "ebitda": 8.1,
    "debt": 18.6,
@@ -3408,7 +3424,7 @@
    "t": "NTAP",
    "name": "NetApp",
    "sector": "Data storage (all-flash and cloud storage for AI)",
-   "q": "Q2 FY2027 · quarter to Oct 2026",
+   "q": "Q2 FY2027 \u00b7 quarter to Oct 2026",
    "rev": 7.98,
    "ebitda": 2.1,
    "debt": 2.53,
@@ -3510,7 +3526,7 @@
    "t": "DDOG",
    "name": "Datadog",
    "sector": "Cloud monitoring and observability software",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 4.28,
    "ebitda": 0.17,
    "debt": 1.31,
@@ -3589,7 +3605,7 @@
    "t": "ANT",
    "name": "Anthropic",
    "sector": "AI lab (Claude models)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 35.28,
    "ebitda": -4.1,
    "debt": 6.2,
@@ -3718,7 +3734,7 @@
    "t": "SPCX",
    "name": "SpaceX",
    "sector": "Launch, Starlink and AI compute (SpaceXAI)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 32.04,
    "ebitda": 14.95,
    "debt": 38.84,
@@ -3743,12 +3759,12 @@
     "labRev",
     "floatShare"
    ],
-   "story": "SpaceX is now mostly an AI compute business: its Super Intelligence segment was 52% of Q3 revenue and Anthropic alone about 34.5%. Capex of about $55B over twelve months is more than three times its operating cash flow, and it guided Q4 capex to $35–40B, so net cash of about $51B is shrinking fast.",
+   "story": "SpaceX is now mostly an AI compute business: its Super Intelligence segment was 52% of Q3 revenue and Anthropic alone about 34.5%. Capex of about $55B over twelve months is more than three times its operating cash flow, and it guided Q4 capex to $35\u201340B, so net cash of about $51B is shrinking fast.",
    "issues": [
     [
      "high",
      "Capex far above cash flow",
-     "Trailing capex about $55.0B against operating cash flow about $15.8B; Q4 capex guided to $35–40B.",
+     "Trailing capex about $55.0B against operating cash flow about $15.8B; Q4 capex guided to $35\u201340B.",
      "Q3 2026"
     ],
     [
@@ -3831,7 +3847,7 @@
    "t": "SNDK",
    "name": "Sandisk",
    "sector": "Flash memory and data-center SSDs",
-   "q": "Q1 FY27 · quarter to Oct 2, 2026",
+   "q": "Q1 FY27 \u00b7 quarter to Oct 2, 2026",
    "rev": 28.97,
    "ebitda": 21.15,
    "debt": 0.18,
@@ -3919,7 +3935,7 @@
    "t": "NET",
    "name": "Cloudflare",
    "sector": "Cloud network, security and AI inference at the edge",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 2.73,
    "ebitda": 0.19,
    "debt": 4.44,
@@ -3988,7 +4004,7 @@
    "t": "APP",
    "name": "AppLovin",
    "sector": "AI ad-targeting software (mobile games and e-commerce ads)",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 7.28,
    "ebitda": 6.05,
    "debt": 3.52,
@@ -4074,7 +4090,7 @@
    "t": "MDB",
    "name": "MongoDB",
    "sector": "Database software (cloud databases for AI apps)",
-   "q": "Q3 FY2027 · quarter to Oct 2026",
+   "q": "Q3 FY2027 \u00b7 quarter to Oct 2026",
    "rev": 2.94,
    "ebitda": 0.06,
    "debt": 0,
@@ -4151,7 +4167,7 @@
    "t": "SNPS",
    "name": "Synopsys",
    "sector": "Chip design software",
-   "q": "Q4 FY2026 · quarter to Oct 2026",
+   "q": "Q4 FY2026 \u00b7 quarter to Oct 2026",
    "rev": 9.774,
    "ebitda": 2.85,
    "debt": 10.03,
@@ -4231,7 +4247,7 @@
    "t": "P",
    "name": "Everpure (formerly Pure Storage)",
    "sector": "Data storage (all-flash storage for AI and cloud)",
-   "q": "Q3 FY2027 · quarter to Nov 1, 2026",
+   "q": "Q3 FY2027 \u00b7 quarter to Nov 1, 2026",
    "rev": 4.76,
    "ebitda": 0.49,
    "debt": 0,
@@ -4342,7 +4358,7 @@
    "t": "LITE",
    "name": "Lumentum",
    "sector": "Optical chips and networking equipment",
-   "q": "Q1 FY27 · quarter to Sep 26, 2026",
+   "q": "Q1 FY27 \u00b7 quarter to Sep 26, 2026",
    "rev": 3.74,
    "ebitda": 1.16,
    "debt": 1.4,
@@ -4366,7 +4382,7 @@
     "capex",
     "loop"
    ],
-   "story": "Revenue more than doubled to $1.26B in the September quarter as cloud companies bought its lasers, optical switches and 1.6T modules for AI data centers, and it guides to $1.58–1.63B next quarter. Credit is comfortable: about $2.0B of cash against $1.4B of mostly convertible debt, with only $2.4M of quarterly interest.",
+   "story": "Revenue more than doubled to $1.26B in the September quarter as cloud companies bought its lasers, optical switches and 1.6T modules for AI data centers, and it guides to $1.58\u20131.63B next quarter. Credit is comfortable: about $2.0B of cash against $1.4B of mostly convertible debt, with only $2.4M of quarterly interest.",
    "issues": [
     [
      "med",
@@ -4448,7 +4464,7 @@
    "t": "CBRS",
    "name": "Cerebras Systems",
    "sector": "AI chips and AI cloud",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 0.76,
    "ebitda": -0.14,
    "debt": 0.83,
@@ -4485,7 +4501,7 @@
      "high",
      "OpenAI is customer, lender and future shareholder",
      "OpenAI lent it $1.0B at 6% (repaid mainly in service credits, $829M outstanding) and holds warrants for up to 33.4M shares that vest as it buys capacity. Cerebras is behind on delivering OpenAI's 750 MW and owes service credits from Oct 1, 2026.",
-     "Dec 2025–Sep 2026"
+     "Dec 2025\u2013Sep 2026"
     ],
     [
      "high",
@@ -4508,7 +4524,7 @@
      "kind": "buy",
      "val": null,
      "vl": "750 MW",
-     "out": "OpenAI contracted 750 MW of Cerebras capacity over 3–4 years, with an option for up to 1.25 GW more",
+     "out": "OpenAI contracted 750 MW of Cerebras capacity over 3\u20134 years, with an option for up to 1.25 GW more",
      "back": "OpenAI was 34% of Cerebras's Q3 2026 revenue"
     },
     {
@@ -4578,7 +4594,7 @@
      "id": "pur",
      "dir": "out",
      "kind": "purchase",
-     "label": "Non-cancelable purchase commitments (2026–2028)",
+     "label": "Non-cancelable purchase commitments (2026\u20132028)",
      "total": 6.2,
      "yrs": 3,
      "dt": "Sep 2026"
@@ -4634,7 +4650,7 @@
    "t": "CDNS",
    "name": "Cadence Design Systems",
    "sector": "Chip design software",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 6.13,
    "ebitda": 2.27,
    "debt": 2.63,
@@ -4719,7 +4735,7 @@
    "t": "OKLO",
    "name": "Oklo",
    "sector": "Nuclear power developer",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 0.003,
    "ebitda": -0.25,
    "debt": 0.004,
@@ -4802,7 +4818,7 @@
    "t": "WDC",
    "name": "Western Digital",
    "sector": "Data storage hardware (hard drives)",
-   "q": "Q1 FY27 · quarter to Oct 2, 2026",
+   "q": "Q1 FY27 \u00b7 quarter to Oct 2, 2026",
    "rev": 14.48,
    "ebitda": 5.35,
    "debt": 0.92,
@@ -4892,7 +4908,7 @@
    "t": "STX",
    "name": "Seagate Technology",
    "sector": "Data storage hardware (hard drives)",
-   "q": "Q1 FY27 · quarter to Oct 2, 2026",
+   "q": "Q1 FY27 \u00b7 quarter to Oct 2, 2026",
    "rev": 13.8,
    "ebitda": 5.9,
    "debt": 2.35,
@@ -4974,7 +4990,7 @@
    "t": "SMR",
    "name": "NuScale Power",
    "sector": "Nuclear power developer",
-   "q": "Q3 2026 · quarter to Sep 2026",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
    "rev": 0.003,
    "ebitda": -0.258,
    "debt": 0,
@@ -5073,198 +5089,12 @@
     "src": "NuScale Q3 2026 results release",
     "why": "NuScale has almost no revenue and negative EBITDA, so earnings-based values don't work yet; like other pre-profit nuclear developers, a multiple only becomes meaningful once binding power contracts and plants exist."
    }
-  },
-  "TLN": {
-   "t": "TLN",
-   "name": "Talen Energy",
-   "sector": "Power generation (nuclear and gas, PJM)",
-   "q": "Q3 2026 · quarter to Sep 2026",
-   "rev": 4.27,
-   "ebitda": 2.13,
-   "debt": 9.57,
-   "cash": 0.335,
-   "interest": 0.64,
-   "ocf": 0.65,
-   "capex": 0.6,
-   "offBS": 0,
-   "backlog": null,
-   "loop": 5,
-   "labRev": 0,
-   "vendorFin": 0,
-   "floatShare": 0.1,
-   "biz": 7,
-   "rating": "Not stated in the Q3 2026 release",
-   "notch": null,
-   "cds": null,
-   "est": [
-    "rev",
-    "ebitda",
-    "interest",
-    "ocf",
-    "capex",
-    "offBS",
-    "loop",
-    "floatShare"
-   ],
-   "story": "Talen owns nuclear and gas plants in the PJM grid and says it is positioned to power data centres. Buying the Cornerstone plants ($2.57B) lifted debt to about $9.6B against $335M of cash at Sep 30, 2026, while nine-month adjusted EBITDA more than doubled to $1.52B and 2026 guidance is $2.05-2.20B.",
-   "issues": [
-    [
-     "med",
-     "Debt jumped to buy plants",
-     "Long-term debt rose from about $6.8B at end-2025 to about $9.6B at Sep 30, 2026 after $4.0B of new borrowing funded the $2.57B Cornerstone acquisition; nine-month interest expense was $481M versus $203M a year earlier.",
-     "Sep 30, 2026"
-    ],
-    [
-     "med",
-     "Big buybacks while levered",
-     "It upsized its buyback to $3.0B of remaining capacity in Sep 2026, including a $1.5B accelerated repurchase, and has bought back about $4.0B of stock since 2024; its stated target is 3.5x net debt to adjusted EBITDA.",
-     "Oct 2026"
-    ],
-    [
-     "low",
-     "Earnings growing fast and mostly hedged",
-     "Q3 adjusted EBITDA was $669M versus $363M a year earlier; about 70% of expected 2027 generation is hedged and 2027 adjusted EBITDA guidance is $2.50-2.85B.",
-     "Q3 2026"
-    ],
-    [
-     "low",
-     "Sold future capacity payments for cash",
-     "On Oct 1, 2026 it sold rights to about $1.5B of future PJM capacity cash flows (2027-2029) for $1.3B of net proceeds, which brings cash forward but reduces later receipts.",
-     "Oct 2026"
-    ],
-    [
-     "low",
-     "Thin cash, revolver backstop",
-     "Liquidity was about $1.6B at Oct 30, 2026: $220M of cash plus $1.4B available on its revolving credit facility.",
-     "Oct 30, 2026"
-    ]
-   ],
-   "deals": [],
-   "cm": [],
-   "mkt": {
-    "px": 409.15,
-    "mc": 17.8,
-    "pe": null,
-    "chg": 5.02,
-    "d": "Dec 19, 2026"
-   },
-   "sources": [
-    [
-     "Talen Energy Q3 2026 earnings release (SEC 8-K Exhibit 99.1)",
-     "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
-    ]
-   ],
-   "updated": "Dec 19, 2026",
-   "val": {
-    "m": "ev",
-    "pe": 0,
-    "ev": 12,
-    "g": 26,
-    "src": "Talen Q3 2026 earnings release (2026-2027 guidance)",
-    "why": "GAAP earnings are distorted by hedge accounting ($507M of unrealized derivative losses in nine months), so value is set on EBITDA; 12x reflects guided ~26% EBITDA growth in 2027 offset by higher debt after the Cornerstone deal."
-   }
-  },
-  "BE": {
-   "t": "BE",
-   "name": "Bloom Energy",
-   "sector": "Fuel-cell power for data centres",
-   "q": "Q3 2026 · quarter to Sep 2026",
-   "rev": 4.6,
-   "ebitda": 1.11,
-   "debt": 2.48,
-   "cash": 2.49,
-   "interest": 0.033,
-   "ocf": 0.4,
-   "capex": 0.41,
-   "offBS": 0.18,
-   "backlog": null,
-   "loop": 10,
-   "labRev": 0,
-   "vendorFin": 0,
-   "floatShare": 0.05,
-   "biz": 8,
-   "rating": "Not stated in the Q3 2026 release",
-   "notch": null,
-   "cds": null,
-   "est": [
-    "rev",
-    "ebitda",
-    "interest",
-    "ocf",
-    "capex",
-    "offBS",
-    "loop",
-    "floatShare"
-   ],
-   "story": "Bloom makes on-site fuel-cell power systems that data centres use to get electricity faster than the grid can deliver. Q3 2026 revenue rose 138% to $1.24B with $299M of adjusted EBITDA, and it holds about $2.49B of cash against about $2.48B of debt, but Q3 operating cash flow turned negative as it spent $153M on factories.",
-   "issues": [
-    [
-     "med",
-     "Cash burn in Q3",
-     "Operating cash flow was -$27M in Q3 2026 (versus +$226M in Q2) while capex jumped to $153M, so free cash flow was about -$181M for the quarter.",
-     "Q3 2026"
-    ],
-    [
-     "low",
-     "Cash roughly equals debt",
-     "$2.49B of cash at Sep 30, 2026 against $2.47B of recourse debt, $3M of non-recourse debt and $185M of financing obligations; Q3 interest expense was $7.5M against $22.1M of interest income.",
-     "Sep 30, 2026"
-    ],
-    [
-     "low",
-     "Now profitable and growing fast",
-     "Q3 GAAP operating income was $225M versus $8M a year earlier; 2026 guidance was raised to $4.4-4.6B of revenue and $960M-1.03B of non-GAAP operating income.",
-     "Q3 2026"
-    ],
-    [
-     "med",
-     "Big projects not yet firm",
-     "A reported 4.3 GW installation at SpaceX's Texas site is a proposed project, not a confirmed purchase agreement, per Finimize; the Q3 release names no customer contracts or backlog figure.",
-     "Dec 2026"
-    ],
-    [
-     "low",
-     "Share count rising",
-     "Shares outstanding rose from about 280M at end-2025 to about 296M at Sep 30, 2026.",
-     "Sep 30, 2026"
-    ]
-   ],
-   "deals": [],
-   "cm": [],
-   "mkt": {
-    "px": 212.87,
-    "mc": 62.9,
-    "pe": 129.0,
-    "chg": 3.84,
-    "d": "Dec 19, 2026"
-   },
-   "sources": [
-    [
-     "Bloom Energy Q3 2026 results (SEC 8-K Exhibit 99.1)",
-     "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm"
-    ],
-    [
-     "Bloom Energy revenue soars 138% as cash flow slips (Crypto Briefing)",
-     "https://cryptobriefing.com/bloom-energy-revenue-soars-cash-flow-dips/"
-    ],
-    [
-     "Bloom Energy asset snapshot (Finimize)",
-     "https://finimize.com/content/be-asset-snapshot"
-    ]
-   ],
-   "updated": "Dec 19, 2026",
-   "val": {
-    "m": "pe",
-    "pe": 45,
-    "ev": 25,
-    "g": 40,
-    "src": "Bloom Q3 2026 results release (2026 non-GAAP EPS guidance $3.10-3.40)",
-    "why": "Bloom is now profitable with revenue guided to grow about 122% in 2026, which supports a high multiple, but negative Q3 cash flow and unconfirmed large projects argue for a discount to its recent trading level."
-   }
   }
  },
  "asof": "2026-12-19",
  "queue": [
+  "TLN",
+  "BE",
   "EQIX",
   "DLR",
   "NEE",
@@ -5283,559 +5113,543 @@
  ],
  "core": [
   "MU",
-  "ANT",
   "NVDA",
-  "SPCX",
-  "AVGO",
   "TSLA",
   "AMD",
-  "AMZN",
-  "MSFT",
-  "AAPL",
-  "GOOGL",
+  "ANT",
   "SNDK",
+  "SPCX",
+  "AMZN",
+  "AVGO",
+  "MSFT",
   "META",
-  "INTC",
-  "CSCO",
+  "GOOGL",
   "PLTR",
-  "MRVL",
+  "AAPL",
+  "INTC",
   "TSM",
-  "AMAT",
-  "ORCL"
+  "MRVL",
+  "ORCL",
+  "CSCO",
+  "CRWV"
  ],
  "coreRank": [
   {
    "t": "MU",
-   "dv": 56.407,
-   "corr": 0.804,
+   "dv": 11.576,
+   "corr": 0.808,
    "days": 90,
-   "score": 45.329,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "ANT",
-   "dv": 87.47,
-   "corr": 0.483,
-   "days": 20,
-   "score": 42.2451,
+   "score": 9.3568,
    "d": "Dec 18, 2026"
   },
   {
    "t": "NVDA",
-   "dv": 53.268,
-   "corr": 0.765,
+   "dv": 9.749,
+   "corr": 0.764,
    "days": 90,
-   "score": 40.7748,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "SPCX",
-   "dv": 59.069,
-   "corr": 0.602,
-   "days": 90,
-   "score": 35.5775,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "AVGO",
-   "dv": 39.217,
-   "corr": 0.714,
-   "days": 90,
-   "score": 28.0098,
+   "score": 7.4477,
    "d": "Dec 18, 2026"
   },
   {
    "t": "TSLA",
-   "dv": 22.504,
-   "corr": 0.725,
+   "dv": 4.823,
+   "corr": 0.72,
    "days": 90,
-   "score": 16.3234,
+   "score": 3.4733,
    "d": "Dec 18, 2026"
   },
   {
    "t": "AMD",
-   "dv": 17.956,
-   "corr": 0.805,
+   "dv": 3.258,
+   "corr": 0.806,
    "days": 90,
-   "score": 14.4546,
+   "score": 2.6251,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "AMZN",
-   "dv": 23.691,
-   "corr": 0.607,
-   "days": 90,
-   "score": 14.3868,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "MSFT",
-   "dv": 28.327,
-   "corr": 0.501,
-   "days": 90,
-   "score": 14.1914,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "AAPL",
-   "dv": 49.347,
-   "corr": 0.247,
-   "days": 90,
-   "score": 12.2076,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "GOOGL",
-   "dv": 16.75,
-   "corr": 0.58,
-   "days": 90,
-   "score": 9.7205,
+   "t": "ANT",
+   "dv": 4.448,
+   "corr": 0.481,
+   "days": 20,
+   "score": 2.1418,
    "d": "Dec 18, 2026"
   },
   {
    "t": "SNDK",
-   "dv": 12.569,
-   "corr": 0.711,
+   "dv": 2.828,
+   "corr": 0.713,
    "days": 90,
-   "score": 8.9425,
+   "score": 2.0158,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "SPCX",
+   "dv": 3.281,
+   "corr": 0.601,
+   "days": 90,
+   "score": 1.973,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "AMZN",
+   "dv": 3.257,
+   "corr": 0.603,
+   "days": 90,
+   "score": 1.9642,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "AVGO",
+   "dv": 2.63,
+   "corr": 0.715,
+   "days": 90,
+   "score": 1.8819,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "MSFT",
+   "dv": 3.701,
+   "corr": 0.493,
+   "days": 90,
+   "score": 1.8259,
    "d": "Dec 18, 2026"
   },
   {
    "t": "META",
-   "dv": 14.008,
+   "dv": 2.548,
    "corr": 0.557,
    "days": 90,
-   "score": 7.8059,
+   "score": 1.4186,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "INTC",
-   "dv": 9.003,
-   "corr": 0.797,
+   "t": "GOOGL",
+   "dv": 2.155,
+   "corr": 0.578,
    "days": 90,
-   "score": 7.1713,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "CSCO",
-   "dv": 10.994,
-   "corr": 0.644,
-   "days": 90,
-   "score": 7.0768,
+   "score": 1.2464,
    "d": "Dec 18, 2026"
   },
   {
    "t": "PLTR",
-   "dv": 8.611,
-   "corr": 0.781,
+   "dv": 1.568,
+   "corr": 0.772,
    "days": 90,
-   "score": 6.7277,
+   "score": 1.21,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "MRVL",
-   "dv": 6.246,
-   "corr": 0.82,
+   "t": "AAPL",
+   "dv": 5.164,
+   "corr": 0.234,
    "days": 90,
-   "score": 5.122,
+   "score": 1.2094,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "INTC",
+   "dv": 1.058,
+   "corr": 0.796,
+   "days": 90,
+   "score": 0.843,
    "d": "Dec 18, 2026"
   },
   {
    "t": "TSM",
-   "dv": 4.665,
-   "corr": 0.89,
+   "dv": 0.874,
+   "corr": 0.893,
    "days": 90,
-   "score": 4.1512,
+   "score": 0.7808,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "AMAT",
-   "dv": 5.167,
-   "corr": 0.8,
+   "t": "MRVL",
+   "dv": 0.796,
+   "corr": 0.824,
    "days": 90,
-   "score": 4.1359,
+   "score": 0.6559,
    "d": "Dec 18, 2026"
   },
   {
    "t": "ORCL",
-   "dv": 5.41,
-   "corr": 0.762,
+   "dv": 0.746,
+   "corr": 0.764,
    "days": 90,
-   "score": 4.122,
+   "score": 0.5698,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "LRCX",
-   "dv": 5.123,
-   "corr": 0.804,
+   "t": "CSCO",
+   "dv": 0.869,
+   "corr": 0.636,
    "days": 90,
-   "score": 4.1171,
+   "score": 0.5533,
    "d": "Dec 18, 2026"
   },
   {
    "t": "CRWV",
-   "dv": 5.306,
-   "corr": 0.743,
+   "dv": 0.649,
+   "corr": 0.739,
    "days": 90,
-   "score": 3.9399,
+   "score": 0.4798,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "WDC",
-   "dv": 4.794,
-   "corr": 0.706,
+   "t": "LRCX",
+   "dv": 0.522,
+   "corr": 0.805,
    "days": 90,
-   "score": 3.3826,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "STX",
-   "dv": 4.643,
-   "corr": 0.721,
-   "days": 90,
-   "score": 3.3479,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "QCOM",
-   "dv": 4.021,
-   "corr": 0.738,
-   "days": 90,
-   "score": 2.9673,
+   "score": 0.4207,
    "d": "Dec 18, 2026"
   },
   {
    "t": "DELL",
-   "dv": 3.861,
-   "corr": 0.758,
+   "dv": 0.527,
+   "corr": 0.759,
    "days": 90,
-   "score": 2.9278,
+   "score": 0.4,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "ASML",
-   "dv": 3.734,
-   "corr": 0.758,
+   "t": "AMAT",
+   "dv": 0.489,
+   "corr": 0.799,
    "days": 90,
-   "score": 2.8295,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "KLAC",
-   "dv": 3.553,
-   "corr": 0.789,
-   "days": 90,
-   "score": 2.8019,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "ANET",
-   "dv": 3.466,
-   "corr": 0.791,
-   "days": 90,
-   "score": 2.7414,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "LITE",
-   "dv": 3.457,
-   "corr": 0.747,
-   "days": 90,
-   "score": 2.5819,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "GEV",
-   "dv": 3.314,
-   "corr": 0.652,
-   "days": 90,
-   "score": 2.1603,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "IBM",
-   "dv": 4.959,
-   "corr": 0.4,
-   "days": 90,
-   "score": 1.9841,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "BE",
-   "dv": 2.231,
-   "corr": 0.76,
-   "days": 90,
-   "score": 1.6949,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "NET",
-   "dv": 2.798,
-   "corr": 0.588,
-   "days": 90,
-   "score": 1.6465,
+   "score": 0.3908,
    "d": "Dec 18, 2026"
   },
   {
    "t": "NBIS",
-   "dv": 2.034,
-   "corr": 0.774,
+   "dv": 0.466,
+   "corr": 0.773,
    "days": 90,
-   "score": 1.5748,
+   "score": 0.3606,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "CEG",
-   "dv": 2.598,
-   "corr": 0.551,
+   "t": "ASML",
+   "dv": 0.477,
+   "corr": 0.755,
    "days": 90,
-   "score": 1.4315,
+   "score": 0.36,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "NFLX",
-   "dv": 5.478,
-   "corr": 0.231,
+   "t": "WDC",
+   "dv": 0.484,
+   "corr": 0.714,
    "days": 90,
-   "score": 1.2642,
+   "score": 0.3455,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "APP",
-   "dv": 6.555,
-   "corr": 0.191,
+   "t": "STX",
+   "dv": 0.461,
+   "corr": 0.726,
    "days": 90,
-   "score": 1.2517,
+   "score": 0.3348,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "SNPS",
-   "dv": 1.904,
-   "corr": 0.647,
+   "t": "ANET",
+   "dv": 0.423,
+   "corr": 0.789,
    "days": 90,
-   "score": 1.2323,
+   "score": 0.3338,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "ETN",
-   "dv": 1.62,
+   "t": "LITE",
+   "dv": 0.44,
+   "corr": 0.751,
+   "days": 90,
+   "score": 0.3302,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "KLAC",
+   "dv": 0.343,
+   "corr": 0.788,
+   "days": 90,
+   "score": 0.27,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "QCOM",
+   "dv": 0.316,
    "corr": 0.738,
    "days": 90,
-   "score": 1.1948,
+   "score": 0.2331,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "ARM",
-   "dv": 1.394,
-   "corr": 0.834,
+   "t": "GEV",
+   "dv": 0.35,
+   "corr": 0.651,
    "days": 90,
-   "score": 1.1628,
+   "score": 0.228,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "SNOW",
-   "dv": 1.789,
-   "corr": 0.631,
+   "t": "NET",
+   "dv": 0.363,
+   "corr": 0.585,
    "days": 90,
-   "score": 1.1296,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "CBRS",
-   "dv": 1.844,
-   "corr": 0.599,
-   "days": 90,
-   "score": 1.1051,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "VRT",
-   "dv": 1.386,
-   "corr": 0.731,
-   "days": 90,
-   "score": 1.0133,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "CDNS",
-   "dv": 1.352,
-   "corr": 0.736,
-   "days": 90,
-   "score": 0.9954,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "NOW",
-   "dv": 2.677,
-   "corr": 0.371,
-   "days": 90,
-   "score": 0.9936,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "DDOG",
-   "dv": 1.571,
-   "corr": 0.632,
-   "days": 90,
-   "score": 0.9934,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "HPE",
-   "dv": 1.31,
-   "corr": 0.742,
-   "days": 90,
-   "score": 0.9725,
+   "score": 0.2123,
    "d": "Dec 18, 2026"
   },
   {
    "t": "IREN",
-   "dv": 1.181,
-   "corr": 0.749,
+   "dv": 0.252,
+   "corr": 0.747,
    "days": 90,
-   "score": 0.8853,
+   "score": 0.1879,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "ARM",
+   "dv": 0.218,
+   "corr": 0.834,
+   "days": 90,
+   "score": 0.1818,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "CEG",
+   "dv": 0.296,
+   "corr": 0.549,
+   "days": 90,
+   "score": 0.1625,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "IBM",
+   "dv": 0.401,
+   "corr": 0.392,
+   "days": 90,
+   "score": 0.1574,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "CBRS",
+   "dv": 0.226,
+   "corr": 0.6,
+   "days": 90,
+   "score": 0.1357,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "SNOW",
+   "dv": 0.211,
+   "corr": 0.627,
+   "days": 90,
+   "score": 0.1325,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "ETN",
+   "dv": 0.173,
+   "corr": 0.737,
+   "days": 90,
+   "score": 0.1274,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "APP",
+   "dv": 0.634,
+   "corr": 0.177,
+   "days": 90,
+   "score": 0.1122,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "HPE",
+   "dv": 0.143,
+   "corr": 0.742,
+   "days": 90,
+   "score": 0.1063,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "DDOG",
+   "dv": 0.157,
+   "corr": 0.632,
+   "days": 90,
+   "score": 0.0994,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "VRT",
+   "dv": 0.136,
+   "corr": 0.732,
+   "days": 90,
+   "score": 0.0993,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "NFLX",
+   "dv": 0.435,
+   "corr": 0.224,
+   "days": 90,
+   "score": 0.0974,
    "d": "Dec 18, 2026"
   },
   {
    "t": "SMCI",
-   "dv": 1.154,
-   "corr": 0.747,
+   "dv": 0.116,
+   "corr": 0.746,
    "days": 90,
-   "score": 0.8619,
+   "score": 0.0863,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "TLN",
-   "dv": 1.01,
-   "corr": 0.624,
+   "t": "NOW",
+   "dv": 0.223,
+   "corr": 0.371,
    "days": 90,
-   "score": 0.63,
+   "score": 0.0828,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "CRM",
-   "dv": 2.811,
-   "corr": 0.217,
+   "t": "SNPS",
+   "dv": 0.128,
+   "corr": 0.647,
    "days": 90,
-   "score": 0.6097,
+   "score": 0.0826,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "VST",
-   "dv": 1.014,
-   "corr": 0.564,
+   "t": "CDNS",
+   "dv": 0.104,
+   "corr": 0.737,
    "days": 90,
-   "score": 0.5716,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "P",
-   "dv": 0.748,
-   "corr": 0.706,
-   "days": 90,
-   "score": 0.528,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "NTAP",
-   "dv": 0.679,
-   "corr": 0.709,
-   "days": 90,
-   "score": 0.4819,
+   "score": 0.0766,
    "d": "Dec 18, 2026"
   },
   {
    "t": "WULF",
-   "dv": 0.619,
-   "corr": 0.726,
+   "dv": 0.083,
+   "corr": 0.722,
    "days": 90,
-   "score": 0.4495,
+   "score": 0.0602,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "APLD",
-   "dv": 0.343,
-   "corr": 0.799,
+   "t": "VST",
+   "dv": 0.107,
+   "corr": 0.56,
    "days": 90,
-   "score": 0.274,
+   "score": 0.0597,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "CRM",
+   "dv": 0.236,
+   "corr": 0.22,
+   "days": 90,
+   "score": 0.0519,
    "d": "Dec 18, 2026"
   },
   {
    "t": "CIFR",
-   "dv": 0.418,
-   "corr": 0.633,
+   "dv": 0.079,
+   "corr": 0.628,
    "days": 90,
-   "score": 0.2645,
+   "score": 0.0499,
    "d": "Dec 18, 2026"
   },
   {
-   "t": "OKLO",
-   "dv": 0.378,
-   "corr": 0.665,
+   "t": "APLD",
+   "dv": 0.058,
+   "corr": 0.796,
    "days": 90,
-   "score": 0.2516,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "MDB",
-   "dv": 0.436,
-   "corr": 0.566,
-   "days": 90,
-   "score": 0.2469,
-   "d": "Dec 18, 2026"
-  },
-  {
-   "t": "ADBE",
-   "dv": 2.154,
-   "corr": 0.108,
-   "days": 90,
-   "score": 0.2319,
+   "score": 0.0461,
    "d": "Dec 18, 2026"
   },
   {
    "t": "CORZ",
-   "dv": 0.272,
-   "corr": 0.728,
+   "dv": 0.051,
+   "corr": 0.719,
    "days": 90,
-   "score": 0.1982,
+   "score": 0.037,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "NTAP",
+   "dv": 0.046,
+   "corr": 0.706,
+   "days": 90,
+   "score": 0.0327,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "P",
+   "dv": 0.044,
+   "corr": 0.703,
+   "days": 90,
+   "score": 0.0306,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "OKLO",
+   "dv": 0.028,
+   "corr": 0.661,
+   "days": 90,
+   "score": 0.0187,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "MDB",
+   "dv": 0.03,
+   "corr": 0.567,
+   "days": 90,
+   "score": 0.0169,
+   "d": "Dec 18, 2026"
+  },
+  {
+   "t": "ADBE",
+   "dv": 0.15,
+   "corr": 0.102,
+   "days": 90,
+   "score": 0.0154,
    "d": "Dec 18, 2026"
   },
   {
    "t": "SMR",
-   "dv": 0.202,
-   "corr": 0.601,
+   "dv": 0.012,
+   "corr": 0.603,
    "days": 90,
-   "score": 0.1216,
+   "score": 0.0073,
    "d": "Dec 18, 2026"
   },
   {
    "t": "LLY",
-   "dv": 7.541,
-   "corr": -0.019,
+   "dv": 1.496,
+   "corr": -0.016,
    "days": 90,
    "score": 0.0,
    "d": "Dec 18, 2026"
   },
   {
    "t": "WMT",
-   "dv": 8.134,
-   "corr": -0.147,
+   "dv": 0.74,
+   "corr": -0.155,
    "days": 90,
    "score": 0.0,
    "d": "Dec 18, 2026"
   },
   {
    "t": "XOM",
-   "dv": 5.696,
-   "corr": -0.13,
+   "dv": 0.748,
+   "corr": -0.149,
    "days": 90,
    "score": 0.0,
    "d": "Dec 18, 2026"
   },
   {
    "t": "COST",
-   "dv": 5.486,
-   "corr": -0.213,
+   "dv": 0.62,
+   "corr": -0.233,
    "days": 90,
    "score": 0.0,
    "d": "Dec 18, 2026"
