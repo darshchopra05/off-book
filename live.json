@@ -1,6 +1,19 @@
 {
- "updated": "Dec 24, 2026, 6:52 PM CT",
+ "updated": "Dec 25, 2026, 8:53 AM CT",
  "news": [
+  {
+   "title": "Trump says he will sign the unanimously passed Export Controls Modernisation Act, which requires tracking of the most advanced AI chips and raises export-violation fines to $1.2 million",
+   "date": "Dec 25, 2026",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "why": "Once law, chipmakers and toolmakers lose easy access to China sales and face new tracking costs, and China has threatened 'resolute countermeasures', which puts part of the cash that funds their AI deals at risk.",
+   "tk": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML"
+   ]
+  },
   {
    "title": "Data-center deals and project financing in North America hit a record $321 billion in 2026, but lenders are pulling back toward the strongest borrowers",
    "date": "Dec 24, 2026",
@@ -11,18 +24,6 @@
     "ORCL",
     "AVGO",
     "ANT"
-   ]
-  },
-  {
-   "title": "US and China extend their trade truce six months to July 10, 2027, while a bill tightening AI-chip export controls still awaits Trump's signature",
-   "date": "Dec 24, 2026",
-   "src": "Zacks via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html",
-   "why": "Chipmakers' China sales, and the cash they use to fund AI deals, depend on whether the export-control bill becomes law; Nvidia rose 4.4% and Broadcom 2.8% on the day.",
-   "tk": [
-    "NVDA",
-    "AVGO",
-    "AMD"
    ]
   },
   {
@@ -50,6 +51,11 @@
  "co": {
   "NVDA": {
    "news": [
+    {
+     "t": "Fortune reported the stock was down 27.65% for 2026 as of Dec 22, after a 44% peak-to-trough fall that erased about $2 trillion of market value since October.",
+     "d": "Dec 23, 2026",
+     "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/"
+    },
     {
      "t": "SpaceX reportedly plans to buy about $250 billion of Nvidia chips in 2027, roughly a third of Nvidia's projected $700 billion in sales, with preferential pricing and priority access.",
      "d": "Dec 23, 2026",
@@ -104,17 +110,16 @@
   "ORCL": {
    "news": [
     {
+     "t": "Shares were down 39.43% for 2026 as of Dec 22, among the worst big-tech performers, per Fortune.",
+     "d": "Dec 23, 2026",
+     "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/"
+    },
+    {
      "t": "Remaining performance obligations fell $26B to $638B as of Dec 14, with about 13% expected to be recognised within 12 months; regulators approved the Green Chile gas pipeline for its Project Jupiter campus for OpenAI.",
      "d": "Dec 18, 2026",
      "url": "https://www.fool.com/investing/2026/12/18/usd45-billion-ai-data-center-funding-snag-3-stocks-got-riskier-anthropic-oracle-nvidia/"
     }
    ]
-  },
-  "MSFT": {
-   "news": []
-  },
-  "GOOGL": {
-   "news": []
   },
   "AMD": {
    "news": [
@@ -153,41 +158,12 @@
     }
    ]
   },
-  "META": {
-   "news": []
-  },
-  "TSLA": {
-   "news": []
-  },
-  "AMZN": {
-   "news": []
-  },
-  "INTC": {
-   "news": []
-  },
-  "LLY": {
-   "news": []
-  },
-  "WMT": {
-   "news": []
-  },
-  "DELL": {
-   "news": []
-  },
-  "COST": {
-   "news": []
-  },
   "MU": {
    "news": [
     {
      "t": "Alongside record results, Micron approved a $36B share buyback and expanded an $8.5B memory supply deal with Apple, with production expected to start in 2028.",
      "d": "Dec 18, 2026",
      "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq"
-    },
-    {
-     "t": "Record Q1 FY27: revenue $63.6B (up 366% a year), net income $47.2B, $13.7B of new customer deposits, cash and investments of $119B against $4.7B of debt; guides Q2 revenue to $68B and added $36B to its buyback.",
-     "d": "Dec 17, 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
     }
    ]
   },
@@ -220,24 +196,12 @@
     }
    ]
   },
-  "SPCX": {
+  "ASML": {
    "news": [
     {
-     "t": "Elon Musk replied \"Not true\" to a Dec 16 Reuters report that SpaceX is building an in-house AI chip with Broadcom; SpaceX shares are about 9% above their June IPO price.",
-     "d": "Dec 17, 2026",
-     "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-denies-spacex-broadcom-chip-report-cathie-wood-ark-spacex-over-microsoft-ai-race/cNdc7RyRact"
-    }
-   ]
-  },
-  "NET": {
-   "news": []
-  },
-  "APLD": {
-   "news": [
-    {
-     "t": "Priced $1.49B of secured bonds at an 8.5% coupon, sold at 95.607 cents on the dollar, for a Louisiana data centre leased to a Meta subsidiary.",
-     "d": "Dec 17, 2026",
-     "url": "https://www.tokenpost.com/news/business/77116"
+     "t": "Trump said he will sign the Export Controls Modernisation Act, which tightens exports of chipmaking equipment as well as chips; Al Jazeera names ASML among exposed firms after the Netherlands objected.",
+     "d": "Dec 25, 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
     }
    ]
   }
@@ -248,483 +212,490 @@
    "mc": 5023.3,
    "pe": 38.5,
    "chg": 0.9,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "NVDA": {
    "px": 141.83,
    "mc": 3403.9,
    "pe": 15.2,
    "chg": 0.67,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "MSFT": {
    "px": 466.63,
    "mc": 3465.3,
-   "pe": 24.4,
+   "pe": 24.3,
    "chg": 1.16,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "GOOGL": {
    "px": 292.91,
    "mc": 3601.0,
-   "pe": 15.2,
+   "pe": 15.3,
    "chg": 1.16,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "AMZN": {
    "px": 274.21,
    "mc": 2965.1,
    "pe": 22.2,
    "chg": 0.29,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "META": {
    "px": 736.89,
    "mc": 1883.7,
    "pe": 25.1,
    "chg": 1.0,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "AVGO": {
    "px": 398.38,
    "mc": 1905.8,
-   "pe": 42.8,
+   "pe": 44.0,
    "chg": -0.4,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "TSLA": {
    "px": 393.52,
    "mc": 1555.5,
    "pe": 432.4,
    "chg": -0.1,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ORCL": {
    "px": 120.04,
    "mc": 376.9,
    "pe": 20.5,
    "chg": 1.16,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "LLY": {
    "px": 1349.81,
    "mc": 1202.3,
    "pe": 43.8,
    "chg": 1.37,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "WMT": {
    "px": 124.71,
    "mc": 987.5,
-   "pe": 45.2,
+   "pe": 47.1,
    "chg": 1.08,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "NFLX": {
    "px": 65.59,
    "mc": 269.3,
    "pe": 19.0,
    "chg": 1.3,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "XOM": {
    "px": 160.16,
    "mc": 653.3,
-   "pe": 16.2,
+   "pe": 16.5,
    "chg": 0.48,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "COST": {
    "px": 1051.81,
    "mc": 466.8,
    "pe": 48.0,
    "chg": 0.49,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "AMD": {
    "px": 481.1,
    "mc": 796.3,
    "pe": 102.8,
    "chg": -1.27,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "INTC": {
    "px": 57.07,
    "mc": 303.3,
    "pe": null,
    "chg": -1.45,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CRWV": {
    "px": 57.05,
    "mc": 32.1,
    "pe": null,
    "chg": 1.86,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "NBIS": {
    "px": 95.17,
    "mc": 27.9,
    "pe": null,
    "chg": -0.78,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "DELL": {
    "px": 369.71,
    "mc": 230.5,
-   "pe": 15.4,
+   "pe": 15.6,
    "chg": 2.27,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "IBM": {
    "px": 284.53,
    "mc": 268.9,
    "pe": 24.3,
    "chg": 1.55,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "SMCI": {
    "px": 27.68,
    "mc": 18.2,
    "pe": 5.8,
    "chg": 0.8,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "PLTR": {
    "px": 208.16,
    "mc": 501.6,
-   "pe": 139.7,
+   "pe": 146.6,
    "chg": 0.51,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "MU": {
    "px": 760.19,
    "mc": 859.5,
    "pe": 6.9,
    "chg": -0.95,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "TSM": {
    "px": 348.11,
    "mc": 1805.5,
    "pe": 22.6,
    "chg": -0.94,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ARM": {
    "px": 184.79,
    "mc": 197.7,
    "pe": 212.4,
    "chg": -1.9,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ANET": {
    "px": 234.54,
    "mc": 296.3,
    "pe": 62.9,
    "chg": 0.19,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "VRT": {
    "px": 185.55,
    "mc": 71.4,
    "pe": 34.7,
    "chg": -0.78,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CEG": {
    "px": 280.65,
    "mc": 98.7,
    "pe": 22.6,
    "chg": -0.36,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "VST": {
    "px": 148.74,
    "mc": 50.5,
    "pe": 20.1,
    "chg": 0.32,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "MRVL": {
    "px": 160.61,
    "mc": 144.4,
    "pe": 100.4,
    "chg": -2.13,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "QCOM": {
    "px": 164.86,
    "mc": 176.4,
    "pe": 13.0,
    "chg": 0.4,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ASML": {
    "px": 1344.54,
    "mc": 518.2,
-   "pe": 33.5,
+   "pe": 33.1,
    "chg": -1.93,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CRM": {
    "px": 156.67,
    "mc": 124.7,
    "pe": 14.0,
    "chg": 1.75,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "IREN": {
    "px": 13.74,
    "mc": 5.8,
    "pe": null,
    "chg": 8.45,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "WULF": {
    "px": 10.68,
    "mc": 5.4,
    "pe": null,
    "chg": 2.5,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "NOW": {
    "px": 80.26,
    "mc": 83.3,
-   "pe": 57.7,
+   "pe": 57.3,
    "chg": 2.49,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ADBE": {
    "px": 209.3,
    "mc": 81.5,
    "pe": 11.5,
    "chg": 2.03,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "SNOW": {
    "px": 298.45,
    "mc": 106.3,
    "pe": null,
    "chg": 1.82,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "GEV": {
    "px": 813.74,
    "mc": 215.4,
    "pe": 21.4,
    "chg": 0.32,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ETN": {
    "px": 335.28,
    "mc": 130.3,
    "pe": 33.5,
    "chg": -0.19,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CIFR": {
    "px": 6.89,
    "mc": 3.1,
    "pe": null,
    "chg": -0.57,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "APLD": {
    "px": 11.76,
    "mc": 3.6,
    "pe": null,
    "chg": 1.38,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CORZ": {
    "px": 11.51,
    "mc": 3.7,
    "pe": null,
    "chg": 0.96,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "LRCX": {
    "px": 179.05,
    "mc": 223.7,
-   "pe": 26.7,
+   "pe": 28.3,
    "chg": -2.12,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "AMAT": {
    "px": 297.52,
    "mc": 234.2,
-   "pe": 23.7,
+   "pe": 23.6,
    "chg": -1.98,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "KLAC": {
    "px": 138.6,
    "mc": 180.6,
-   "pe": 34.8,
+   "pe": 34.7,
    "chg": -2.22,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CSCO": {
    "px": 133.23,
    "mc": 525.3,
    "pe": 35.4,
    "chg": 1.2,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "HPE": {
    "px": 50.92,
    "mc": 66.9,
    "pe": 16.6,
    "chg": 1.49,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "NTAP": {
    "px": 206.18,
    "mc": 40.3,
    "pe": 26.3,
    "chg": 1.65,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "DDOG": {
    "px": 196.83,
    "mc": 71.1,
-   "pe": 269.6,
+   "pe": 273.4,
    "chg": 0.94,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "ANT": {
    "px": 157.05,
    "mc": 2099.2,
    "pe": null,
    "chg": 1.64,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "SPCX": {
    "px": 155.15,
    "mc": 2107.1,
    "pe": 674.6,
    "chg": -0.19,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "SNDK": {
    "px": 87.46,
    "mc": 99.6,
-   "pe": 5.9,
+   "pe": 5.6,
    "chg": 0.36,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "NET": {
    "px": 396.92,
    "mc": 142.3,
    "pe": null,
    "chg": 0.61,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "APP": {
    "px": 505.65,
    "mc": 167.5,
    "pe": 34.1,
    "chg": 1.74,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "MDB": {
    "px": 282.11,
    "mc": 22.7,
    "pe": 189.3,
    "chg": 0.04,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "SNPS": {
    "px": 425.73,
    "mc": 81.0,
    "pe": 103.6,
    "chg": 0.28,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "P": {
    "px": 140.69,
    "mc": 47.1,
    "pe": 163.6,
    "chg": 0.57,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "LITE": {
    "px": 632.33,
    "mc": 57.3,
    "pe": null,
    "chg": -1.81,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CBRS": {
    "px": 131.31,
    "mc": 31.9,
    "pe": null,
    "chg": -0.05,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "CDNS": {
    "px": 279.62,
    "mc": 76.7,
    "pe": 55.6,
    "chg": 0.34,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "OKLO": {
    "px": 20.72,
    "mc": 4.0,
    "pe": null,
    "chg": 1.29,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "WDC": {
    "px": 359.77,
    "mc": 134.7,
    "pe": 12.7,
    "chg": -1.16,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "STX": {
    "px": 601.03,
    "mc": 138.0,
    "pe": 31.5,
    "chg": -0.53,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "SMR": {
    "px": 3.03,
    "mc": 1.2,
    "pe": null,
    "chg": 5.54,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "TLN": {
    "px": 439.32,
    "mc": 19.1,
    "pe": null,
    "chg": 0.41,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "BE": {
    "px": 212.42,
    "mc": 62.8,
    "pe": 131.1,
    "chg": -1.88,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "EQIX": {
    "px": 1072.96,
    "mc": 106.2,
-   "pe": 65.4,
+   "pe": 64.4,
    "chg": 1.05,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
   },
   "DLR": {
    "px": 174.65,
    "mc": 66.1,
    "pe": 73.7,
    "chg": 0.51,
-   "d": "Dec 24, 2026"
+   "d": "Dec 25, 2026"
+  },
+  "SKHY": {
+   "px": 124.43,
+   "mc": 877.4,
+   "pe": 6.9,
+   "chg": -2.28,
+   "d": "Dec 25, 2026"
   }
  },
  "extra": {
@@ -5451,9 +5422,108 @@
     ]
    ],
    "updated": "Dec 24, 2026"
+  },
+  "SKHY": {
+   "t": "SKHY",
+   "name": "SK hynix",
+   "sector": "Memory chips (HBM, DRAM, NAND)",
+   "q": "Q3 2026 \u00b7 quarter to Sep 2026",
+   "rev": 200.68,
+   "ebitda": 161.17,
+   "debt": 11.77,
+   "cash": 85.31,
+   "interest": 0.48,
+   "ocf": 124.05,
+   "capex": 32.94,
+   "offBS": 0,
+   "backlog": null,
+   "loop": 10,
+   "labRev": 0,
+   "vendorFin": 0,
+   "floatShare": 0,
+   "biz": 9,
+   "rating": "No rating seen in the sources checked",
+   "notch": null,
+   "cds": null,
+   "est": [
+    "loop",
+    "labRev",
+    "biz",
+    "floatShare",
+    "val"
+   ],
+   "story": "SK hynix is the biggest supplier of high-bandwidth memory (HBM) for AI chips. Q3 2026 revenue rose 328% to 104.6 trillion won (about $78B) with an 80% operating margin, and it ended September with 114.5 trillion won of cash against 15.8 trillion won of borrowings. Its credit risk is low today; the risk is a memory price cycle, since it is spending heavily on new fabs and returning about 100 trillion won to shareholders this year.",
+   "issues": [
+    [
+     "low",
+     "About $74B of net cash",
+     "Cash and short-term investments of 114.5 trillion won against borrowings of 15.8 trillion won at Sep 30, 2026, so net cash rose to 98.7 trillion won (about $74B).",
+     "Sep 30, 2026"
+    ],
+    [
+     "med",
+     "Profits ride a memory boom",
+     "Operating profit was 83.3 trillion won in Q3, up 632% from a year earlier. Memory prices swing hard, and profits can fall quickly when supply catches up.",
+     "Q3 2026"
+    ],
+    [
+     "med",
+     "Big payouts and rising investment",
+     "It plans about 100 trillion won of 2026 shareholder returns (30 trillion+ of dividends, 60 trillion+ of buybacks) and says 2027 investment will 'increase significantly' as its Yongin fab starts up.",
+     "Oct 28, 2026"
+    ],
+    [
+     "low",
+     "Long contracts with 14 customers",
+     "Long-term agreements with 14 major customers cover more than half of 2027-2028 capacity, mostly five-year deals with prices inside an agreed range.",
+     "Oct 28, 2026"
+    ],
+    [
+     "low",
+     "Results not yet audited",
+     "The company says Q3 figures are unaudited and may change during the audit; trailing figures here are converted at about 1,342 won per dollar.",
+     "Oct 28, 2026"
+    ]
+   ],
+   "deals": [],
+   "cm": [],
+   "mkt": {
+    "px": 124.43,
+    "mc": 877.4,
+    "pe": 6.9,
+    "chg": -2.28,
+    "d": "Dec 25, 2026"
+   },
+   "val": {
+    "m": "pe",
+    "pe": 8,
+    "ev": 6,
+    "g": 30,
+    "src": "SK hynix Q3 2026 release (revenue +32% quarter on quarter, HBM4 ramp, demand seen above supply through 2030); growth is an Off Book estimate, no published consensus figure seen",
+    "why": "Memory makers trade at low multiples near cycle peaks because profits can drop fast when prices turn (Micron is valued here at about 7x); 8x allows a small premium for SK hynix's lead in HBM and its large net cash."
+   },
+   "sources": [
+    [
+     "SK hynix Q3 2026 business results (company newsroom, Oct 28, 2026)",
+     "https://news.skhynix.com/en/q3-2026-business-results/"
+    ],
+    [
+     "SK hynix Form 6-K, Q3 2026 preliminary results (SEC, Oct 28, 2026)",
+     "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526434994/d162547d6k.htm"
+    ],
+    [
+     "SK hynix Form 6-K, Q3 2026 quarterly report summary (SEC, Nov 2026)",
+     "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526461909/d166755d6k.htm"
+    ],
+    [
+     "Trailing-twelve-month figures (Yahoo Finance via yfinance, Dec 25, 2026; converted at 1,342 KRW/USD)",
+     "https://finance.yahoo.com/quote/SKHY/financials"
+    ]
+   ],
+   "updated": "Dec 25, 2026"
   }
  },
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "queue": [
   "NEE",
   "TXN",
@@ -5478,562 +5548,570 @@
   "ANT",
   "SPCX",
   "TSLA",
-  "SNDK",
   "AMD",
-  "META",
+  "SNDK",
   "AVGO",
   "AMZN",
   "GOOGL",
+  "META",
   "INTC",
+  "MSFT",
   "PLTR",
   "TSM",
+  "AAPL",
   "CRWV",
-  "MSFT",
-  "ORCL",
-  "BE",
-  "DELL",
-  "MRVL"
+  "MRVL",
+  "CSCO",
+  "ORCL"
  ],
  "coreRank": [
   {
    "t": "NVDA",
-   "dv": 4.797,
+   "dv": 16.569,
    "corr": 0.771,
    "days": 90,
-   "score": 3.6979,
+   "score": 12.769,
    "d": "Dec 24, 2026"
   },
   {
    "t": "MU",
-   "dv": 3.54,
-   "corr": 0.803,
+   "dv": 11.86,
+   "corr": 0.802,
    "days": 90,
-   "score": 2.8438,
+   "score": 9.506,
    "d": "Dec 24, 2026"
   },
   {
    "t": "ANT",
-   "dv": 4.909,
-   "corr": 0.485,
+   "dv": 16.337,
+   "corr": 0.484,
    "days": 24,
-   "score": 2.3802,
+   "score": 7.9148,
    "d": "Dec 24, 2026"
   },
   {
    "t": "SPCX",
-   "dv": 2.106,
+   "dv": 6.881,
    "corr": 0.619,
    "days": 90,
-   "score": 1.3037,
+   "score": 4.2557,
    "d": "Dec 24, 2026"
   },
   {
    "t": "TSLA",
-   "dv": 1.741,
-   "corr": 0.721,
+   "dv": 5.416,
+   "corr": 0.72,
    "days": 90,
-   "score": 1.2548,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SNDK",
-   "dv": 1.604,
-   "corr": 0.736,
-   "days": 90,
-   "score": 1.1804,
+   "score": 3.9022,
    "d": "Dec 24, 2026"
   },
   {
    "t": "AMD",
-   "dv": 1.092,
-   "corr": 0.815,
+   "dv": 4.403,
+   "corr": 0.814,
    "days": 90,
-   "score": 0.8899,
+   "score": 3.5819,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "META",
-   "dv": 1.425,
-   "corr": 0.543,
+   "t": "SNDK",
+   "dv": 4.505,
+   "corr": 0.735,
    "days": 90,
-   "score": 0.7738,
+   "score": 3.3114,
    "d": "Dec 24, 2026"
   },
   {
    "t": "AVGO",
-   "dv": 0.959,
+   "dv": 3.886,
    "corr": 0.721,
    "days": 90,
-   "score": 0.6923,
+   "score": 2.8033,
    "d": "Dec 24, 2026"
   },
   {
    "t": "AMZN",
-   "dv": 0.945,
+   "dv": 3.825,
    "corr": 0.603,
    "days": 90,
-   "score": 0.5697,
+   "score": 2.3079,
    "d": "Dec 24, 2026"
   },
   {
    "t": "GOOGL",
-   "dv": 0.744,
+   "dv": 3.88,
    "corr": 0.581,
    "days": 90,
-   "score": 0.4325,
+   "score": 2.2548,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "META",
+   "dv": 3.968,
+   "corr": 0.542,
+   "days": 90,
+   "score": 2.1527,
    "d": "Dec 24, 2026"
   },
   {
    "t": "INTC",
-   "dv": 0.463,
-   "corr": 0.794,
+   "dv": 2.259,
+   "corr": 0.793,
    "days": 90,
-   "score": 0.3678,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "PLTR",
-   "dv": 0.385,
-   "corr": 0.783,
-   "days": 90,
-   "score": 0.301,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "TSM",
-   "dv": 0.33,
-   "corr": 0.891,
-   "days": 90,
-   "score": 0.2938,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CRWV",
-   "dv": 0.364,
-   "corr": 0.744,
-   "days": 90,
-   "score": 0.271,
+   "score": 1.7914,
    "d": "Dec 24, 2026"
   },
   {
    "t": "MSFT",
-   "dv": 0.504,
+   "dv": 3.39,
    "corr": 0.509,
    "days": 90,
-   "score": 0.2564,
+   "score": 1.7267,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "ORCL",
-   "dv": 0.32,
-   "corr": 0.761,
+   "t": "PLTR",
+   "dv": 1.59,
+   "corr": 0.783,
    "days": 90,
-   "score": 0.2437,
+   "score": 1.245,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "BE",
-   "dv": 0.311,
-   "corr": 0.757,
+   "t": "TSM",
+   "dv": 1.396,
+   "corr": 0.89,
    "days": 90,
-   "score": 0.2356,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "DELL",
-   "dv": 0.282,
-   "corr": 0.761,
-   "days": 90,
-   "score": 0.2144,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "MRVL",
-   "dv": 0.254,
-   "corr": 0.822,
-   "days": 90,
-   "score": 0.2083,
+   "score": 1.242,
    "d": "Dec 24, 2026"
   },
   {
    "t": "AAPL",
-   "dv": 0.579,
-   "corr": 0.262,
+   "dv": 4.469,
+   "corr": 0.263,
    "days": 90,
-   "score": 0.1519,
+   "score": 1.1765,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "LITE",
-   "dv": 0.19,
-   "corr": 0.763,
+   "t": "CRWV",
+   "dv": 1.544,
+   "corr": 0.744,
    "days": 90,
-   "score": 0.1448,
+   "score": 1.1494,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "NBIS",
-   "dv": 0.181,
-   "corr": 0.784,
+   "t": "MRVL",
+   "dv": 1.202,
+   "corr": 0.82,
    "days": 90,
-   "score": 0.1417,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "ANET",
-   "dv": 0.153,
-   "corr": 0.803,
-   "days": 90,
-   "score": 0.1227,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "STX",
-   "dv": 0.155,
-   "corr": 0.727,
-   "days": 90,
-   "score": 0.113,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "IREN",
-   "dv": 0.148,
-   "corr": 0.748,
-   "days": 90,
-   "score": 0.1109,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "WDC",
-   "dv": 0.151,
-   "corr": 0.715,
-   "days": 90,
-   "score": 0.108,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "AMAT",
-   "dv": 0.118,
-   "corr": 0.814,
-   "days": 90,
-   "score": 0.0957,
+   "score": 0.9863,
    "d": "Dec 24, 2026"
   },
   {
    "t": "CSCO",
-   "dv": 0.127,
+   "dv": 1.234,
    "corr": 0.708,
    "days": 90,
-   "score": 0.0903,
+   "score": 0.8742,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "GEV",
-   "dv": 0.126,
-   "corr": 0.654,
+   "t": "ORCL",
+   "dv": 1.107,
+   "corr": 0.761,
    "days": 90,
-   "score": 0.0824,
+   "score": 0.8428,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "DELL",
+   "dv": 1.075,
+   "corr": 0.76,
+   "days": 90,
+   "score": 0.8173,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "LITE",
+   "dv": 1.062,
+   "corr": 0.762,
+   "days": 90,
+   "score": 0.8096,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "WDC",
+   "dv": 1.001,
+   "corr": 0.714,
+   "days": 90,
+   "score": 0.7147,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "BE",
+   "dv": 0.936,
+   "corr": 0.755,
+   "days": 90,
+   "score": 0.707,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "SKHY",
+   "dv": 0.862,
+   "corr": 0.807,
+   "days": 90,
+   "score": 0.6957,
    "d": "Dec 24, 2026"
   },
   {
    "t": "ASML",
-   "dv": 0.098,
-   "corr": 0.755,
+   "dv": 0.909,
+   "corr": 0.752,
    "days": 90,
-   "score": 0.0736,
+   "score": 0.6841,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "SMCI",
-   "dv": 0.096,
-   "corr": 0.752,
+   "t": "ANET",
+   "dv": 0.819,
+   "corr": 0.803,
    "days": 90,
-   "score": 0.0721,
+   "score": 0.6581,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "STX",
+   "dv": 0.9,
+   "corr": 0.727,
+   "days": 90,
+   "score": 0.654,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "IREN",
+   "dv": 0.844,
+   "corr": 0.745,
+   "days": 90,
+   "score": 0.6281,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "AMAT",
+   "dv": 0.737,
+   "corr": 0.812,
+   "days": 90,
+   "score": 0.5987,
    "d": "Dec 24, 2026"
   },
   {
    "t": "LRCX",
-   "dv": 0.087,
+   "dv": 0.674,
    "corr": 0.801,
    "days": 90,
-   "score": 0.0693,
+   "score": 0.5393,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "NFLX",
-   "dv": 0.243,
-   "corr": 0.247,
+   "t": "NBIS",
+   "dv": 0.68,
+   "corr": 0.783,
    "days": 90,
-   "score": 0.0602,
+   "score": 0.5323,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "NET",
-   "dv": 0.102,
-   "corr": 0.587,
+   "t": "GEV",
+   "dv": 0.667,
+   "corr": 0.653,
    "days": 90,
-   "score": 0.0598,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "ARM",
-   "dv": 0.071,
-   "corr": 0.831,
-   "days": 90,
-   "score": 0.0592,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "KLAC",
-   "dv": 0.054,
-   "corr": 0.781,
-   "days": 90,
-   "score": 0.042,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CBRS",
-   "dv": 0.065,
-   "corr": 0.64,
-   "days": 90,
-   "score": 0.0415,
+   "score": 0.4353,
    "d": "Dec 24, 2026"
   },
   {
    "t": "QCOM",
-   "dv": 0.054,
+   "dv": 0.565,
    "corr": 0.738,
    "days": 90,
-   "score": 0.0401,
+   "score": 0.4166,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "NOW",
-   "dv": 0.104,
-   "corr": 0.373,
+   "t": "KLAC",
+   "dv": 0.476,
+   "corr": 0.78,
    "days": 90,
-   "score": 0.0389,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SNOW",
-   "dv": 0.057,
-   "corr": 0.628,
-   "days": 90,
-   "score": 0.0356,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SNPS",
-   "dv": 0.053,
-   "corr": 0.637,
-   "days": 90,
-   "score": 0.0336,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "VRT",
-   "dv": 0.045,
-   "corr": 0.735,
-   "days": 90,
-   "score": 0.0334,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CRM",
-   "dv": 0.147,
-   "corr": 0.219,
-   "days": 90,
-   "score": 0.0323,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "APP",
-   "dv": 0.168,
-   "corr": 0.183,
-   "days": 90,
-   "score": 0.0308,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "APLD",
-   "dv": 0.03,
-   "corr": 0.794,
-   "days": 90,
-   "score": 0.024,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "IBM",
-   "dv": 0.056,
-   "corr": 0.413,
-   "days": 90,
-   "score": 0.0229,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "ETN",
-   "dv": 0.031,
-   "corr": 0.742,
-   "days": 90,
-   "score": 0.0229,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CDNS",
-   "dv": 0.032,
-   "corr": 0.689,
-   "days": 90,
-   "score": 0.0219,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "WULF",
-   "dv": 0.026,
-   "corr": 0.734,
-   "days": 90,
-   "score": 0.0193,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CEG",
-   "dv": 0.033,
-   "corr": 0.547,
-   "days": 90,
-   "score": 0.0182,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "VST",
-   "dv": 0.032,
-   "corr": 0.555,
-   "days": 90,
-   "score": 0.0176,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "EQIX",
-   "dv": 0.026,
-   "corr": 0.682,
-   "days": 90,
-   "score": 0.0176,
+   "score": 0.3717,
    "d": "Dec 24, 2026"
   },
   {
    "t": "HPE",
-   "dv": 0.024,
-   "corr": 0.738,
+   "dv": 0.461,
+   "corr": 0.739,
    "days": 90,
-   "score": 0.0175,
+   "score": 0.3408,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "CIFR",
-   "dv": 0.026,
-   "corr": 0.646,
+   "t": "ARM",
+   "dv": 0.373,
+   "corr": 0.83,
    "days": 90,
-   "score": 0.0168,
+   "score": 0.3094,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "OKLO",
-   "dv": 0.023,
-   "corr": 0.663,
+   "t": "SMCI",
+   "dv": 0.406,
+   "corr": 0.751,
    "days": 90,
-   "score": 0.0155,
+   "score": 0.3053,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "NFLX",
+   "dv": 1.217,
+   "corr": 0.248,
+   "days": 90,
+   "score": 0.3013,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "NET",
+   "dv": 0.465,
+   "corr": 0.587,
+   "days": 90,
+   "score": 0.273,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "SNOW",
+   "dv": 0.404,
+   "corr": 0.628,
+   "days": 90,
+   "score": 0.2537,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "SNPS",
+   "dv": 0.387,
+   "corr": 0.638,
+   "days": 90,
+   "score": 0.2467,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "CDNS",
+   "dv": 0.306,
+   "corr": 0.689,
+   "days": 90,
+   "score": 0.2104,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "CBRS",
+   "dv": 0.327,
+   "corr": 0.64,
+   "days": 90,
+   "score": 0.2093,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "NOW",
+   "dv": 0.552,
+   "corr": 0.373,
+   "days": 90,
+   "score": 0.2061,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "IBM",
+   "dv": 0.49,
+   "corr": 0.413,
+   "days": 90,
+   "score": 0.2024,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "APP",
+   "dv": 1.096,
+   "corr": 0.183,
+   "days": 90,
+   "score": 0.201,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "VRT",
+   "dv": 0.255,
+   "corr": 0.735,
+   "days": 90,
+   "score": 0.1873,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "WULF",
+   "dv": 0.236,
+   "corr": 0.734,
+   "days": 90,
+   "score": 0.173,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "EQIX",
+   "dv": 0.242,
+   "corr": 0.682,
+   "days": 90,
+   "score": 0.165,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "ETN",
+   "dv": 0.2,
+   "corr": 0.742,
+   "days": 90,
+   "score": 0.1484,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "CEG",
+   "dv": 0.268,
+   "corr": 0.547,
+   "days": 90,
+   "score": 0.1466,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "CRM",
+   "dv": 0.626,
+   "corr": 0.219,
+   "days": 90,
+   "score": 0.1372,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "APLD",
+   "dv": 0.161,
+   "corr": 0.794,
+   "days": 90,
+   "score": 0.1278,
    "d": "Dec 24, 2026"
   },
   {
    "t": "DDOG",
-   "dv": 0.022,
+   "dv": 0.19,
    "corr": 0.636,
    "days": 90,
-   "score": 0.014,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "NTAP",
-   "dv": 0.016,
-   "corr": 0.712,
-   "days": 90,
-   "score": 0.0114,
+   "score": 0.1207,
    "d": "Dec 24, 2026"
   },
   {
    "t": "P",
-   "dv": 0.013,
-   "corr": 0.707,
+   "dv": 0.166,
+   "corr": 0.708,
    "days": 90,
-   "score": 0.0094,
+   "score": 0.1178,
    "d": "Dec 24, 2026"
   },
   {
-   "t": "ADBE",
-   "dv": 0.086,
-   "corr": 0.108,
+   "t": "VST",
+   "dv": 0.182,
+   "corr": 0.556,
    "days": 90,
-   "score": 0.0093,
+   "score": 0.1011,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "NTAP",
+   "dv": 0.142,
+   "corr": 0.712,
+   "days": 90,
+   "score": 0.1009,
    "d": "Dec 24, 2026"
   },
   {
    "t": "TLN",
-   "dv": 0.014,
+   "dv": 0.154,
    "corr": 0.633,
    "days": 90,
-   "score": 0.0087,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "MDB",
-   "dv": 0.015,
-   "corr": 0.561,
-   "days": 90,
-   "score": 0.0085,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CORZ",
-   "dv": 0.008,
-   "corr": 0.735,
-   "days": 90,
-   "score": 0.0059,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SMR",
-   "dv": 0.006,
-   "corr": 0.599,
-   "days": 90,
-   "score": 0.0039,
+   "score": 0.0974,
    "d": "Dec 24, 2026"
   },
   {
    "t": "DLR",
-   "dv": 0.004,
+   "dv": 0.118,
    "corr": 0.675,
    "days": 90,
-   "score": 0.0028,
+   "score": 0.0796,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "CIFR",
+   "dv": 0.121,
+   "corr": 0.646,
+   "days": 90,
+   "score": 0.0779,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "MDB",
+   "dv": 0.131,
+   "corr": 0.56,
+   "days": 90,
+   "score": 0.0732,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "OKLO",
+   "dv": 0.09,
+   "corr": 0.663,
+   "days": 90,
+   "score": 0.0594,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "ADBE",
+   "dv": 0.459,
+   "corr": 0.107,
+   "days": 90,
+   "score": 0.0493,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "SMR",
+   "dv": 0.067,
+   "corr": 0.598,
+   "days": 90,
+   "score": 0.04,
+   "d": "Dec 24, 2026"
+  },
+  {
+   "t": "CORZ",
+   "dv": 0.054,
+   "corr": 0.735,
+   "days": 90,
+   "score": 0.0396,
    "d": "Dec 24, 2026"
   },
   {
    "t": "LLY",
-   "dv": 0.259,
-   "corr": 0.005,
+   "dv": 1.223,
+   "corr": 0.006,
    "days": 90,
-   "score": 0.0013,
+   "score": 0.0074,
    "d": "Dec 24, 2026"
   },
   {
    "t": "WMT",
-   "dv": 0.159,
-   "corr": -0.146,
+   "dv": 1.816,
+   "corr": -0.144,
    "days": 90,
    "score": 0.0,
    "d": "Dec 24, 2026"
   },
   {
    "t": "XOM",
-   "dv": 0.086,
+   "dv": 0.791,
    "corr": -0.111,
    "days": 90,
    "score": 0.0,
@@ -6041,7 +6119,7 @@
   },
   {
    "t": "COST",
-   "dv": 0.134,
+   "dv": 0.797,
    "corr": -0.228,
    "days": 90,
    "score": 0.0,
