@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 8:53 AM CT",
+ "updated": "Dec 25, 2026, 6:53 PM CT",
  "news": [
   {
    "title": "Trump says he will sign the unanimously passed Export Controls Modernisation Act, which requires tracking of the most advanced AI chips and raises export-violation fines to $1.2 million",
@@ -12,6 +12,19 @@
     "AMD",
     "AVGO",
     "ASML"
+   ]
+  },
+  {
+   "title": "US and China extend their trade truce six months to July 10, 2027, keeping US tariffs on China at 30% and China's at 10%, while the two sides still clash over AI chip exports",
+   "date": "Dec 24, 2026",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "why": "Avoiding a January tariff snap-back steadies supply chains and costs for chip and hardware makers, but the open fight over AI chip exports still threatens the China sales that help fund their deals.",
+   "tk": [
+    "NVDA",
+    "AMD",
+    "AAPL",
+    "DELL"
    ]
   },
   {
@@ -34,17 +47,6 @@
    "why": "One customer becoming a third of Nvidia's revenue at discounted prices concentrates Nvidia's sales risk and puts a huge spending bill on SpaceX's AI unit.",
    "tk": [
     "NVDA"
-   ]
-  },
-  {
-   "title": "New Era Energy & Digital leases 180 MW of a Texas AI campus for 15 years (about $5.2 billion) and commits up to $720 million toward the tenant's modules",
-   "date": "Dec 24, 2026",
-   "src": "Tech Times",
-   "url": "https://techtimes.com/articles/332965/20261224/new-era-signs-ai-data-center-lease-commits-720m-tenant-modules.htm",
-   "why": "A company with $49 million of cash and almost no revenue is taking on a $1 billion-plus build, a take-or-pay power contract and a parent guarantee, all resting on one unnamed AI tenant (an analyst guesses Anthropic).",
-   "tk": [
-    "NUAI",
-    "ANT"
    ]
   }
  ],
@@ -110,6 +112,11 @@
   "ORCL": {
    "news": [
     {
+     "t": "Of the $130.1B Oracle owed on May 31, 2026, about $89.0B (68%) falls due after year six, longer than the six-year life it uses to write off its chips; it has sold another $10B of debt since.",
+     "d": "Dec 24, 2026",
+     "url": "https://fourweekmba.com/ai-oracle-68-percent-of-debt-due-after-six-year-chip-life/"
+    },
+    {
      "t": "Shares were down 39.43% for 2026 as of Dec 22, among the worst big-tech performers, per Fortune.",
      "d": "Dec 23, 2026",
      "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/"
@@ -141,6 +148,11 @@
   },
   "CRWV": {
    "news": [
+    {
+     "t": "Shares rose 6.64% to $55.74 on Dec 23 and 2.39% to $57.07 early on Dec 24, still about 22% down for the year and 59% below the $138.25 52-week high; Q3 net interest expense was $846M against $207M of operating income.",
+     "d": "Dec 24, 2026",
+     "url": "https://financefeeds.com/coreweave-stock-rises-2-4-to-57-after-wednesdays-6-6-jump-as-ai-cloud-rebound-continues/"
+    },
     {
      "t": "Shares fell about 6% in a chip-sector selloff after Congress sent the AI chip export-control bill to President Trump.",
      "d": "Dec 22, 2026",
