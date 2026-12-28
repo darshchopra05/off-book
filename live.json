@@ -1,17 +1,37 @@
 {
- "updated": "Dec 27, 2026, 7:05 PM CT",
+ "updated": "Dec 28, 2026, 8:55 AM CT",
  "news": [
   {
-   "title": "Cost of insuring AI companies' debt against default climbs to a record, with credit default swap prices hitting new highs in recent weeks",
-   "date": "Dec 27, 2026",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "why": "Higher default-protection prices mean lenders see more risk in AI borrowers, which tends to push up what those companies pay for new debt.",
+   "title": "Private-credit funds now mark Applied Digital's $1.59 billion June AI-campus bonds at 93.80 cents on the dollar, while its December notes priced at 95.6 cents for about a 9.6% yield",
+   "date": "Dec 28, 2026",
+   "src": "The Inference",
+   "url": "https://theinference.org/article/private-credit-funds-mark-applied-digital-s-june-ai-bonds-at-93-8-cents-on-the-dollar",
+   "why": "Bonds for AI data centers losing value within months shows lenders now want higher returns to fund leased AI campuses, raising borrowing costs for the builders.",
    "tk": [
-    "ORCL",
-    "CRWV",
-    "META",
-    "MSFT"
+    "APLD",
+    "CRWV"
+   ]
+  },
+  {
+   "title": "Nscale still needs more than $30 billion, including up to $22 billion for Nvidia GPUs and servers, to restart its paused $45 billion Monarch campus tied to Anthropic, now aiming for Q1 2027",
+   "date": "Dec 28, 2026",
+   "src": "IBTimes Singapore",
+   "url": "https://www.ibtimes.sg/elon-musk-says-ais-debt-crisis-already-here-45-billion-data-center-hits-funding-wall-98175",
+   "why": "A huge funding gap at one builder puts both an Anthropic compute deal and a large Nvidia order at risk, a weak link in the AI money circle.",
+   "tk": [
+    "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Databricks raised $4 billion at a $236 billion valuation, led by TPG, the largest AI funding round of the holiday week",
+   "date": "Dec 28, 2026",
+   "src": "The AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/28/the-ai-insider-funding-pulse-8",
+   "why": "Private investors are still writing very large equity checks to AI software firms even as AI debt gets harder to sell, which eases some funding pressure.",
+   "tk": [
+    "SNOW",
+    "MDB"
    ]
   },
   {
@@ -27,30 +47,6 @@
     "LRCX",
     "AMAT",
     "KLAC"
-   ]
-  },
-  {
-   "title": "West Virginia agency confirms a structural collapse at Nscale's Monarch campus that backs Anthropic's $45 billion compute deal; Nscale paused work as it still lacks full financing, which FT says it must secure by February or Anthropic can exit",
-   "date": "Dec 27, 2026",
-   "src": "The Next Web",
-   "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
-   "why": "It shows how a big AI compute contract can hang on a smaller builder raising money in time, a weak link in the AI money circle.",
-   "tk": [
-    "ANT",
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Jensen Huang says Nvidia plans to become a frontier model company and rent out its AI hardware rather than just sell it, putting it in competition with AWS and OpenAI",
-   "date": "Dec 27, 2026",
-   "src": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-   "why": "Renting chips instead of selling them would keep more hardware and its financing risk on Nvidia's own books and pit it against its biggest customers.",
-   "tk": [
-    "NVDA",
-    "AMZN",
-    "MSFT",
-    "CRWV"
    ]
   }
  ],
@@ -101,11 +97,6 @@
      "t": "The House passed the chip export-control package 331-0 a day after the Senate, sending to Trump rules that require licenses for advanced AI chip sales to China and other countries of concern, with 15 days' notice to Congress before approval.",
      "d": "Dec 21, 2026",
      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-    },
-    {
-     "t": "The Senate unanimously passed chip export controls that would block its most powerful AI chips from China and Iran and require tracking where advanced chips go; the House could vote Monday.",
-     "d": "Dec 20, 2026",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     }
    ]
   },
@@ -205,11 +196,6 @@
      "t": "Axios reports Anthropic, like OpenAI, has floated deals selling select partners early access to unreleased models, with some talks reaching nine figures (at least $100M).",
      "d": "Dec 21, 2026",
      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
-    },
-    {
-     "t": "Covering interest above 8.6% on TeraWulf's $5.25B Kentucky data-center bonds could cost about $125M a year at first; Anthropic plans a 20-year lease on the site.",
-     "d": "Dec 20, 2026",
-     "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing"
     }
    ]
   },
@@ -239,526 +225,549 @@
      "url": "https://finance.biggo.com/news/b410b95e-eb22-49f2-a609-781b1cc80835"
     }
    ]
+  },
+  "APLD": {
+   "news": [
+    {
+     "t": "Private-credit funds mark Applied Digital's $1.59 billion June 2026 ComputeCo 3 notes (7% coupon, sold at par) at 93.80 cents on the dollar; its $1.49 billion December notes priced at 95.6 cents for about a 9.6% yield, with $989 million held in escrow.",
+     "d": "Dec 28, 2026",
+     "url": "https://theinference.org/article/private-credit-funds-mark-applied-digital-s-june-ai-bonds-at-93-8-cents-on-the-dollar"
+    }
+   ]
   }
  },
  "px": {
   "AAPL": {
-   "px": 345.67,
-   "mc": 5023.3,
-   "pe": 38.5,
-   "chg": 0.9,
-   "d": "Dec 27, 2026"
+   "px": 343.78,
+   "mc": 4995.9,
+   "pe": 38.3,
+   "chg": -0.51,
+   "d": "Dec 28, 2026"
   },
   "NVDA": {
-   "px": 141.83,
-   "mc": 3403.9,
-   "pe": 15.2,
-   "chg": 0.67,
-   "d": "Dec 27, 2026"
+   "px": 139.27,
+   "mc": 3342.5,
+   "pe": 15.0,
+   "chg": -1.13,
+   "d": "Dec 28, 2026"
   },
   "MSFT": {
-   "px": 466.63,
-   "mc": 3465.3,
-   "pe": 24.4,
-   "chg": 1.16,
-   "d": "Dec 27, 2026"
+   "px": 462.83,
+   "mc": 3437.1,
+   "pe": 24.2,
+   "chg": -0.52,
+   "d": "Dec 28, 2026"
   },
   "GOOGL": {
-   "px": 292.91,
-   "mc": 3601.0,
-   "pe": 15.3,
-   "chg": 1.16,
-   "d": "Dec 27, 2026"
+   "px": 288.7,
+   "mc": 3549.3,
+   "pe": 15.1,
+   "chg": -1.04,
+   "d": "Dec 28, 2026"
   },
   "AMZN": {
-   "px": 274.21,
-   "mc": 2965.1,
-   "pe": 22.2,
-   "chg": 0.29,
-   "d": "Dec 27, 2026"
+   "px": 273.02,
+   "mc": 2952.3,
+   "pe": 22.1,
+   "chg": -0.29,
+   "d": "Dec 28, 2026"
   },
   "META": {
-   "px": 736.89,
-   "mc": 1883.7,
-   "pe": 25.1,
-   "chg": 1.0,
-   "d": "Dec 27, 2026"
+   "px": 727.68,
+   "mc": 1860.1,
+   "pe": 24.8,
+   "chg": -1.16,
+   "d": "Dec 28, 2026"
   },
   "AVGO": {
-   "px": 398.38,
-   "mc": 1905.8,
-   "pe": 42.8,
-   "chg": -0.4,
-   "d": "Dec 27, 2026"
+   "px": 396.95,
+   "mc": 1899.0,
+   "pe": 42.6,
+   "chg": 0.04,
+   "d": "Dec 28, 2026"
   },
   "TSLA": {
-   "px": 393.52,
-   "mc": 1555.5,
-   "pe": 432.4,
-   "chg": -0.1,
-   "d": "Dec 27, 2026"
+   "px": 381.57,
+   "mc": 1508.3,
+   "pe": 419.3,
+   "chg": -2.7,
+   "d": "Dec 28, 2026"
   },
   "ORCL": {
-   "px": 120.04,
-   "mc": 376.9,
-   "pe": 20.5,
-   "chg": 1.16,
-   "d": "Dec 27, 2026"
+   "px": 116.57,
+   "mc": 366.0,
+   "pe": 19.9,
+   "chg": -2.14,
+   "d": "Dec 28, 2026"
   },
   "LLY": {
-   "px": 1349.81,
-   "mc": 1202.3,
-   "pe": 43.8,
-   "chg": 1.37,
-   "d": "Dec 27, 2026"
+   "px": 1341.75,
+   "mc": 1195.2,
+   "pe": 43.5,
+   "chg": -0.55,
+   "d": "Dec 28, 2026"
   },
   "WMT": {
-   "px": 124.71,
-   "mc": 987.5,
-   "pe": 45.2,
-   "chg": 1.08,
-   "d": "Dec 27, 2026"
+   "px": 125.05,
+   "mc": 990.2,
+   "pe": 45.3,
+   "chg": 0.47,
+   "d": "Dec 28, 2026"
   },
   "NFLX": {
-   "px": 65.59,
-   "mc": 269.3,
-   "pe": 19.0,
-   "chg": 1.3,
-   "d": "Dec 27, 2026"
+   "px": 64.32,
+   "mc": 264.1,
+   "pe": 18.6,
+   "chg": -1.8,
+   "d": "Dec 28, 2026"
   },
   "XOM": {
-   "px": 160.16,
-   "mc": 653.3,
-   "pe": 16.5,
-   "chg": 0.48,
-   "d": "Dec 27, 2026"
+   "px": 160.9,
+   "mc": 656.3,
+   "pe": 16.6,
+   "chg": 0.54,
+   "d": "Dec 28, 2026"
   },
   "COST": {
-   "px": 1051.81,
-   "mc": 466.8,
-   "pe": 48.0,
+   "px": 1056.17,
+   "mc": 468.7,
+   "pe": 48.2,
    "chg": 0.49,
-   "d": "Dec 27, 2026"
+   "d": "Dec 28, 2026"
   },
   "AMD": {
-   "px": 481.1,
-   "mc": 796.3,
-   "pe": 102.8,
-   "chg": -1.27,
-   "d": "Dec 27, 2026"
+   "px": 473.67,
+   "mc": 783.9,
+   "pe": 101.2,
+   "chg": -1.26,
+   "d": "Dec 28, 2026"
   },
   "INTC": {
-   "px": 57.07,
-   "mc": 303.3,
+   "px": 56.46,
+   "mc": 300.1,
    "pe": null,
-   "chg": -1.45,
-   "d": "Dec 27, 2026"
+   "chg": -0.49,
+   "d": "Dec 28, 2026"
   },
   "CRWV": {
-   "px": 57.05,
-   "mc": 32.1,
+   "px": 56.18,
+   "mc": 31.6,
    "pe": null,
-   "chg": 1.86,
-   "d": "Dec 27, 2026"
+   "chg": -0.87,
+   "d": "Dec 28, 2026"
   },
   "NBIS": {
-   "px": 95.17,
-   "mc": 27.9,
+   "px": 92.06,
+   "mc": 27.0,
    "pe": null,
-   "chg": -0.78,
-   "d": "Dec 27, 2026"
+   "chg": -2.96,
+   "d": "Dec 28, 2026"
   },
   "DELL": {
-   "px": 369.71,
-   "mc": 230.5,
-   "pe": 15.4,
-   "chg": 2.27,
-   "d": "Dec 27, 2026"
+   "px": 358.73,
+   "mc": 223.7,
+   "pe": 14.9,
+   "chg": -2.52,
+   "d": "Dec 28, 2026"
   },
   "IBM": {
-   "px": 284.53,
-   "mc": 268.9,
-   "pe": 24.3,
-   "chg": 1.55,
-   "d": "Dec 27, 2026"
+   "px": 283.46,
+   "mc": 267.9,
+   "pe": 24.2,
+   "chg": -0.27,
+   "d": "Dec 28, 2026"
   },
   "SMCI": {
-   "px": 27.68,
-   "mc": 18.2,
-   "pe": 5.8,
-   "chg": 0.8,
-   "d": "Dec 27, 2026"
+   "px": 26.72,
+   "mc": 17.6,
+   "pe": 5.6,
+   "chg": -2.57,
+   "d": "Dec 28, 2026"
   },
   "PLTR": {
-   "px": 208.16,
-   "mc": 501.6,
-   "pe": 139.7,
-   "chg": 0.51,
-   "d": "Dec 27, 2026"
+   "px": 205.58,
+   "mc": 495.3,
+   "pe": 138.0,
+   "chg": -0.88,
+   "d": "Dec 28, 2026"
   },
   "MU": {
-   "px": 760.19,
-   "mc": 859.5,
-   "pe": 6.9,
-   "chg": -0.95,
-   "d": "Dec 27, 2026"
+   "px": 739.97,
+   "mc": 836.7,
+   "pe": 6.7,
+   "chg": -2.29,
+   "d": "Dec 28, 2026"
   },
   "TSM": {
-   "px": 348.11,
-   "mc": 1805.5,
-   "pe": 22.6,
-   "chg": -0.94,
-   "d": "Dec 27, 2026"
+   "px": 343.74,
+   "mc": 1782.8,
+   "pe": 22.3,
+   "chg": -0.97,
+   "d": "Dec 28, 2026"
   },
   "ARM": {
-   "px": 184.79,
-   "mc": 197.7,
-   "pe": 212.4,
-   "chg": -1.9,
-   "d": "Dec 27, 2026"
+   "px": 184.32,
+   "mc": 197.2,
+   "pe": 211.9,
+   "chg": 0.04,
+   "d": "Dec 28, 2026"
   },
   "ANET": {
-   "px": 234.54,
-   "mc": 296.3,
-   "pe": 62.9,
-   "chg": 0.19,
-   "d": "Dec 27, 2026"
+   "px": 234.4,
+   "mc": 296.1,
+   "pe": 62.8,
+   "chg": -0.33,
+   "d": "Dec 28, 2026"
   },
   "VRT": {
-   "px": 185.55,
-   "mc": 71.4,
-   "pe": 34.7,
-   "chg": -0.78,
-   "d": "Dec 27, 2026"
+   "px": 186.57,
+   "mc": 71.8,
+   "pe": 34.9,
+   "chg": 1.23,
+   "d": "Dec 28, 2026"
   },
   "CEG": {
-   "px": 280.65,
-   "mc": 98.7,
-   "pe": 22.6,
-   "chg": -0.36,
-   "d": "Dec 27, 2026"
+   "px": 276.42,
+   "mc": 97.2,
+   "pe": 22.2,
+   "chg": -1.08,
+   "d": "Dec 28, 2026"
   },
   "VST": {
-   "px": 148.74,
-   "mc": 50.5,
-   "pe": 20.1,
-   "chg": 0.32,
-   "d": "Dec 27, 2026"
+   "px": 147.15,
+   "mc": 49.9,
+   "pe": 19.9,
+   "chg": -1.14,
+   "d": "Dec 28, 2026"
   },
   "MRVL": {
-   "px": 160.61,
-   "mc": 144.4,
-   "pe": 100.4,
-   "chg": -2.13,
-   "d": "Dec 27, 2026"
+   "px": 159.6,
+   "mc": 143.5,
+   "pe": 99.8,
+   "chg": -0.18,
+   "d": "Dec 28, 2026"
   },
   "QCOM": {
-   "px": 164.86,
-   "mc": 176.4,
-   "pe": 13.0,
-   "chg": 0.4,
-   "d": "Dec 27, 2026"
+   "px": 163.7,
+   "mc": 175.2,
+   "pe": 12.9,
+   "chg": -0.7,
+   "d": "Dec 28, 2026"
   },
   "ASML": {
-   "px": 1344.54,
-   "mc": 518.2,
-   "pe": 33.1,
-   "chg": -1.93,
-   "d": "Dec 27, 2026"
+   "px": 1376.16,
+   "mc": 530.4,
+   "pe": 33.9,
+   "chg": 2.35,
+   "d": "Dec 28, 2026"
   },
   "CRM": {
-   "px": 156.67,
-   "mc": 124.7,
-   "pe": 14.0,
-   "chg": 1.75,
-   "d": "Dec 27, 2026"
+   "px": 154.25,
+   "mc": 122.8,
+   "pe": 13.7,
+   "chg": -1.31,
+   "d": "Dec 28, 2026"
   },
   "IREN": {
-   "px": 13.74,
+   "px": 13.56,
    "mc": 5.8,
    "pe": null,
-   "chg": 8.45,
-   "d": "Dec 27, 2026"
+   "chg": -0.7,
+   "d": "Dec 28, 2026"
   },
   "WULF": {
-   "px": 10.68,
-   "mc": 5.4,
+   "px": 10.53,
+   "mc": 5.3,
    "pe": null,
-   "chg": 2.5,
-   "d": "Dec 27, 2026"
+   "chg": -1.27,
+   "d": "Dec 28, 2026"
   },
   "NOW": {
-   "px": 80.26,
-   "mc": 83.3,
-   "pe": 57.7,
-   "chg": 2.49,
-   "d": "Dec 27, 2026"
+   "px": 79.42,
+   "mc": 82.4,
+   "pe": 57.1,
+   "chg": -0.61,
+   "d": "Dec 28, 2026"
   },
   "ADBE": {
-   "px": 209.3,
-   "mc": 81.5,
-   "pe": 11.5,
-   "chg": 2.03,
-   "d": "Dec 27, 2026"
+   "px": 206.58,
+   "mc": 80.4,
+   "pe": 11.3,
+   "chg": -1.05,
+   "d": "Dec 28, 2026"
   },
   "SNOW": {
-   "px": 298.45,
-   "mc": 106.3,
+   "px": 298.17,
+   "mc": 106.2,
    "pe": null,
-   "chg": 1.82,
-   "d": "Dec 27, 2026"
+   "chg": 0.39,
+   "d": "Dec 28, 2026"
   },
   "GEV": {
-   "px": 813.74,
-   "mc": 215.4,
-   "pe": 21.4,
-   "chg": 0.32,
-   "d": "Dec 27, 2026"
+   "px": 811.26,
+   "mc": 214.7,
+   "pe": 21.3,
+   "chg": -0.29,
+   "d": "Dec 28, 2026"
   },
   "ETN": {
-   "px": 335.28,
-   "mc": 130.3,
-   "pe": 33.5,
-   "chg": -0.19,
-   "d": "Dec 27, 2026"
+   "px": 334.36,
+   "mc": 129.9,
+   "pe": 33.4,
+   "chg": -0.24,
+   "d": "Dec 28, 2026"
   },
   "CIFR": {
-   "px": 6.89,
-   "mc": 3.1,
+   "px": 6.91,
+   "mc": 3.2,
    "pe": null,
-   "chg": -0.57,
-   "d": "Dec 27, 2026"
+   "chg": 1.84,
+   "d": "Dec 28, 2026"
   },
   "APLD": {
-   "px": 11.76,
-   "mc": 3.6,
+   "px": 11.54,
+   "mc": 3.5,
    "pe": null,
-   "chg": 1.38,
-   "d": "Dec 27, 2026"
+   "chg": -1.16,
+   "d": "Dec 28, 2026"
   },
   "CORZ": {
-   "px": 11.51,
+   "px": 11.42,
    "mc": 3.7,
    "pe": null,
-   "chg": 0.96,
-   "d": "Dec 27, 2026"
+   "chg": -0.44,
+   "d": "Dec 28, 2026"
   },
   "LRCX": {
-   "px": 179.05,
-   "mc": 223.7,
-   "pe": 26.7,
-   "chg": -2.12,
-   "d": "Dec 27, 2026"
+   "px": 181.36,
+   "mc": 226.5,
+   "pe": 27.0,
+   "chg": 1.84,
+   "d": "Dec 28, 2026"
   },
   "AMAT": {
-   "px": 297.52,
-   "mc": 234.2,
-   "pe": 23.6,
-   "chg": -1.98,
-   "d": "Dec 27, 2026"
+   "px": 299.27,
+   "mc": 235.6,
+   "pe": 23.7,
+   "chg": 0.85,
+   "d": "Dec 28, 2026"
   },
   "KLAC": {
-   "px": 138.6,
-   "mc": 180.6,
-   "pe": 34.8,
-   "chg": -2.22,
-   "d": "Dec 27, 2026"
+   "px": 139.67,
+   "mc": 182.0,
+   "pe": 35.1,
+   "chg": 0.73,
+   "d": "Dec 28, 2026"
   },
   "CSCO": {
-   "px": 133.23,
-   "mc": 525.3,
-   "pe": 35.4,
-   "chg": 1.2,
-   "d": "Dec 27, 2026"
+   "px": 132.77,
+   "mc": 523.5,
+   "pe": 35.3,
+   "chg": -0.54,
+   "d": "Dec 28, 2026"
   },
   "HPE": {
-   "px": 50.92,
-   "mc": 66.9,
-   "pe": 16.6,
-   "chg": 1.49,
-   "d": "Dec 27, 2026"
+   "px": 50.3,
+   "mc": 66.1,
+   "pe": 16.4,
+   "chg": -1.2,
+   "d": "Dec 28, 2026"
   },
   "NTAP": {
-   "px": 206.18,
-   "mc": 40.3,
-   "pe": 26.3,
-   "chg": 1.65,
-   "d": "Dec 27, 2026"
+   "px": 203.85,
+   "mc": 39.8,
+   "pe": 26.0,
+   "chg": -1.3,
+   "d": "Dec 28, 2026"
   },
   "DDOG": {
-   "px": 196.83,
-   "mc": 71.1,
-   "pe": 273.4,
-   "chg": 0.94,
-   "d": "Dec 27, 2026"
+   "px": 194.23,
+   "mc": 70.1,
+   "pe": 269.8,
+   "chg": -1.41,
+   "d": "Dec 28, 2026"
   },
   "ANT": {
-   "px": 157.05,
-   "mc": 2099.2,
+   "px": 155.35,
+   "mc": 2076.5,
    "pe": null,
-   "chg": 1.64,
-   "d": "Dec 27, 2026"
+   "chg": -1.59,
+   "d": "Dec 28, 2026"
   },
   "SPCX": {
-   "px": 155.15,
-   "mc": 2107.1,
-   "pe": 674.6,
-   "chg": -0.19,
-   "d": "Dec 27, 2026"
+   "px": 153.53,
+   "mc": 2085.1,
+   "pe": 667.5,
+   "chg": -0.94,
+   "d": "Dec 28, 2026"
   },
   "SNDK": {
-   "px": 87.46,
-   "mc": 99.6,
-   "pe": 5.9,
-   "chg": 0.36,
-   "d": "Dec 27, 2026"
+   "px": 85.19,
+   "mc": 97.0,
+   "pe": 5.7,
+   "chg": -2.44,
+   "d": "Dec 28, 2026"
   },
   "NET": {
-   "px": 396.92,
-   "mc": 142.3,
+   "px": 392.38,
+   "mc": 140.6,
    "pe": null,
-   "chg": 0.61,
-   "d": "Dec 27, 2026"
+   "chg": -1.1,
+   "d": "Dec 28, 2026"
   },
   "APP": {
-   "px": 505.65,
-   "mc": 167.5,
-   "pe": 34.1,
-   "chg": 1.74,
-   "d": "Dec 27, 2026"
+   "px": 497.26,
+   "mc": 164.8,
+   "pe": 33.5,
+   "chg": -1.66,
+   "d": "Dec 28, 2026"
   },
   "MDB": {
-   "px": 282.11,
-   "mc": 22.7,
-   "pe": 189.3,
-   "chg": 0.04,
-   "d": "Dec 27, 2026"
+   "px": 278.12,
+   "mc": 22.4,
+   "pe": 186.7,
+   "chg": -1.29,
+   "d": "Dec 28, 2026"
   },
   "SNPS": {
-   "px": 425.73,
-   "mc": 81.0,
-   "pe": 103.6,
-   "chg": 0.28,
-   "d": "Dec 27, 2026"
+   "px": 422.0,
+   "mc": 80.3,
+   "pe": 102.7,
+   "chg": -0.59,
+   "d": "Dec 28, 2026"
   },
   "P": {
-   "px": 140.69,
-   "mc": 47.1,
-   "pe": 163.6,
-   "chg": 0.57,
-   "d": "Dec 27, 2026"
+   "px": 138.86,
+   "mc": 46.5,
+   "pe": 161.5,
+   "chg": -1.27,
+   "d": "Dec 28, 2026"
   },
   "LITE": {
-   "px": 632.33,
-   "mc": 57.3,
+   "px": 628.81,
+   "mc": 57.0,
    "pe": null,
-   "chg": -1.81,
-   "d": "Dec 27, 2026"
+   "chg": 0.05,
+   "d": "Dec 28, 2026"
   },
   "CBRS": {
-   "px": 131.31,
-   "mc": 31.9,
+   "px": 121.53,
+   "mc": 29.5,
    "pe": null,
-   "chg": -0.05,
-   "d": "Dec 27, 2026"
+   "chg": -6.01,
+   "d": "Dec 28, 2026"
   },
   "CDNS": {
-   "px": 279.62,
-   "mc": 76.7,
-   "pe": 55.6,
-   "chg": 0.34,
-   "d": "Dec 27, 2026"
+   "px": 277.81,
+   "mc": 76.2,
+   "pe": 55.2,
+   "chg": -0.5,
+   "d": "Dec 28, 2026"
   },
   "OKLO": {
-   "px": 20.72,
-   "mc": 4.0,
+   "px": 19.76,
+   "mc": 3.9,
    "pe": null,
-   "chg": 1.29,
-   "d": "Dec 27, 2026"
+   "chg": -4.45,
+   "d": "Dec 28, 2026"
   },
   "WDC": {
-   "px": 359.77,
-   "mc": 134.7,
-   "pe": 12.7,
-   "chg": -1.16,
-   "d": "Dec 27, 2026"
+   "px": 356.64,
+   "mc": 133.5,
+   "pe": 12.5,
+   "chg": -0.27,
+   "d": "Dec 28, 2026"
   },
   "STX": {
-   "px": 601.03,
-   "mc": 138.0,
+   "px": 600.54,
+   "mc": 137.9,
    "pe": 31.5,
-   "chg": -0.53,
-   "d": "Dec 27, 2026"
+   "chg": 0.26,
+   "d": "Dec 28, 2026"
   },
   "SMR": {
-   "px": 3.03,
+   "px": 2.89,
    "mc": 1.2,
    "pe": null,
-   "chg": 5.54,
-   "d": "Dec 27, 2026"
+   "chg": -3.66,
+   "d": "Dec 28, 2026"
   },
   "TLN": {
-   "px": 439.32,
+   "px": 439.97,
    "mc": 19.1,
    "pe": null,
-   "chg": 0.41,
-   "d": "Dec 27, 2026"
+   "chg": -0.64,
+   "d": "Dec 28, 2026"
   },
   "BE": {
-   "px": 212.42,
-   "mc": 62.8,
-   "pe": 131.1,
-   "chg": -1.88,
-   "d": "Dec 27, 2026"
+   "px": 208.28,
+   "mc": 61.6,
+   "pe": 128.6,
+   "chg": -1.75,
+   "d": "Dec 28, 2026"
   },
   "EQIX": {
-   "px": 1072.96,
-   "mc": 106.2,
-   "pe": 65.4,
-   "chg": 1.05,
-   "d": "Dec 27, 2026"
+   "px": 1075.44,
+   "mc": 106.5,
+   "pe": 65.5,
+   "chg": -0.07,
+   "d": "Dec 28, 2026"
   },
   "DLR": {
-   "px": 174.65,
+   "px": 174.81,
    "mc": 66.1,
-   "pe": 73.7,
-   "chg": 0.51,
-   "d": "Dec 27, 2026"
+   "pe": 73.8,
+   "chg": 0.18,
+   "d": "Dec 28, 2026"
   },
   "SKHY": {
-   "px": 124.43,
-   "mc": 877.4,
-   "pe": 6.9,
-   "chg": -2.28,
-   "d": "Dec 27, 2026"
+   "px": 120.42,
+   "mc": 849.1,
+   "pe": 6.7,
+   "chg": -3.24,
+   "d": "Dec 28, 2026"
   },
   "KXHCF": {
    "px": 54.97,
    "mc": 87.9,
    "pe": 11.6,
    "chg": -1.56,
-   "d": "Dec 27, 2026"
+   "d": "Dec 28, 2026"
   },
   "LIS": {
-   "px": 9.83,
-   "mc": 0.7,
+   "px": 10.29,
+   "mc": 0.8,
    "pe": null,
-   "chg": 25.2,
-   "d": "Dec 27, 2026"
+   "chg": 4.89,
+   "d": "Dec 28, 2026"
   },
   "NEE": {
-   "px": 83.95,
-   "mc": 176.1,
-   "pe": 15.1,
-   "chg": 0.42,
-   "d": "Dec 27, 2026"
+   "px": 84.16,
+   "mc": 176.5,
+   "pe": 15.2,
+   "chg": 0.19,
+   "d": "Dec 28, 2026"
   },
   "TXN": {
-   "px": 293.69,
-   "mc": 268.4,
-   "pe": 38.1,
-   "chg": -0.19,
-   "d": "Dec 27, 2026"
+   "px": 291.65,
+   "mc": 266.5,
+   "pe": 37.8,
+   "chg": -0.66,
+   "d": "Dec 28, 2026"
+  },
+  "ADI": {
+   "px": 357.43,
+   "mc": 172.5,
+   "pe": 35.0,
+   "chg": -0.03,
+   "d": "Dec 28, 2026"
+  },
+  "COHR": {
+   "px": 253.68,
+   "mc": 50.0,
+   "pe": 51.9,
+   "chg": -0.65,
+   "d": "Dec 28, 2026"
   }
  },
  "extra": {
@@ -5960,11 +5969,186 @@
     "src": "StockAnalysis forward P/E of 26.6 (Nov 15, 2026)",
     "why": "Analog chipmakers with their own factories, like Analog Devices and Microchip, have traded around 20-30x forward earnings; 25x sits just under TI's recent forward multiple because revenue guidance for Q4 is flat after a strong rebound."
    }
+  },
+  "ADI": {
+   "t": "ADI",
+   "name": "Analog Devices",
+   "sector": "Analog, power and data-converter chips (own and outsourced factories)",
+   "q": "Q4 FY2026 \u00b7 quarter to Oct 31, 2026",
+   "rev": 15.18,
+   "ebitda": 7.85,
+   "debt": 11.43,
+   "cash": 5.2,
+   "interest": 0.371,
+   "ocf": 6.19,
+   "capex": 0.73,
+   "offBS": 0,
+   "backlog": null,
+   "loop": 5,
+   "labRev": 0,
+   "vendorFin": 0,
+   "floatShare": 0,
+   "biz": 7,
+   "rating": "Agency ratings not checked",
+   "notch": null,
+   "cds": null,
+   "est": [
+    "ebitda",
+    "debt",
+    "offBS",
+    "loop",
+    "floatShare"
+   ],
+   "story": "Analog Devices makes analog, power and data-converter chips used in factories, cars, phones and, increasingly, AI data centers and chip-test equipment. Fiscal 2026 revenue rose 38% to $15.18B and Q4 revenue 42% to $4.37B, with Q4 operating cash flow of $2.34B. About $11.4B of debt is backed by $5.2B of cash and $6.19B a year of operating cash flow, though most free cash flow goes back to shareholders.",
+   "issues": [
+    [
+     "low",
+     "Debt well covered",
+     "About $11.4B of debt against $5.2B of cash and short-term investments and $6.19B of fiscal 2026 operating cash flow; fiscal 2026 interest cost was $371M.",
+     "Oct 2026"
+    ],
+    [
+     "med",
+     "Cash returns take nearly all free cash flow",
+     "ADI paid $2.09B of dividends and $3.32B of buybacks in fiscal 2026, $5.41B in total against free cash flow of $5.45B.",
+     "FY2026"
+    ],
+    [
+     "low",
+     "AI is a growth driver but not the core",
+     "The CEO says AI infrastructure spending is driving data-center and test-equipment growth, but no AI revenue figure is disclosed and more than two-thirds of fiscal 2026 growth came from non-AI markets.",
+     "Nov 2026"
+    ],
+    [
+     "med",
+     "Cyclical demand",
+     "Guidance for the quarter to Jan 30, 2027 is $4.4B of revenue (plus or minus $150M), roughly flat with Q4's $4.37B after a strong rebound year.",
+     "Nov 2026"
+    ]
+   ],
+   "deals": [],
+   "cm": [],
+   "mkt": {
+    "px": 357.43,
+    "mc": 172.5,
+    "pe": 35.0,
+    "chg": -0.03,
+    "d": "Dec 28, 2026"
+   },
+   "sources": [
+    [
+     "Analog Devices Q4 and fiscal 2026 results (SEC EDGAR exhibit 99.1, Nov 24, 2026)",
+     "https://www.sec.gov/Archives/edgar/data/0000006281/000000628126000087/adiq426exhibit991.htm"
+    ],
+    [
+     "Yahoo Finance quarterly statements (ADI) via yfinance",
+     "https://finance.yahoo.com/quote/ADI/financials/"
+    ]
+   ],
+   "val": {
+    "m": "pe",
+    "pe": 25,
+    "ev": 20,
+    "g": 20,
+    "src": "ADI guidance of $3.82 adjusted EPS for the quarter to Jan 30, 2027 (Nov 24, 2026 release)",
+    "why": "Next-quarter adjusted EPS guidance annualizes to about $15, so the stock trades near 23x that run rate; 25x sits in the 20-30x range analog peers like Texas Instruments have traded at, allowing for flat near-term revenue."
+   },
+   "updated": "Dec 28, 2026"
+  },
+  "COHR": {
+   "t": "COHR",
+   "name": "Coherent",
+   "sector": "Optical transceivers, lasers and materials",
+   "q": "Q1 FY27 \u00b7 quarter to Sep 30, 2026",
+   "rev": 7.91,
+   "ebitda": 1.81,
+   "debt": 4.0,
+   "cash": 1.75,
+   "interest": 0.178,
+   "ocf": -0.06,
+   "capex": 1.78,
+   "offBS": 0,
+   "backlog": null,
+   "loop": 15,
+   "labRev": 0,
+   "vendorFin": 0,
+   "floatShare": 0,
+   "biz": 8,
+   "rating": "Agency ratings not checked",
+   "notch": null,
+   "cds": null,
+   "est": [
+    "ebitda",
+    "interest",
+    "ocf",
+    "capex",
+    "offBS",
+    "loop",
+    "floatShare"
+   ],
+   "story": "Coherent makes optical transceivers and lasers that link AI chips inside data centers, plus industrial lasers and materials. Q1 FY27 revenue rose 50% to $2.37B, with its data center and communications segment up 79% to $1.95B, 82% of sales. It is spending heavily to add capacity: $776M of capital spending in the quarter pushed free cash flow to about minus $868M, funded partly by new financing, against $4.0B of debt and $1.75B of cash.",
+   "issues": [
+    [
+     "high",
+     "Spending outruns cash generation",
+     "Q1 FY27 operating cash flow was minus $93M while capital spending was $776M, up from $104M a year earlier; trailing-twelve-month operating cash flow is about minus $0.06B against $1.78B of capex.",
+     "Q1 FY27"
+    ],
+    [
+     "med",
+     "Moderate debt",
+     "Debt of about $4.0B against $1.75B of cash and short-term investments; trailing-twelve-month interest cost is about $178M and adjusted EBITDA about $1.8B.",
+     "Sep 2026"
+    ],
+    [
+     "med",
+     "Concentrated in AI data centers",
+     "Data center and communications revenue was $1.95B, 82% of the total, so results depend on hyperscaler optical spending.",
+     "Q1 FY27"
+    ],
+    [
+     "low",
+     "Strong growth guidance",
+     "Q2 FY27 revenue guidance is $2.55B to $2.75B, and management targets fiscal 2027 pro forma revenue growth above 60%.",
+     "Nov 2026"
+    ]
+   ],
+   "deals": [],
+   "cm": [],
+   "mkt": {
+    "px": 253.68,
+    "mc": 50.0,
+    "pe": 51.9,
+    "chg": -0.65,
+    "d": "Dec 28, 2026"
+   },
+   "sources": [
+    [
+     "Coherent Q1 FY2027 results (GlobeNewswire via Finviz, Nov 4, 2026)",
+     "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+    ],
+    [
+     "Coherent Q1 FY2027 8-K summary (Longbridge)",
+     "https://longbridge.com/news/304334026"
+    ],
+    [
+     "Yahoo Finance quarterly statements (COHR) via yfinance",
+     "https://finance.yahoo.com/quote/COHR/financials/"
+    ]
+   ],
+   "val": {
+    "m": "pe",
+    "pe": 30,
+    "ev": 22,
+    "g": 40,
+    "src": "Coherent Q2 FY27 guidance of $2.28-$2.48 non-GAAP EPS (Nov 4, 2026 release)",
+    "why": "Next-quarter non-GAAP EPS guidance annualizes to about $9.50, so the stock trades near 27x that run rate; 30x allows for revenue growth above 60% but discounts heavy capital spending and negative free cash flow."
+   },
+   "updated": "Dec 28, 2026"
   }
  },
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "queue": [
-  "ADI",
   "ON",
   "SOUN",
   "AI",
@@ -5978,571 +6162,579 @@
   "NEKS"
  ],
  "core": [
-  "NVDA",
   "MU",
+  "NVDA",
   "ANT",
-  "SPCX",
   "TSLA",
-  "AMD",
+  "SPCX",
   "SNDK",
+  "AMD",
   "AVGO",
-  "AMZN",
-  "GOOGL",
   "META",
-  "INTC",
-  "MSFT",
-  "PLTR",
   "TSM",
+  "INTC",
+  "GOOGL",
+  "AMZN",
+  "ASML",
+  "MSFT",
+  "SKHY",
   "AAPL",
   "CRWV",
-  "MRVL",
-  "CSCO",
-  "ORCL"
+  "PLTR",
+  "MRVL"
  ],
  "coreRank": [
   {
-   "t": "NVDA",
-   "dv": 16.569,
-   "corr": 0.771,
+   "t": "MU",
+   "dv": 4.661,
+   "corr": 0.803,
    "days": 90,
-   "score": 12.769,
-   "d": "Dec 24, 2026"
+   "score": 3.7427,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "MU",
-   "dv": 11.86,
-   "corr": 0.802,
+   "t": "NVDA",
+   "dv": 4.235,
+   "corr": 0.772,
    "days": 90,
-   "score": 9.506,
-   "d": "Dec 24, 2026"
+   "score": 3.2685,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "ANT",
-   "dv": 16.337,
-   "corr": 0.484,
-   "days": 24,
-   "score": 7.9148,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SPCX",
-   "dv": 6.881,
-   "corr": 0.619,
-   "days": 90,
-   "score": 4.2557,
-   "d": "Dec 24, 2026"
+   "dv": 3.794,
+   "corr": 0.488,
+   "days": 25,
+   "score": 1.853,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "TSLA",
-   "dv": 5.416,
-   "corr": 0.72,
+   "dv": 2.174,
+   "corr": 0.724,
    "days": 90,
-   "score": 3.9022,
-   "d": "Dec 24, 2026"
+   "score": 1.5729,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "AMD",
-   "dv": 4.403,
-   "corr": 0.814,
+   "t": "SPCX",
+   "dv": 2.441,
+   "corr": 0.625,
    "days": 90,
-   "score": 3.5819,
-   "d": "Dec 24, 2026"
+   "score": 1.5255,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "SNDK",
-   "dv": 4.505,
-   "corr": 0.735,
+   "dv": 1.814,
+   "corr": 0.738,
    "days": 90,
-   "score": 3.3114,
-   "d": "Dec 24, 2026"
+   "score": 1.3396,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "AMD",
+   "dv": 1.245,
+   "corr": 0.82,
+   "days": 90,
+   "score": 1.0206,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "AVGO",
-   "dv": 3.886,
-   "corr": 0.721,
+   "dv": 0.976,
+   "corr": 0.734,
    "days": 90,
-   "score": 2.8033,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "AMZN",
-   "dv": 3.825,
-   "corr": 0.603,
-   "days": 90,
-   "score": 2.3079,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "GOOGL",
-   "dv": 3.88,
-   "corr": 0.581,
-   "days": 90,
-   "score": 2.2548,
-   "d": "Dec 24, 2026"
+   "score": 0.7169,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "META",
-   "dv": 3.968,
-   "corr": 0.542,
+   "dv": 1.293,
+   "corr": 0.544,
    "days": 90,
-   "score": 2.1527,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "INTC",
-   "dv": 2.259,
-   "corr": 0.793,
-   "days": 90,
-   "score": 1.7914,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "MSFT",
-   "dv": 3.39,
-   "corr": 0.509,
-   "days": 90,
-   "score": 1.7267,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "PLTR",
-   "dv": 1.59,
-   "corr": 0.783,
-   "days": 90,
-   "score": 1.245,
-   "d": "Dec 24, 2026"
+   "score": 0.7038,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "TSM",
-   "dv": 1.396,
-   "corr": 0.89,
+   "dv": 0.726,
+   "corr": 0.891,
    "days": 90,
-   "score": 1.242,
-   "d": "Dec 24, 2026"
+   "score": 0.6466,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "AAPL",
-   "dv": 4.469,
-   "corr": 0.263,
+   "t": "INTC",
+   "dv": 0.681,
+   "corr": 0.797,
    "days": 90,
-   "score": 1.1765,
-   "d": "Dec 24, 2026"
+   "score": 0.5432,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "CRWV",
-   "dv": 1.544,
-   "corr": 0.744,
+   "t": "GOOGL",
+   "dv": 0.883,
+   "corr": 0.583,
    "days": 90,
-   "score": 1.1494,
-   "d": "Dec 24, 2026"
+   "score": 0.5149,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "MRVL",
-   "dv": 1.202,
-   "corr": 0.82,
+   "t": "AMZN",
+   "dv": 0.724,
+   "corr": 0.604,
    "days": 90,
-   "score": 0.9863,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CSCO",
-   "dv": 1.234,
-   "corr": 0.708,
-   "days": 90,
-   "score": 0.8742,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "ORCL",
-   "dv": 1.107,
-   "corr": 0.761,
-   "days": 90,
-   "score": 0.8428,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "DELL",
-   "dv": 1.075,
-   "corr": 0.76,
-   "days": 90,
-   "score": 0.8173,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "LITE",
-   "dv": 1.062,
-   "corr": 0.762,
-   "days": 90,
-   "score": 0.8096,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "WDC",
-   "dv": 1.001,
-   "corr": 0.714,
-   "days": 90,
-   "score": 0.7147,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "BE",
-   "dv": 0.936,
-   "corr": 0.755,
-   "days": 90,
-   "score": 0.707,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SKHY",
-   "dv": 0.862,
-   "corr": 0.807,
-   "days": 90,
-   "score": 0.6957,
-   "d": "Dec 24, 2026"
+   "score": 0.437,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "ASML",
-   "dv": 0.909,
-   "corr": 0.752,
+   "dv": 0.536,
+   "corr": 0.75,
    "days": 90,
-   "score": 0.6841,
-   "d": "Dec 24, 2026"
+   "score": 0.4022,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "ANET",
-   "dv": 0.819,
-   "corr": 0.803,
+   "t": "MSFT",
+   "dv": 0.711,
+   "corr": 0.51,
    "days": 90,
-   "score": 0.6581,
-   "d": "Dec 24, 2026"
+   "score": 0.3627,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "STX",
-   "dv": 0.9,
-   "corr": 0.727,
+   "t": "SKHY",
+   "dv": 0.422,
+   "corr": 0.808,
    "days": 90,
-   "score": 0.654,
-   "d": "Dec 24, 2026"
+   "score": 0.3407,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "IREN",
-   "dv": 0.844,
-   "corr": 0.745,
+   "t": "AAPL",
+   "dv": 1.285,
+   "corr": 0.263,
    "days": 90,
-   "score": 0.6281,
-   "d": "Dec 24, 2026"
+   "score": 0.3382,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "AMAT",
-   "dv": 0.737,
-   "corr": 0.812,
+   "t": "CRWV",
+   "dv": 0.436,
+   "corr": 0.747,
    "days": 90,
-   "score": 0.5987,
-   "d": "Dec 24, 2026"
+   "score": 0.3258,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "LRCX",
-   "dv": 0.674,
-   "corr": 0.801,
+   "t": "PLTR",
+   "dv": 0.415,
+   "corr": 0.783,
    "days": 90,
-   "score": 0.5393,
-   "d": "Dec 24, 2026"
+   "score": 0.3251,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "MRVL",
+   "dv": 0.372,
+   "corr": 0.827,
+   "days": 90,
+   "score": 0.3077,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "ORCL",
+   "dv": 0.363,
+   "corr": 0.762,
+   "days": 90,
+   "score": 0.2766,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "DELL",
+   "dv": 0.344,
+   "corr": 0.772,
+   "days": 90,
+   "score": 0.2652,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "NBIS",
-   "dv": 0.68,
-   "corr": 0.783,
+   "dv": 0.307,
+   "corr": 0.797,
    "days": 90,
-   "score": 0.5323,
-   "d": "Dec 24, 2026"
+   "score": 0.2451,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "TXN",
-   "dv": 0.607,
-   "corr": 0.763,
+   "t": "BE",
+   "dv": 0.284,
+   "corr": 0.757,
    "days": 90,
-   "score": 0.4633,
-   "d": "Dec 24, 2026"
+   "score": 0.2153,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "GEV",
-   "dv": 0.667,
-   "corr": 0.653,
+   "t": "AMAT",
+   "dv": 0.262,
+   "corr": 0.814,
    "days": 90,
-   "score": 0.4353,
-   "d": "Dec 24, 2026"
+   "score": 0.2134,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "QCOM",
-   "dv": 0.565,
-   "corr": 0.738,
+   "t": "LITE",
+   "dv": 0.258,
+   "corr": 0.768,
    "days": 90,
-   "score": 0.4166,
-   "d": "Dec 24, 2026"
+   "score": 0.1979,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "KLAC",
-   "dv": 0.476,
-   "corr": 0.78,
+   "t": "LRCX",
+   "dv": 0.212,
+   "corr": 0.808,
    "days": 90,
-   "score": 0.3717,
-   "d": "Dec 24, 2026"
+   "score": 0.171,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "HPE",
-   "dv": 0.461,
-   "corr": 0.739,
+   "t": "IREN",
+   "dv": 0.229,
+   "corr": 0.742,
    "days": 90,
-   "score": 0.3408,
-   "d": "Dec 24, 2026"
+   "score": 0.1699,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "ARM",
-   "dv": 0.373,
-   "corr": 0.83,
+   "t": "COHR",
+   "dv": 0.217,
+   "corr": 0.752,
    "days": 90,
-   "score": 0.3094,
-   "d": "Dec 24, 2026"
+   "score": 0.1631,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "STX",
+   "dv": 0.219,
+   "corr": 0.74,
+   "days": 90,
+   "score": 0.1624,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "CSCO",
+   "dv": 0.17,
+   "corr": 0.711,
+   "days": 90,
+   "score": 0.1212,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "WDC",
+   "dv": 0.15,
+   "corr": 0.726,
+   "days": 90,
+   "score": 0.1088,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "SMCI",
-   "dv": 0.406,
-   "corr": 0.751,
+   "dv": 0.143,
+   "corr": 0.755,
    "days": 90,
-   "score": 0.3053,
-   "d": "Dec 24, 2026"
+   "score": 0.1081,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "NFLX",
-   "dv": 1.217,
-   "corr": 0.248,
+   "t": "GEV",
+   "dv": 0.147,
+   "corr": 0.655,
    "days": 90,
-   "score": 0.3013,
-   "d": "Dec 24, 2026"
+   "score": 0.0964,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "NET",
-   "dv": 0.465,
-   "corr": 0.587,
+   "t": "KLAC",
+   "dv": 0.116,
+   "corr": 0.784,
    "days": 90,
-   "score": 0.273,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SNOW",
-   "dv": 0.404,
-   "corr": 0.628,
-   "days": 90,
-   "score": 0.2537,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "SNPS",
-   "dv": 0.387,
-   "corr": 0.638,
-   "days": 90,
-   "score": 0.2467,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "CDNS",
-   "dv": 0.306,
-   "corr": 0.689,
-   "days": 90,
-   "score": 0.2104,
-   "d": "Dec 24, 2026"
+   "score": 0.0908,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "CBRS",
-   "dv": 0.327,
-   "corr": 0.64,
+   "dv": 0.137,
+   "corr": 0.644,
    "days": 90,
-   "score": 0.2093,
-   "d": "Dec 24, 2026"
+   "score": 0.0881,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "NOW",
-   "dv": 0.552,
-   "corr": 0.373,
+   "t": "ANET",
+   "dv": 0.105,
+   "corr": 0.811,
    "days": 90,
-   "score": 0.2061,
-   "d": "Dec 24, 2026"
+   "score": 0.085,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "IBM",
-   "dv": 0.49,
-   "corr": 0.413,
+   "t": "ARM",
+   "dv": 0.092,
+   "corr": 0.83,
    "days": 90,
-   "score": 0.2024,
-   "d": "Dec 24, 2026"
+   "score": 0.0765,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "APP",
-   "dv": 1.096,
-   "corr": 0.183,
+   "t": "NET",
+   "dv": 0.128,
+   "corr": 0.592,
    "days": 90,
-   "score": 0.201,
-   "d": "Dec 24, 2026"
+   "score": 0.0756,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "NFLX",
+   "dv": 0.287,
+   "corr": 0.249,
+   "days": 90,
+   "score": 0.0714,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "TXN",
+   "dv": 0.086,
+   "corr": 0.768,
+   "days": 90,
+   "score": 0.0661,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "VRT",
-   "dv": 0.255,
-   "corr": 0.735,
+   "dv": 0.077,
+   "corr": 0.738,
    "days": 90,
-   "score": 0.1873,
-   "d": "Dec 24, 2026"
+   "score": 0.0571,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "WULF",
-   "dv": 0.236,
-   "corr": 0.734,
+   "t": "QCOM",
+   "dv": 0.066,
+   "corr": 0.737,
    "days": 90,
-   "score": 0.173,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "EQIX",
-   "dv": 0.242,
-   "corr": 0.682,
-   "days": 90,
-   "score": 0.165,
-   "d": "Dec 24, 2026"
+   "score": 0.0489,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "ETN",
-   "dv": 0.2,
-   "corr": 0.742,
+   "dv": 0.065,
+   "corr": 0.744,
    "days": 90,
-   "score": 0.1484,
-   "d": "Dec 24, 2026"
+   "score": 0.0483,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "CEG",
-   "dv": 0.268,
-   "corr": 0.547,
+   "t": "SNPS",
+   "dv": 0.074,
+   "corr": 0.64,
    "days": 90,
-   "score": 0.1466,
-   "d": "Dec 24, 2026"
+   "score": 0.0474,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "CRM",
-   "dv": 0.626,
-   "corr": 0.219,
+   "t": "NOW",
+   "dv": 0.121,
+   "corr": 0.371,
    "days": 90,
-   "score": 0.1372,
-   "d": "Dec 24, 2026"
+   "score": 0.0448,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "ADI",
+   "dv": 0.051,
+   "corr": 0.737,
+   "days": 90,
+   "score": 0.0379,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "SNOW",
+   "dv": 0.058,
+   "corr": 0.626,
+   "days": 90,
+   "score": 0.0366,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "HPE",
+   "dv": 0.043,
+   "corr": 0.747,
+   "days": 90,
+   "score": 0.0318,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "APLD",
-   "dv": 0.161,
+   "dv": 0.038,
    "corr": 0.794,
    "days": 90,
-   "score": 0.1278,
-   "d": "Dec 24, 2026"
+   "score": 0.0305,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "DDOG",
-   "dv": 0.19,
-   "corr": 0.636,
+   "t": "CEG",
+   "dv": 0.045,
+   "corr": 0.548,
    "days": 90,
-   "score": 0.1207,
-   "d": "Dec 24, 2026"
+   "score": 0.0244,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "P",
-   "dv": 0.166,
-   "corr": 0.708,
+   "t": "EQIX",
+   "dv": 0.032,
+   "corr": 0.682,
    "days": 90,
-   "score": 0.1178,
-   "d": "Dec 24, 2026"
+   "score": 0.0218,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "VST",
-   "dv": 0.182,
-   "corr": 0.556,
+   "t": "CRM",
+   "dv": 0.1,
+   "corr": 0.217,
    "days": 90,
-   "score": 0.1011,
-   "d": "Dec 24, 2026"
+   "score": 0.0217,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "NTAP",
-   "dv": 0.142,
-   "corr": 0.712,
+   "t": "IBM",
+   "dv": 0.052,
+   "corr": 0.412,
    "days": 90,
-   "score": 0.1009,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "TLN",
-   "dv": 0.154,
-   "corr": 0.633,
-   "days": 90,
-   "score": 0.0974,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "DLR",
-   "dv": 0.118,
-   "corr": 0.675,
-   "days": 90,
-   "score": 0.0796,
-   "d": "Dec 24, 2026"
+   "score": 0.0212,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "CIFR",
-   "dv": 0.121,
-   "corr": 0.646,
+   "dv": 0.033,
+   "corr": 0.644,
    "days": 90,
-   "score": 0.0779,
-   "d": "Dec 24, 2026"
-  },
-  {
-   "t": "MDB",
-   "dv": 0.131,
-   "corr": 0.56,
-   "days": 90,
-   "score": 0.0732,
-   "d": "Dec 24, 2026"
+   "score": 0.0212,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "OKLO",
-   "dv": 0.09,
-   "corr": 0.663,
+   "dv": 0.03,
+   "corr": 0.664,
    "days": 90,
-   "score": 0.0594,
-   "d": "Dec 24, 2026"
+   "score": 0.0201,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "ADBE",
-   "dv": 0.459,
-   "corr": 0.107,
+   "t": "APP",
+   "dv": 0.105,
+   "corr": 0.185,
    "days": 90,
-   "score": 0.0493,
-   "d": "Dec 24, 2026"
+   "score": 0.0194,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "WULF",
+   "dv": 0.026,
+   "corr": 0.735,
+   "days": 90,
+   "score": 0.0188,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "VST",
+   "dv": 0.032,
+   "corr": 0.556,
+   "days": 90,
+   "score": 0.0177,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "DDOG",
+   "dv": 0.026,
+   "corr": 0.645,
+   "days": 90,
+   "score": 0.0165,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "TLN",
+   "dv": 0.022,
+   "corr": 0.632,
+   "days": 90,
+   "score": 0.0142,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "CDNS",
+   "dv": 0.019,
+   "corr": 0.69,
+   "days": 90,
+   "score": 0.0132,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "MDB",
+   "dv": 0.022,
+   "corr": 0.559,
+   "days": 90,
+   "score": 0.0125,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "P",
+   "dv": 0.015,
+   "corr": 0.715,
+   "days": 90,
+   "score": 0.011,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "NTAP",
+   "dv": 0.013,
+   "corr": 0.727,
+   "days": 90,
+   "score": 0.0096,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "SMR",
-   "dv": 0.067,
-   "corr": 0.598,
+   "dv": 0.011,
+   "corr": 0.601,
    "days": 90,
-   "score": 0.04,
-   "d": "Dec 24, 2026"
+   "score": 0.0067,
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "ADBE",
+   "dv": 0.058,
+   "corr": 0.105,
+   "days": 90,
+   "score": 0.0061,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "CORZ",
-   "dv": 0.054,
+   "dv": 0.007,
    "corr": 0.735,
    "days": 90,
-   "score": 0.0396,
-   "d": "Dec 24, 2026"
+   "score": 0.0049,
+   "d": "Dec 28, 2026"
   },
   {
-   "t": "LLY",
-   "dv": 1.223,
-   "corr": 0.006,
+   "t": "DLR",
+   "dv": 0.005,
+   "corr": 0.678,
    "days": 90,
-   "score": 0.0074,
-   "d": "Dec 24, 2026"
+   "score": 0.0033,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "KXHCF",
@@ -6553,45 +6745,53 @@
    "d": "Dec 24, 2026"
   },
   {
-   "t": "WMT",
-   "dv": 1.816,
-   "corr": -0.144,
+   "t": "LLY",
+   "dv": 0.223,
+   "corr": -0.002,
    "days": 90,
    "score": 0.0,
-   "d": "Dec 24, 2026"
+   "d": "Dec 28, 2026"
+  },
+  {
+   "t": "WMT",
+   "dv": 0.167,
+   "corr": -0.142,
+   "days": 90,
+   "score": 0.0,
+   "d": "Dec 28, 2026"
   },
   {
    "t": "XOM",
-   "dv": 0.791,
-   "corr": -0.111,
+   "dv": 0.117,
+   "corr": -0.112,
    "days": 90,
    "score": 0.0,
-   "d": "Dec 24, 2026"
+   "d": "Dec 28, 2026"
   },
   {
    "t": "COST",
-   "dv": 0.797,
-   "corr": -0.228,
+   "dv": 0.112,
+   "corr": -0.227,
    "days": 90,
    "score": 0.0,
-   "d": "Dec 24, 2026"
+   "d": "Dec 28, 2026"
   },
   {
    "t": "LIS",
-   "dv": 0.004,
+   "dv": 0.001,
    "corr": null,
-   "days": 6,
+   "days": 7,
    "score": 0.0,
-   "d": "Dec 24, 2026"
+   "d": "Dec 28, 2026"
   },
   {
    "t": "NEE",
-   "dv": 0.249,
+   "dv": 0.026,
    "corr": -0.045,
    "days": 90,
    "score": 0.0,
-   "d": "Dec 24, 2026"
+   "d": "Dec 28, 2026"
   }
  ],
- "coreAsof": "Dec 24, 2026"
+ "coreAsof": "Dec 28, 2026"
 }
