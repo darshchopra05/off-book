@@ -1,52 +1,62 @@
 {
- "updated": "Dec 28, 2026, 8:55 AM CT",
+ "updated": "Dec 28, 2026, 7:05 PM CT",
  "news": [
   {
-   "title": "Private-credit funds now mark Applied Digital's $1.59 billion June AI-campus bonds at 93.80 cents on the dollar, while its December notes priced at 95.6 cents for about a 9.6% yield",
+   "title": "OpenAI reportedly missed its internal fourth-quarter targets and burned $13.5 billion in cash last quarter; CoreWeave and Nebius fell about 4% and Oracle about 3%",
    "date": "Dec 28, 2026",
-   "src": "The Inference",
-   "url": "https://theinference.org/article/private-credit-funds-mark-applied-digital-s-june-ai-bonds-at-93-8-cents-on-the-dollar",
-   "why": "Bonds for AI data centers losing value within months shows lenders now want higher returns to fund leased AI campuses, raising borrowing costs for the builders.",
+   "src": "24/7 Wall St. (citing Financial Times)",
+   "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/",
+   "why": "OpenAI is the main customer behind hundreds of billions in cloud and data-center contracts, so slower growth raises doubts about who pays those bills.",
    "tk": [
-    "APLD",
-    "CRWV"
-   ]
-  },
-  {
-   "title": "Nscale still needs more than $30 billion, including up to $22 billion for Nvidia GPUs and servers, to restart its paused $45 billion Monarch campus tied to Anthropic, now aiming for Q1 2027",
-   "date": "Dec 28, 2026",
-   "src": "IBTimes Singapore",
-   "url": "https://www.ibtimes.sg/elon-musk-says-ais-debt-crisis-already-here-45-billion-data-center-hits-funding-wall-98175",
-   "why": "A huge funding gap at one builder puts both an Anthropic compute deal and a large Nvidia order at risk, a weak link in the AI money circle.",
-   "tk": [
-    "ANT",
+    "ORCL",
+    "CRWV",
+    "NBIS",
+    "MSFT",
     "NVDA"
    ]
   },
   {
-   "title": "Databricks raised $4 billion at a $236 billion valuation, led by TPG, the largest AI funding round of the holiday week",
+   "title": "Cost to insure Big Tech debt hit records: Oracle five-year CDS topped 420 bps, SoftBank near 600 bps, and Alphabet, Amazon, Meta, Broadcom and Nvidia set new highs",
    "date": "Dec 28, 2026",
-   "src": "The AI Insider",
-   "url": "https://theaiinsider.tech/2026/12/28/the-ai-insider-funding-pulse-8",
-   "why": "Private investors are still writing very large equity checks to AI software firms even as AI debt gets harder to sell, which eases some funding pressure.",
+   "src": "SBS News (citing Financial Times)",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913818",
+   "why": "Rising default-insurance prices show bond investors growing nervous that AI borrowing could lead to losses, which pushes up borrowing costs.",
    "tk": [
-    "SNOW",
-    "MDB"
+    "ORCL",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "AVGO",
+    "NVDA"
    ]
   },
   {
-   "title": "Trump won't sign the China chip export bill but will let it become law on Jan 1; it limits AI chip and chipmaking-tool sales to China and gives Commerce 60 days to write rules on Chinese remote cloud access",
-   "date": "Dec 27, 2026",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
-   "why": "Locked-in limits on China sales cut a revenue source for chipmakers and toolmakers and invite Chinese retaliation.",
+   "title": "Morgan Stanley expects AI-related debt issuance to peak at $940 billion in 2027 as AI capex tops $1.6 trillion, after roughly $670 billion in 2026",
+   "date": "Dec 28, 2026",
+   "src": "Dataconomy",
+   "url": "https://dataconomy.com/2026/12/28/morgan-stanley-sees-ai-debt-issuance-hitting-940-billion",
+   "why": "An even bigger wave of AI bonds next year means more supply for lenders to absorb, likely at higher interest rates for weaker borrowers.",
    "tk": [
-    "NVDA",
-    "AMD",
-    "ASML",
-    "LRCX",
-    "AMAT",
-    "KLAC"
+    "ORCL",
+    "META",
+    "MSFT",
+    "GOOGL",
+    "AMZN"
+   ]
+  },
+  {
+   "title": "Needham says five data-center operators need about $23 billion of debt in the first half of 2027 for 3.3 GW of projects, with Anthropic the end user for 46% of leased capacity they cover",
+   "date": "Dec 28, 2026",
+   "src": "Blockspace Media",
+   "url": "https://blockspace.media/insight/data-center-debt-financing-outlook",
+   "why": "Smaller builders depend on high-yield debt and one big AI tenant, so a funding pinch or tenant pullback would hit them first.",
+   "tk": [
+    "APLD",
+    "CORZ",
+    "RIOT",
+    "HUT",
+    "BTDR",
+    "ANT"
    ]
   }
  ],
@@ -103,6 +113,11 @@
   "NBIS": {
    "news": [
     {
+     "t": "Shares fell about 4% to $91.58 on Dec 28 on the OpenAI target-miss report, still up about 9% for the year.",
+     "d": "Dec 28, 2026",
+     "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+    },
+    {
      "t": "Shares fell about 9%, among the worst hit in the chip-sector drop that followed the export-control bill's passage.",
      "d": "Dec 22, 2026",
      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html"
@@ -111,6 +126,16 @@
   },
   "ORCL": {
    "news": [
+    {
+     "t": "Five-year CDS topped 420 bps for the first time in December (about $420,000 a year to insure $10M of debt), a record per the FT.",
+     "d": "Dec 28, 2026",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913818"
+    },
+    {
+     "t": "Shares fell about 3% to $116.79 on Dec 28 on the OpenAI Q4 target-miss report, down about 39% for the year.",
+     "d": "Dec 28, 2026",
+     "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+    },
     {
      "t": "Of the $130.1B Oracle owed on May 31, 2026, about $89.0B (68%) falls due after year six, longer than the six-year life it uses to write off its chips; it has sold another $10B of debt since.",
      "d": "Dec 24, 2026",
@@ -158,6 +183,11 @@
   },
   "CRWV": {
    "news": [
+    {
+     "t": "Shares fell about 4% to $54.69 on Dec 28 after the FT reported OpenAI missed internal Q4 targets and burned $13.5B in a quarter; the stock is down about 24% for the year.",
+     "d": "Dec 28, 2026",
+     "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+    },
     {
      "t": "Shares rose 6.64% to $55.74 on Dec 23 and 2.39% to $57.07 early on Dec 24, still about 22% down for the year and 59% below the $138.25 52-week high; Q3 net interest expense was $846M against $207M of operating income.",
      "d": "Dec 24, 2026",
@@ -238,535 +268,535 @@
  },
  "px": {
   "AAPL": {
-   "px": 343.78,
-   "mc": 4995.9,
+   "px": 343.76,
+   "mc": 4995.6,
    "pe": 38.3,
    "chg": -0.51,
    "d": "Dec 28, 2026"
   },
   "NVDA": {
-   "px": 139.27,
-   "mc": 3342.5,
-   "pe": 15.0,
-   "chg": -1.13,
+   "px": 141.85,
+   "mc": 3404.4,
+   "pe": 15.2,
+   "chg": 0.7,
    "d": "Dec 28, 2026"
   },
   "MSFT": {
-   "px": 462.83,
-   "mc": 3437.1,
+   "px": 463.73,
+   "mc": 3443.7,
    "pe": 24.2,
-   "chg": -0.52,
+   "chg": -0.32,
    "d": "Dec 28, 2026"
   },
   "GOOGL": {
-   "px": 288.7,
-   "mc": 3549.3,
-   "pe": 15.1,
-   "chg": -1.04,
-   "d": "Dec 28, 2026"
-  },
-  "AMZN": {
-   "px": 273.02,
-   "mc": 2952.3,
-   "pe": 22.1,
-   "chg": -0.29,
-   "d": "Dec 28, 2026"
-  },
-  "META": {
-   "px": 727.68,
-   "mc": 1860.1,
-   "pe": 24.8,
-   "chg": -1.16,
-   "d": "Dec 28, 2026"
-  },
-  "AVGO": {
-   "px": 396.95,
-   "mc": 1899.0,
-   "pe": 42.6,
-   "chg": 0.04,
-   "d": "Dec 28, 2026"
-  },
-  "TSLA": {
-   "px": 381.57,
-   "mc": 1508.3,
-   "pe": 419.3,
-   "chg": -2.7,
-   "d": "Dec 28, 2026"
-  },
-  "ORCL": {
-   "px": 116.57,
-   "mc": 366.0,
-   "pe": 19.9,
-   "chg": -2.14,
-   "d": "Dec 28, 2026"
-  },
-  "LLY": {
-   "px": 1341.75,
-   "mc": 1195.2,
-   "pe": 43.5,
-   "chg": -0.55,
-   "d": "Dec 28, 2026"
-  },
-  "WMT": {
-   "px": 125.05,
-   "mc": 990.2,
-   "pe": 45.3,
-   "chg": 0.47,
-   "d": "Dec 28, 2026"
-  },
-  "NFLX": {
-   "px": 64.32,
-   "mc": 264.1,
-   "pe": 18.6,
-   "chg": -1.8,
-   "d": "Dec 28, 2026"
-  },
-  "XOM": {
-   "px": 160.9,
-   "mc": 656.3,
-   "pe": 16.6,
-   "chg": 0.54,
-   "d": "Dec 28, 2026"
-  },
-  "COST": {
-   "px": 1056.17,
-   "mc": 468.7,
-   "pe": 48.2,
-   "chg": 0.49,
-   "d": "Dec 28, 2026"
-  },
-  "AMD": {
-   "px": 473.67,
-   "mc": 783.9,
-   "pe": 101.2,
-   "chg": -1.26,
-   "d": "Dec 28, 2026"
-  },
-  "INTC": {
-   "px": 56.46,
-   "mc": 300.1,
-   "pe": null,
-   "chg": -0.49,
-   "d": "Dec 28, 2026"
-  },
-  "CRWV": {
-   "px": 56.18,
-   "mc": 31.6,
-   "pe": null,
-   "chg": -0.87,
-   "d": "Dec 28, 2026"
-  },
-  "NBIS": {
-   "px": 92.06,
-   "mc": 27.0,
-   "pe": null,
-   "chg": -2.96,
-   "d": "Dec 28, 2026"
-  },
-  "DELL": {
-   "px": 358.73,
-   "mc": 223.7,
-   "pe": 14.9,
-   "chg": -2.52,
-   "d": "Dec 28, 2026"
-  },
-  "IBM": {
-   "px": 283.46,
-   "mc": 267.9,
-   "pe": 24.2,
-   "chg": -0.27,
-   "d": "Dec 28, 2026"
-  },
-  "SMCI": {
-   "px": 26.72,
-   "mc": 17.6,
-   "pe": 5.6,
-   "chg": -2.57,
-   "d": "Dec 28, 2026"
-  },
-  "PLTR": {
-   "px": 205.58,
-   "mc": 495.3,
-   "pe": 138.0,
-   "chg": -0.88,
-   "d": "Dec 28, 2026"
-  },
-  "MU": {
-   "px": 739.97,
-   "mc": 836.7,
-   "pe": 6.7,
-   "chg": -2.29,
-   "d": "Dec 28, 2026"
-  },
-  "TSM": {
-   "px": 343.74,
-   "mc": 1782.8,
-   "pe": 22.3,
-   "chg": -0.97,
-   "d": "Dec 28, 2026"
-  },
-  "ARM": {
-   "px": 184.32,
-   "mc": 197.2,
-   "pe": 211.9,
-   "chg": 0.04,
-   "d": "Dec 28, 2026"
-  },
-  "ANET": {
-   "px": 234.4,
-   "mc": 296.1,
-   "pe": 62.8,
-   "chg": -0.33,
-   "d": "Dec 28, 2026"
-  },
-  "VRT": {
-   "px": 186.57,
-   "mc": 71.8,
-   "pe": 34.9,
-   "chg": 1.23,
-   "d": "Dec 28, 2026"
-  },
-  "CEG": {
-   "px": 276.42,
-   "mc": 97.2,
-   "pe": 22.2,
-   "chg": -1.08,
-   "d": "Dec 28, 2026"
-  },
-  "VST": {
-   "px": 147.15,
-   "mc": 49.9,
-   "pe": 19.9,
-   "chg": -1.14,
-   "d": "Dec 28, 2026"
-  },
-  "MRVL": {
-   "px": 159.6,
-   "mc": 143.5,
-   "pe": 99.8,
-   "chg": -0.18,
-   "d": "Dec 28, 2026"
-  },
-  "QCOM": {
-   "px": 163.7,
-   "mc": 175.2,
-   "pe": 12.9,
-   "chg": -0.7,
-   "d": "Dec 28, 2026"
-  },
-  "ASML": {
-   "px": 1376.16,
-   "mc": 530.4,
-   "pe": 33.9,
-   "chg": 2.35,
-   "d": "Dec 28, 2026"
-  },
-  "CRM": {
-   "px": 154.25,
-   "mc": 122.8,
-   "pe": 13.7,
-   "chg": -1.31,
-   "d": "Dec 28, 2026"
-  },
-  "IREN": {
-   "px": 13.56,
-   "mc": 5.8,
-   "pe": null,
-   "chg": -0.7,
-   "d": "Dec 28, 2026"
-  },
-  "WULF": {
-   "px": 10.53,
-   "mc": 5.3,
-   "pe": null,
-   "chg": -1.27,
-   "d": "Dec 28, 2026"
-  },
-  "NOW": {
-   "px": 79.42,
-   "mc": 82.4,
-   "pe": 57.1,
-   "chg": -0.61,
-   "d": "Dec 28, 2026"
-  },
-  "ADBE": {
-   "px": 206.58,
-   "mc": 80.4,
-   "pe": 11.3,
-   "chg": -1.05,
-   "d": "Dec 28, 2026"
-  },
-  "SNOW": {
-   "px": 298.17,
-   "mc": 106.2,
-   "pe": null,
-   "chg": 0.39,
-   "d": "Dec 28, 2026"
-  },
-  "GEV": {
-   "px": 811.26,
-   "mc": 214.7,
-   "pe": 21.3,
-   "chg": -0.29,
-   "d": "Dec 28, 2026"
-  },
-  "ETN": {
-   "px": 334.36,
-   "mc": 129.9,
-   "pe": 33.4,
-   "chg": -0.24,
-   "d": "Dec 28, 2026"
-  },
-  "CIFR": {
-   "px": 6.91,
-   "mc": 3.2,
-   "pe": null,
-   "chg": 1.84,
-   "d": "Dec 28, 2026"
-  },
-  "APLD": {
-   "px": 11.54,
-   "mc": 3.5,
-   "pe": null,
-   "chg": -1.16,
-   "d": "Dec 28, 2026"
-  },
-  "CORZ": {
-   "px": 11.42,
-   "mc": 3.7,
-   "pe": null,
-   "chg": -0.44,
-   "d": "Dec 28, 2026"
-  },
-  "LRCX": {
-   "px": 181.36,
-   "mc": 226.5,
-   "pe": 27.0,
-   "chg": 1.84,
-   "d": "Dec 28, 2026"
-  },
-  "AMAT": {
-   "px": 299.27,
-   "mc": 235.6,
-   "pe": 23.7,
-   "chg": 0.85,
-   "d": "Dec 28, 2026"
-  },
-  "KLAC": {
-   "px": 139.67,
-   "mc": 182.0,
-   "pe": 35.1,
-   "chg": 0.73,
-   "d": "Dec 28, 2026"
-  },
-  "CSCO": {
-   "px": 132.77,
-   "mc": 523.5,
-   "pe": 35.3,
+   "px": 290.16,
+   "mc": 3567.2,
+   "pe": 15.2,
    "chg": -0.54,
    "d": "Dec 28, 2026"
   },
-  "HPE": {
-   "px": 50.3,
-   "mc": 66.1,
-   "pe": 16.4,
-   "chg": -1.2,
+  "AMZN": {
+   "px": 274.04,
+   "mc": 2963.2,
+   "pe": 22.2,
+   "chg": 0.08,
    "d": "Dec 28, 2026"
   },
-  "NTAP": {
-   "px": 203.85,
-   "mc": 39.8,
-   "pe": 26.0,
-   "chg": -1.3,
+  "META": {
+   "px": 729.11,
+   "mc": 1863.8,
+   "pe": 24.9,
+   "chg": -0.97,
    "d": "Dec 28, 2026"
   },
-  "DDOG": {
-   "px": 194.23,
-   "mc": 70.1,
-   "pe": 269.8,
-   "chg": -1.41,
+  "AVGO": {
+   "px": 404.12,
+   "mc": 1933.3,
+   "pe": 43.4,
+   "chg": 1.85,
    "d": "Dec 28, 2026"
   },
-  "ANT": {
-   "px": 155.35,
-   "mc": 2076.5,
-   "pe": null,
-   "chg": -1.59,
+  "TSLA": {
+   "px": 385.83,
+   "mc": 1525.1,
+   "pe": 424.0,
+   "chg": -1.61,
    "d": "Dec 28, 2026"
   },
-  "SPCX": {
-   "px": 153.53,
-   "mc": 2085.1,
-   "pe": 667.5,
-   "chg": -0.94,
+  "ORCL": {
+   "px": 117.71,
+   "mc": 369.5,
+   "pe": 20.1,
+   "chg": -1.18,
    "d": "Dec 28, 2026"
   },
-  "SNDK": {
-   "px": 85.19,
-   "mc": 97.0,
-   "pe": 5.7,
-   "chg": -2.44,
+  "LLY": {
+   "px": 1346.24,
+   "mc": 1199.2,
+   "pe": 43.7,
+   "chg": -0.22,
    "d": "Dec 28, 2026"
   },
-  "NET": {
-   "px": 392.38,
-   "mc": 140.6,
-   "pe": null,
-   "chg": -1.1,
+  "WMT": {
+   "px": 124.33,
+   "mc": 984.5,
+   "pe": 45.0,
+   "chg": -0.11,
    "d": "Dec 28, 2026"
   },
-  "APP": {
-   "px": 497.26,
-   "mc": 164.8,
-   "pe": 33.5,
-   "chg": -1.66,
+  "NFLX": {
+   "px": 64.6,
+   "mc": 265.3,
+   "pe": 18.7,
+   "chg": -1.37,
    "d": "Dec 28, 2026"
   },
-  "MDB": {
-   "px": 278.12,
-   "mc": 22.4,
-   "pe": 186.7,
-   "chg": -1.29,
+  "XOM": {
+   "px": 161.4,
+   "mc": 658.4,
+   "pe": 16.6,
+   "chg": 0.86,
    "d": "Dec 28, 2026"
   },
-  "SNPS": {
-   "px": 422.0,
-   "mc": 80.3,
-   "pe": 102.7,
-   "chg": -0.59,
-   "d": "Dec 28, 2026"
-  },
-  "P": {
-   "px": 138.86,
-   "mc": 46.5,
-   "pe": 161.5,
-   "chg": -1.27,
-   "d": "Dec 28, 2026"
-  },
-  "LITE": {
-   "px": 628.81,
-   "mc": 57.0,
-   "pe": null,
-   "chg": 0.05,
-   "d": "Dec 28, 2026"
-  },
-  "CBRS": {
-   "px": 121.53,
-   "mc": 29.5,
-   "pe": null,
-   "chg": -6.01,
-   "d": "Dec 28, 2026"
-  },
-  "CDNS": {
-   "px": 277.81,
-   "mc": 76.2,
-   "pe": 55.2,
-   "chg": -0.5,
-   "d": "Dec 28, 2026"
-  },
-  "OKLO": {
-   "px": 19.76,
-   "mc": 3.9,
-   "pe": null,
-   "chg": -4.45,
-   "d": "Dec 28, 2026"
-  },
-  "WDC": {
-   "px": 356.64,
-   "mc": 133.5,
-   "pe": 12.5,
-   "chg": -0.27,
-   "d": "Dec 28, 2026"
-  },
-  "STX": {
-   "px": 600.54,
-   "mc": 137.9,
-   "pe": 31.5,
-   "chg": 0.26,
-   "d": "Dec 28, 2026"
-  },
-  "SMR": {
-   "px": 2.89,
-   "mc": 1.2,
-   "pe": null,
-   "chg": -3.66,
-   "d": "Dec 28, 2026"
-  },
-  "TLN": {
-   "px": 439.97,
-   "mc": 19.1,
-   "pe": null,
-   "chg": -0.64,
-   "d": "Dec 28, 2026"
-  },
-  "BE": {
-   "px": 208.28,
-   "mc": 61.6,
-   "pe": 128.6,
-   "chg": -1.75,
-   "d": "Dec 28, 2026"
-  },
-  "EQIX": {
-   "px": 1075.44,
-   "mc": 106.5,
-   "pe": 65.5,
-   "chg": -0.07,
-   "d": "Dec 28, 2026"
-  },
-  "DLR": {
-   "px": 174.81,
-   "mc": 66.1,
-   "pe": 73.8,
-   "chg": 0.18,
-   "d": "Dec 28, 2026"
-  },
-  "SKHY": {
-   "px": 120.42,
-   "mc": 849.1,
-   "pe": 6.7,
-   "chg": -3.24,
-   "d": "Dec 28, 2026"
-  },
-  "KXHCF": {
-   "px": 54.97,
-   "mc": 87.9,
-   "pe": 11.6,
-   "chg": -1.56,
-   "d": "Dec 28, 2026"
-  },
-  "LIS": {
-   "px": 10.29,
-   "mc": 0.8,
-   "pe": null,
-   "chg": 4.89,
-   "d": "Dec 28, 2026"
-  },
-  "NEE": {
-   "px": 84.16,
-   "mc": 176.5,
-   "pe": 15.2,
+  "COST": {
+   "px": 1053.08,
+   "mc": 467.3,
+   "pe": 48.0,
    "chg": 0.19,
    "d": "Dec 28, 2026"
   },
+  "AMD": {
+   "px": 484.13,
+   "mc": 801.3,
+   "pe": 103.4,
+   "chg": 0.92,
+   "d": "Dec 28, 2026"
+  },
+  "INTC": {
+   "px": 58.44,
+   "mc": 310.6,
+   "pe": null,
+   "chg": 3.0,
+   "d": "Dec 28, 2026"
+  },
+  "CRWV": {
+   "px": 57.79,
+   "mc": 32.5,
+   "pe": null,
+   "chg": 1.97,
+   "d": "Dec 28, 2026"
+  },
+  "NBIS": {
+   "px": 93.86,
+   "mc": 27.5,
+   "pe": null,
+   "chg": -1.06,
+   "d": "Dec 28, 2026"
+  },
+  "DELL": {
+   "px": 357.63,
+   "mc": 223.0,
+   "pe": 15.1,
+   "chg": -2.82,
+   "d": "Dec 28, 2026"
+  },
+  "IBM": {
+   "px": 281.79,
+   "mc": 266.3,
+   "pe": 24.0,
+   "chg": -0.86,
+   "d": "Dec 28, 2026"
+  },
+  "SMCI": {
+   "px": 26.73,
+   "mc": 17.6,
+   "pe": 5.6,
+   "chg": -2.53,
+   "d": "Dec 28, 2026"
+  },
+  "PLTR": {
+   "px": 206.82,
+   "mc": 498.3,
+   "pe": 145.6,
+   "chg": -0.28,
+   "d": "Dec 28, 2026"
+  },
+  "MU": {
+   "px": 746.26,
+   "mc": 843.8,
+   "pe": 6.7,
+   "chg": -1.46,
+   "d": "Dec 28, 2026"
+  },
+  "TSM": {
+   "px": 348.03,
+   "mc": 1805.0,
+   "pe": 22.6,
+   "chg": 0.27,
+   "d": "Dec 28, 2026"
+  },
+  "ARM": {
+   "px": 187.12,
+   "mc": 200.2,
+   "pe": 215.1,
+   "chg": 1.56,
+   "d": "Dec 28, 2026"
+  },
+  "ANET": {
+   "px": 234.69,
+   "mc": 296.5,
+   "pe": 62.9,
+   "chg": -0.2,
+   "d": "Dec 28, 2026"
+  },
+  "VRT": {
+   "px": 187.58,
+   "mc": 72.2,
+   "pe": 35.1,
+   "chg": 1.78,
+   "d": "Dec 28, 2026"
+  },
+  "CEG": {
+   "px": 275.06,
+   "mc": 96.7,
+   "pe": 22.1,
+   "chg": -1.56,
+   "d": "Dec 28, 2026"
+  },
+  "VST": {
+   "px": 147.99,
+   "mc": 50.2,
+   "pe": 20.0,
+   "chg": -0.58,
+   "d": "Dec 28, 2026"
+  },
+  "MRVL": {
+   "px": 161.91,
+   "mc": 145.6,
+   "pe": 101.2,
+   "chg": 1.26,
+   "d": "Dec 28, 2026"
+  },
+  "QCOM": {
+   "px": 164.41,
+   "mc": 175.9,
+   "pe": 12.9,
+   "chg": -0.27,
+   "d": "Dec 28, 2026"
+  },
+  "ASML": {
+   "px": 1402.11,
+   "mc": 540.4,
+   "pe": 34.5,
+   "chg": 4.28,
+   "d": "Dec 28, 2026"
+  },
+  "CRM": {
+   "px": 156.03,
+   "mc": 124.2,
+   "pe": 13.9,
+   "chg": -0.17,
+   "d": "Dec 28, 2026"
+  },
+  "IREN": {
+   "px": 13.97,
+   "mc": 5.9,
+   "pe": null,
+   "chg": 2.27,
+   "d": "Dec 28, 2026"
+  },
+  "WULF": {
+   "px": 10.82,
+   "mc": 5.4,
+   "pe": null,
+   "chg": 1.41,
+   "d": "Dec 28, 2026"
+  },
+  "NOW": {
+   "px": 79.62,
+   "mc": 82.6,
+   "pe": 57.3,
+   "chg": -0.36,
+   "d": "Dec 28, 2026"
+  },
+  "ADBE": {
+   "px": 207.25,
+   "mc": 80.7,
+   "pe": 11.3,
+   "chg": -0.73,
+   "d": "Dec 28, 2026"
+  },
+  "SNOW": {
+   "px": 302.31,
+   "mc": 107.7,
+   "pe": null,
+   "chg": 1.79,
+   "d": "Dec 28, 2026"
+  },
+  "GEV": {
+   "px": 816.09,
+   "mc": 216.0,
+   "pe": 21.4,
+   "chg": 0.3,
+   "d": "Dec 28, 2026"
+  },
+  "ETN": {
+   "px": 336.07,
+   "mc": 130.6,
+   "pe": 33.6,
+   "chg": 0.27,
+   "d": "Dec 28, 2026"
+  },
+  "CIFR": {
+   "px": 7.28,
+   "mc": 3.3,
+   "pe": null,
+   "chg": 7.22,
+   "d": "Dec 28, 2026"
+  },
+  "APLD": {
+   "px": 11.91,
+   "mc": 3.6,
+   "pe": null,
+   "chg": 2.05,
+   "d": "Dec 28, 2026"
+  },
+  "CORZ": {
+   "px": 11.72,
+   "mc": 3.8,
+   "pe": null,
+   "chg": 2.18,
+   "d": "Dec 28, 2026"
+  },
+  "LRCX": {
+   "px": 185.93,
+   "mc": 232.3,
+   "pe": 27.7,
+   "chg": 4.41,
+   "d": "Dec 28, 2026"
+  },
+  "AMAT": {
+   "px": 303.99,
+   "mc": 239.3,
+   "pe": 24.1,
+   "chg": 2.45,
+   "d": "Dec 28, 2026"
+  },
+  "KLAC": {
+   "px": 141.76,
+   "mc": 184.7,
+   "pe": 35.6,
+   "chg": 2.24,
+   "d": "Dec 28, 2026"
+  },
+  "CSCO": {
+   "px": 132.2,
+   "mc": 521.2,
+   "pe": 35.2,
+   "chg": -0.97,
+   "d": "Dec 28, 2026"
+  },
+  "HPE": {
+   "px": 49.92,
+   "mc": 65.6,
+   "pe": 16.3,
+   "chg": -1.95,
+   "d": "Dec 28, 2026"
+  },
+  "NTAP": {
+   "px": 200.73,
+   "mc": 39.2,
+   "pe": 25.6,
+   "chg": -2.81,
+   "d": "Dec 28, 2026"
+  },
+  "DDOG": {
+   "px": 194.53,
+   "mc": 70.2,
+   "pe": 270.2,
+   "chg": -1.25,
+   "d": "Dec 28, 2026"
+  },
+  "ANT": {
+   "px": 154.16,
+   "mc": 2060.6,
+   "pe": null,
+   "chg": -2.34,
+   "d": "Dec 28, 2026"
+  },
+  "SPCX": {
+   "px": 154.47,
+   "mc": 2097.9,
+   "pe": 671.6,
+   "chg": -0.34,
+   "d": "Dec 28, 2026"
+  },
+  "SNDK": {
+   "px": 87.7,
+   "mc": 99.8,
+   "pe": 5.9,
+   "chg": 0.42,
+   "d": "Dec 28, 2026"
+  },
+  "NET": {
+   "px": 393.82,
+   "mc": 141.1,
+   "pe": null,
+   "chg": -0.73,
+   "d": "Dec 28, 2026"
+  },
+  "APP": {
+   "px": 499.06,
+   "mc": 165.3,
+   "pe": 33.6,
+   "chg": -1.3,
+   "d": "Dec 28, 2026"
+  },
+  "MDB": {
+   "px": 282.14,
+   "mc": 22.7,
+   "pe": 189.4,
+   "chg": 0.14,
+   "d": "Dec 28, 2026"
+  },
+  "SNPS": {
+   "px": 420.43,
+   "mc": 80.0,
+   "pe": 102.3,
+   "chg": -0.96,
+   "d": "Dec 28, 2026"
+  },
+  "P": {
+   "px": 137.76,
+   "mc": 46.1,
+   "pe": 160.2,
+   "chg": -2.06,
+   "d": "Dec 28, 2026"
+  },
+  "LITE": {
+   "px": 633.54,
+   "mc": 57.5,
+   "pe": null,
+   "chg": 0.8,
+   "d": "Dec 28, 2026"
+  },
+  "CBRS": {
+   "px": 124.55,
+   "mc": 30.3,
+   "pe": null,
+   "chg": -3.67,
+   "d": "Dec 28, 2026"
+  },
+  "CDNS": {
+   "px": 278.42,
+   "mc": 76.4,
+   "pe": 55.4,
+   "chg": -0.28,
+   "d": "Dec 28, 2026"
+  },
+  "OKLO": {
+   "px": 20.44,
+   "mc": 4.0,
+   "pe": null,
+   "chg": -1.16,
+   "d": "Dec 28, 2026"
+  },
+  "WDC": {
+   "px": 358.47,
+   "mc": 134.2,
+   "pe": 12.6,
+   "chg": 0.24,
+   "d": "Dec 28, 2026"
+  },
+  "STX": {
+   "px": 606.51,
+   "mc": 139.2,
+   "pe": 31.8,
+   "chg": 1.25,
+   "d": "Dec 28, 2026"
+  },
+  "SMR": {
+   "px": 3.05,
+   "mc": 1.3,
+   "pe": null,
+   "chg": 1.67,
+   "d": "Dec 28, 2026"
+  },
+  "TLN": {
+   "px": 444.7,
+   "mc": 19.3,
+   "pe": null,
+   "chg": 0.43,
+   "d": "Dec 28, 2026"
+  },
+  "BE": {
+   "px": 214.14,
+   "mc": 63.3,
+   "pe": 132.2,
+   "chg": 1.01,
+   "d": "Dec 28, 2026"
+  },
+  "EQIX": {
+   "px": 1077.65,
+   "mc": 106.7,
+   "pe": 65.7,
+   "chg": 0.14,
+   "d": "Dec 28, 2026"
+  },
+  "DLR": {
+   "px": 175.67,
+   "mc": 66.5,
+   "pe": 74.1,
+   "chg": 0.67,
+   "d": "Dec 28, 2026"
+  },
+  "SKHY": {
+   "px": 121.48,
+   "mc": 856.6,
+   "pe": 6.7,
+   "chg": -2.39,
+   "d": "Dec 28, 2026"
+  },
+  "KXHCF": {
+   "px": 52.4,
+   "mc": 83.7,
+   "pe": 11.1,
+   "chg": -5.42,
+   "d": "Dec 28, 2026"
+  },
+  "LIS": {
+   "px": 10.03,
+   "mc": 0.8,
+   "pe": null,
+   "chg": 2.24,
+   "d": "Dec 28, 2026"
+  },
+  "NEE": {
+   "px": 84.14,
+   "mc": 176.5,
+   "pe": 15.2,
+   "chg": 0.17,
+   "d": "Dec 28, 2026"
+  },
   "TXN": {
-   "px": 291.65,
-   "mc": 266.5,
-   "pe": 37.8,
-   "chg": -0.66,
+   "px": 295.19,
+   "mc": 269.7,
+   "pe": 38.3,
+   "chg": 0.54,
    "d": "Dec 28, 2026"
   },
   "ADI": {
-   "px": 357.43,
-   "mc": 172.5,
-   "pe": 35.0,
-   "chg": -0.03,
+   "px": 362.43,
+   "mc": 174.9,
+   "pe": 35.5,
+   "chg": 1.37,
    "d": "Dec 28, 2026"
   },
   "COHR": {
-   "px": 253.68,
-   "mc": 50.0,
-   "pe": 51.9,
-   "chg": -0.65,
+   "px": 252.0,
+   "mc": 49.6,
+   "pe": 52.2,
+   "chg": -1.31,
    "d": "Dec 28, 2026"
   }
  },
